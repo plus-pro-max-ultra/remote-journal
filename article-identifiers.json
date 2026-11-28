@@ -1,5 +1,5 @@
 {
-  "description": "Official001–041;042future and15unscheduledreviewdraftsexcluded.",
+  "description": "Official001–042;043future and15unscheduledreviewdraftsexcluded.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -41,6 +41,7 @@
     "strike-origins": "038-strike-origins",
     "insect-light": "039-insect-light",
     "picture-frames": "040-picture-frames",
-    "public-lending-right": "041-public-lending-right"
+    "public-lending-right": "041-public-lending-right",
+    "tactile-paving": "042-tactile-paving"
   }
 }
