@@ -1,0 +1,253 @@
+{
+  "status": "dual_release_verified",
+  "verified_at": "2026-11-29T06:04:34.475175+08:00",
+  "commits": {
+    "main": {
+      "sha": "d1d81be73481eda077ec753c794bb8814ead6b8b",
+      "html_url": "https://github.com/plus-pro-max-ultra/remote-journal/commit/d1d81be73481eda077ec753c794bb8814ead6b8b"
+    },
+    "gh": {
+      "sha": "b498821ea056869682126f929d23bc857a4ca8a0",
+      "html_url": "https://github.com/plus-pro-max-ultra/remote-journal/commit/b498821ea056869682126f929d23bc857a4ca8a0"
+    }
+  },
+  "official_url": "https://journal-for-far.learnman.workers.dev/articles/042-tactile-paving/",
+  "review_url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/043-frigatebird-sleep/",
+  "nominal_dates": [
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "publication_edit_observation": "releases/2026-11-29-publication-edit-observation.json",
+  "nofinetuning_reminder": false,
+  "reason": "042directowner17e9899andTaiwanrevisionrequestverified",
+  "live_text_files_exact": 119,
+  "separation": "042officiallatestowner+Taiwanrevision;043one-dayearlygh;15unscheduledremainreviewonly;041approvedlatestbodyunchanged",
+  "checks": {
+    "main": {
+      "actual_footer_clicks": 42,
+      "all_targets_valid": true,
+      "fourwidth_pixels_inspected": true,
+      "article_checks": [
+        {
+          "width": 320,
+          "scroll": 305,
+          "sections": 7,
+          "sources": 8,
+          "citations": 0,
+          "title": "導盲磚的圓點與直條，如何協助行人辨認道路？"
+        },
+        {
+          "width": 390,
+          "scroll": 375,
+          "sections": 7,
+          "sources": 8,
+          "citations": 0,
+          "title": "導盲磚的圓點與直條，如何協助行人辨認道路？"
+        },
+        {
+          "width": 1024,
+          "scroll": 1009,
+          "sections": 7,
+          "sources": 8,
+          "citations": 0,
+          "title": "導盲磚的圓點與直條，如何協助行人辨認道路？"
+        },
+        {
+          "width": 1440,
+          "scroll": 1425,
+          "sections": 7,
+          "sources": 8,
+          "citations": 0,
+          "title": "導盲磚的圓點與直條，如何協助行人辨認道路？"
+        }
+      ],
+      "older_article_HTML_byte_preserved": true
+    },
+    "gh": {
+      "actual_footer_clicks": 43,
+      "all_targets_valid": true,
+      "fourwidth_pixels_inspected": true,
+      "article_checks": [
+        {
+          "width": 320,
+          "scroll": 305,
+          "sections": 6,
+          "sources": 6,
+          "citations": 0,
+          "title": "軍艦鳥能邊飛邊睡，卻只在空中短暫休息"
+        },
+        {
+          "width": 390,
+          "scroll": 375,
+          "sections": 6,
+          "sources": 6,
+          "citations": 0,
+          "title": "軍艦鳥能邊飛邊睡，卻只在空中短暫休息"
+        },
+        {
+          "width": 1024,
+          "scroll": 1009,
+          "sections": 6,
+          "sources": 6,
+          "citations": 0,
+          "title": "軍艦鳥能邊飛邊睡，卻只在空中短暫休息"
+        },
+        {
+          "width": 1440,
+          "scroll": 1425,
+          "sections": 6,
+          "sources": 6,
+          "citations": 0,
+          "title": "軍艦鳥能邊飛邊睡，卻只在空中短暫休息"
+        }
+      ],
+      "older_article_HTML_byte_preserved": true
+    },
+    "homearchive": [
+      {
+        "width": 320,
+        "scroll": 305,
+        "selection": "042",
+        "board": 7,
+        "review": false
+      },
+      {
+        "width": 320,
+        "scroll": 305,
+        "count": 42,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 390,
+        "scroll": 375,
+        "selection": "042",
+        "board": 7,
+        "review": false
+      },
+      {
+        "width": 390,
+        "scroll": 375,
+        "count": 42,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 1024,
+        "scroll": 1009,
+        "selection": "042",
+        "board": 7,
+        "review": false
+      },
+      {
+        "width": 1024,
+        "scroll": 1009,
+        "count": 42,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "selection": "042",
+        "board": 7,
+        "review": false
+      },
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "count": 42,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 320,
+        "scroll": 305,
+        "selection": "043",
+        "board": 7,
+        "review": true
+      },
+      {
+        "width": 320,
+        "scroll": 305,
+        "count": 43,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 390,
+        "scroll": 375,
+        "selection": "043",
+        "board": 7,
+        "review": true
+      },
+      {
+        "width": 390,
+        "scroll": 375,
+        "count": 43,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 1024,
+        "scroll": 1009,
+        "selection": "043",
+        "board": 7,
+        "review": true
+      },
+      {
+        "width": 1024,
+        "scroll": 1009,
+        "count": 43,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      },
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "selection": "043",
+        "board": 7,
+        "review": true
+      },
+      {
+        "width": 1440,
+        "scroll": 1425,
+        "count": 43,
+        "cat": true,
+        "months": [
+          "all",
+          "2026-11",
+          "2026-10"
+        ]
+      }
+    ]
+  }
+}
