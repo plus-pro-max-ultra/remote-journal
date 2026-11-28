@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-29T00:06:49.973400+08:00",
+  "base": "17e9899c8adfd797be3bacd5c579a82f3b5515a5",
+  "latest_owner_edits": [
+    "041-a04c089",
+    "042-17e9899"
+  ],
+  "raw_pairs": [
+    "editorial-learning/041-owner-a04c089.json",
+    "editorial-learning/042-owner-17e9899.json"
+  ],
+  "review": "Allchanged041and042paragraphsreadwithfullcontext.041tenblocks preserved,formalcorrectionheldbyparent.042title+sevenbodypairspreserved,Taiwanrequestaddeddevelopedsection. E01scope,date,guideuserpopulation;E02explanationdirectwithnecessaryattribution;E03concretecontrast;E06ownerreflectionunchanged;E08actorscorrect. Newhypothesispreciseenvironmenttermsandcontributionrolesnotglobalbans.",
+  "unresolved": [
+    "041booklevelmaypaymentcorrection+officialsyncheldseparate;parentownsquestion"
+  ],
+  "authorized_change": "042Taiwanrevisiononlyongh;mainnotchanged;043WIPready",
+  "authority": "phonemsg-01M8HEBJESDKP88CXF7GK9XDYX"
+}

@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-27T20:49:10.572118+08:00",
-  "compared_gh_commit": "dd225671a7cba33cc6f2baaafcdf565ffc69945e",
+  "reviewed_at": "2026-11-29T00:06:49.973400+08:00",
+  "compared_gh_commit": "17e9899c8adfd797be3bacd5c579a82f3b5515a5",
   "examples_version": "E01-E09;03809d3aa0;039f292790;0409be6d14 seven raw pairs re-read; Nov27parent dropped optional040typo",
   "checks": [
     {
@@ -100,6 +100,13 @@
       "location": "題名",
       "decision": "applied or already present in new042; no existing owner text changed",
       "evidence": "核心問題可直接由本文回答，沒有把圓點直條當全球同義。"
+    },
+    {
+      "example": "042-owner-17e9899-and-Taiwan-request",
+      "classification": "explicit request plus observed edit hypothesis",
+      "location": "title,seven ownerparagraphchanges,newIII,subtitle,V,VII",
+      "decision": "preserved ownertitle如何and allsevenparagraphs; added localcontext at request; localized Britishhardware scope",
+      "evidence": "phonemsg-01M8HEBJESDKP88CXF7GK9XDYX:Taiwanalsohastactilepaving,adjustarticle. Actualrawpairsread; preferclearenvironmentterms,notglobalwordban.2021guideactualfullreadfourcontexts and2020datedstandardsdescription. NoTaiwanallroadsclaim,UKcodesnotTaiwantravelrule."
     }
   ],
   "before_hashes": {
@@ -109,10 +116,10 @@
     "manuscript.md": "5aa5f2cdf1e0aa85e43a63cdd3dc4c9ded5bed3f17f94824a6759715870e7ca4"
   },
   "after_hashes": {
-    "draft.json": "0817cd2f74649b6a4fd1afa7353989ec746540f605c917f9286ee11bf36f100b",
-    "article-preview.html": "d6493c23b5e0a8425e429330bedfe684e06caa9b31c10a6002649e28be43c6ae",
-    "reader-body.html": "a6a6e577219755f27efa496eb2bdc3bdf038c1dd8cbdd0e8ceaf875dea182843",
-    "manuscript.md": "5aa5f2cdf1e0aa85e43a63cdd3dc4c9ded5bed3f17f94824a6759715870e7ca4"
+    "draft.json": "17be23d32f7e8b941a6cbf9691f558d9808a220fed1c9a232906cab7b5424278",
+    "article-preview.html": "4467b634831b32ea3b92626d8a72205fa3a4f3b18ce240f3cefaef3f33e6501f",
+    "reader-body.html": "bd7754fddcb0e0e360e3fa4b565bfb62e9ac4e56c325b122d14cfdba8f58947f",
+    "manuscript.md": "d509db5286e6800f030633f9a91730aa3e6f99df460a1b7062725cdbd69292aa"
   },
   "full_text_reread": true,
   "facts_and_limits_preserved": true,

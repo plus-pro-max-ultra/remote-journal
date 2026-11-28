@@ -3,96 +3,112 @@
     "section": 1,
     "paragraph": 1,
     "sentences": 5,
-    "intent": "sensoryinformationandhistory",
     "read_in_full": true,
+    "intent": "一、把腳下的差異變成可用資訊",
     "not_padding": true
   },
   {
     "section": 1,
     "paragraph": 2,
     "sentences": 5,
-    "intent": "sensoryinformationandhistory",
     "read_in_full": true,
+    "intent": "一、把腳下的差異變成可用資訊",
     "not_padding": true
   },
   {
     "section": 2,
     "paragraph": 1,
     "sentences": 5,
-    "intent": "shapeandcontinuity",
     "read_in_full": true,
+    "intent": "二、圓點與直條，提供不同線索",
     "not_padding": true
   },
   {
     "section": 2,
     "paragraph": 2,
     "sentences": 5,
-    "intent": "shapeandcontinuity",
     "read_in_full": true,
+    "intent": "二、圓點與直條，提供不同線索",
     "not_padding": true
   },
   {
     "section": 3,
     "paragraph": 1,
     "sentences": 5,
-    "intent": "crossnationalpatterncontext",
     "read_in_full": true,
+    "intent": "三、台灣路口，從警示找到等待的位置",
     "not_padding": true
   },
   {
     "section": 3,
     "paragraph": 2,
-    "sentences": 5,
-    "intent": "crossnationalpatterncontext",
+    "sentences": 6,
     "read_in_full": true,
+    "intent": "三、台灣路口，從警示找到等待的位置",
     "not_padding": true
   },
   {
     "section": 4,
+    "paragraph": 1,
+    "sentences": 5,
+    "read_in_full": true,
+    "intent": "四、相似的直條，也可能是警示",
+    "not_padding": true
+  },
+  {
+    "section": 4,
+    "paragraph": 2,
+    "sentences": 5,
+    "read_in_full": true,
+    "intent": "四、相似的直條，也可能是警示",
+    "not_padding": true
+  },
+  {
+    "section": 5,
     "paragraph": 1,
     "sentences": 6,
-    "intent": "residualvisionandcoordinatedsignals",
     "read_in_full": true,
+    "intent": "五、看不清楚，也可能用得到顏色",
     "not_padding": true
   },
   {
-    "section": 4,
+    "section": 5,
     "paragraph": 2,
     "sentences": 5,
-    "intent": "residualvisionandcoordinatedsignals",
     "read_in_full": true,
+    "intent": "五、看不清楚，也可能用得到顏色",
     "not_padding": true
   },
   {
-    "section": 5,
+    "section": 6,
     "paragraph": 1,
     "sentences": 5,
-    "intent": "identificationandreliability",
     "read_in_full": true,
+    "intent": "六、設計的意思，使用者是否辨認得到",
     "not_padding": true
   },
   {
-    "section": 5,
+    "section": 6,
     "paragraph": 2,
     "sentences": 7,
-    "intent": "identificationandreliability",
     "read_in_full": true,
+    "intent": "六、設計的意思，使用者是否辨認得到",
     "not_padding": true
   },
   {
-    "section": 6,
+    "section": 7,
     "paragraph": 1,
-    "sentences": 5,
-    "intent": "maintenanceanddailyexperience",
+    "sentences": 6,
     "read_in_full": true,
+    "intent": "七、鋪設之後，還要保留可走的路",
     "not_padding": true
   },
   {
-    "section": 6,
+    "section": 7,
     "paragraph": 2,
     "sentences": 5,
-    "intent": "maintenanceanddailyexperience",
     "read_in_full": true,
+    "intent": "七、鋪設之後，還要保留可走的路",
     "not_padding": true
   }
 ]

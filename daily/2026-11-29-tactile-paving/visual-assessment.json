@@ -1,7 +1,7 @@
 {
   "issue": "042-tactile-paving",
   "status": "complete",
-  "assessed_at": "2026-11-27T20:49:10.572118+08:00",
+  "assessed_at": "2026-11-29T00:06:49.973400+08:00",
   "visual_role": "看清線狀路徑接點狀區域的形狀與空間關係，避免只讀點/線名詞；日本照片不冒充英國規範範例。",
   "existing_nontext_support": [],
   "investigation": {
@@ -11,6 +11,11 @@
         "query_or_source": "Wikimedia Commons tactile paving Japan yellow and Tenji block; two original photo pages and full images",
         "checked_at": "2026-11-27T20:49:10.572118+08:00",
         "result_summary": "實讀兩候選權利並在瀏覽器實看，採Midnightcomm黃色相接路徑；第二張Haragayato黑色鋪面關係重複不採。"
+      },
+      {
+        "query_or_source": "Wikimedia Commons Taiwan tactile paving, Nov29 revision",
+        "checked_at": "2026-11-29T00:06:49.973400+08:00",
+        "result_summary": "SearchreturnedbroadTaitungcategoriesandaccessibilityphotochallenge,noverifiedlocalinstallationcandidate. ExistingJapanphotoaccuratelylabeledandshapecomparisonstilluseful; noTaiwanphotoaddedorimplied."
       }
     ]
   },
@@ -52,12 +57,11 @@
   "verification": {
     "pixels": "inspected",
     "evidence": [
-      "/downloads/042-review/photo-320.png",
-      "/downloads/042-review/photo-390.png",
-      "/downloads/042-review/photo-1024.png",
-      "/downloads/042-review/photo-1440.png",
-      "/downloads/042-review/figure-end-320.png",
-      "/downloads/042-review/reflection-320.png"
+      "/downloads/042-tw-review/taiwan-320.png",
+      "/downloads/042-tw-review/taiwan-390.png",
+      "/downloads/042-tw-review/taiwan-1024.png",
+      "/downloads/042-tw-review/taiwan-1440.png",
+      "/downloads/042-tw-review/top-390.png"
     ]
   },
   "unresolved": []
