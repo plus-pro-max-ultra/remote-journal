@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-11-29T00:08:47.570667+08:00",
+  "issue": "041",
+  "nominal_date": "2026-11-28",
+  "owner_baseline": "a04c08929c3ce5b5c1dbaa9ea2aeef8eff9e3629",
+  "gh_base": "a259ec5c698ed95de172288a1d35297d240009a7",
+  "main_base": "06a5b90ce1212bf58f671ef753835147882875ea",
+  "authority": [
+    "phonemsg-01M8HEGZR2YD09ESA4FPS7JNM0",
+    "phonemsg-01M8HEHCW8HHQE40APDW0RYVMQ",
+    "phonemsg-01M8HEK6N8YXAJY9ZSB58TKVZC"
+  ],
+  "scope": "latest041ownergo-liveplusonlyapprovedbook-level50copymaypaymentcorrection",
+  "source": "https://www.arts.gov.au/sites/default/files/documents/public-lending-right-committee-annual-report-2024-25-pdf.pdf",
+  "source_check": "actualreportreadagainNov2900:08eligiblebook50+copies,paymentmaybemade",
+  "publication_time_learning": {
+    "raw_pairs": "editorial-learning/041-owner-a04c089.json",
+    "read": "Alltenownerblocksandfullarticlewithcontextreadagainat00:08. Noownerchangesaftera04c089in041.",
+    "hypotheses": [
+      "Concretepaymenttermsandfundingrelationshipsinsteadofabstractsupport",
+      "Specifycontributionroles;explainactualcomparisondirection",
+      "Openingdirectcontrastratherthanstiffnegationnotglobalban"
+    ],
+    "explicit_preferences": [
+      "E01scope,E02explanationandattribution,E03constructivelimit,E06lifereflection,E08actorprecision"
+    ],
+    "applied": "Preservedlatesttenownerblocksandreflection;changedonlyapproved50copysentence. Do not learnauthor-levelautomaticpaymentasstyle.",
+    "unresolved": []
+  },
+  "body_hash": "fb499e966c71f5ab25c232b4aefe4d27df9ed0d7d64f1586ad3419321cf20ac3",
+  "other_numbered_articles_byte_identical": true
+}
