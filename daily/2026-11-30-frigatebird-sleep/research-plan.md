@@ -1,3 +1,3 @@
-# 043 research plan, 2026-11-28 Taipei
-Nominal Nov30Monday, reviewNov29Sunday. Core question: can birds sleep while flying, and how did researchers tell? Candidate frigatebird field EEG, distinguish halfbrain and bothbrain sleep, wildflight vs land sleep duration, not everymigratorybird assumption. Developsixsections around evidencemethod and animalrest, not handcraftinheritance or publicspacepolicy. Compare recent039insectlight: bothbehaviorscience but different coreproblem is measuringhiddenstate and costs of travel, not visualorientation. If too little for developedarticle find independent sleepcomparisons grounded in studies.
-Sources target primary2016NatureCommunicationsEEGstudy, MaxPlanck researcher explanation, authoritative ornithology and independent scientific reporting, laterreview and comparisonofducks/otherbirds. At least6sources3types. Read full relevantoriginals, no brainrestmetaphors as anatomyfact. Visualtask: actual frigatebird shape/gliding plus studysetup iflicensed. Investigate1–2Commonsphotos, license/caption/location not imply actualexperimentalbird. Originaldiagram only if useful, no inventedbrainactivityplot.
+# 043重寫
+
+從海上生活切入，飛行處境先於方法，半球睡眠與少睡放回行動。保留兩研究範圍，不混合長航程與腦波時間。照片解釋長翼、尾羽，不冒充睡眠證據。來源：兩原始研究、研究機構、獨立報導、學術綜述、台灣物種資料。

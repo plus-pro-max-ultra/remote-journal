@@ -1,98 +1,38 @@
 [
   {
     "section": 1,
-    "paragraph": 1,
-    "sentences": 5,
-    "intent": "oceanforagingandrestlimits",
-    "read_in_full": true,
-    "not_padding": true
-  },
-  {
-    "section": 1,
-    "paragraph": 2,
-    "sentences": 5,
-    "intent": "oceanforagingandrestlimits",
-    "read_in_full": true,
-    "not_padding": true
+    "intent": "落腳限制與捕食處境",
+    "paragraphs_read_in_full": true,
+    "development": "mechanism, action and consequence, not sentence-count acceptance"
   },
   {
     "section": 2,
-    "paragraph": 1,
-    "sentences": 5,
-    "intent": "simultaneousbrainandmotionrecording",
-    "read_in_full": true,
-    "not_padding": true
-  },
-  {
-    "section": 2,
-    "paragraph": 2,
-    "sentences": 5,
-    "intent": "simultaneousbrainandmotionrecording",
-    "read_in_full": true,
-    "not_padding": true
+    "intent": "乘氣流升高滑降",
+    "paragraphs_read_in_full": true,
+    "development": "mechanism, action and consequence, not sentence-count acceptance"
   },
   {
     "section": 3,
-    "paragraph": 1,
-    "sentences": 5,
-    "intent": "asymmetricsleepmeasurementandinference",
-    "read_in_full": true,
-    "not_padding": true
-  },
-  {
-    "section": 3,
-    "paragraph": 2,
-    "sentences": 5,
-    "intent": "asymmetricsleepmeasurementandinference",
-    "read_in_full": true,
-    "not_padding": true
+    "intent": "讓飛行與睡眠時間對齊",
+    "paragraphs_read_in_full": true,
+    "development": "mechanism, action and consequence, not sentence-count acceptance"
   },
   {
     "section": 4,
-    "paragraph": 1,
-    "sentences": 5,
-    "intent": "amountcontinuityintensity",
-    "read_in_full": true,
-    "not_padding": true
-  },
-  {
-    "section": 4,
-    "paragraph": 2,
-    "sentences": 5,
-    "intent": "amountcontinuityintensity",
-    "read_in_full": true,
-    "not_padding": true
+    "intent": "半球睡眠與飛行控制",
+    "paragraphs_read_in_full": true,
+    "development": "mechanism, action and consequence, not sentence-count acceptance"
   },
   {
     "section": 5,
-    "paragraph": 1,
-    "sentences": 5,
-    "intent": "attentionandhomoeostasis",
-    "read_in_full": true,
-    "not_padding": true
-  },
-  {
-    "section": 5,
-    "paragraph": 2,
-    "sentences": 5,
-    "intent": "attentionandhomoeostasis",
-    "read_in_full": true,
-    "not_padding": true
+    "intent": "短促空中睡眠與返巢對照",
+    "paragraphs_read_in_full": true,
+    "development": "mechanism, action and consequence, not sentence-count acceptance"
   },
   {
     "section": 6,
-    "paragraph": 1,
-    "sentences": 5,
-    "intent": "measurementandlifereflection",
-    "read_in_full": true,
-    "not_padding": true
-  },
-  {
-    "section": 6,
-    "paragraph": 2,
-    "sentences": 5,
-    "intent": "measurementandlifereflection",
-    "read_in_full": true,
-    "not_padding": true
+    "intent": "注意力需求與可觀察航程",
+    "paragraphs_read_in_full": true,
+    "development": "mechanism, action and consequence, not sentence-count acceptance"
   }
 ]

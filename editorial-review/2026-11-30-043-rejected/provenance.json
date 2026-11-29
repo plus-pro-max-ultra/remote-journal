@@ -1,0 +1,20 @@
+{
+  "reason": "Owner rejected043; preserve unmodified evidence before full rewrite",
+  "source_message": "phonemsg-01M8M2Z77W6JZA2B9GADWY3B0R",
+  "refs": {
+    "refs/heads/gh-pages": "64be44b20d89967578090531722d37936f905ee4",
+    "refs/heads/main": "4c821ab4fc35c0de765ddc50013cc5295fce710e",
+    "refs/heads/work-in-progress": "0adccab6731599986c5e91e6efc363c12af7c10d"
+  },
+  "hashes": {
+    "sources.md": "0b2564c3fdd56ced68f83a2377d26df8e06e3f636961bdf6a2d781d8c5904e6a",
+    "reader-body.html": "bc9315cfe6e3e18a8f7df7789c407fc5cfa16ab3bae5f73f702663f0b63358f1",
+    "notes.md": "10e969ec19842f7dc14e8c70ac796bb4ee11ce3cd5fcfedfe0d3dcaf3819a470",
+    "editorial-learning-check.json": "c1761e79fb6db1fabf33c4093a9c7e1948c06b8dcb4bdb4de1770cf68437035f",
+    "paragraph-review.json": "0272fb389086d8798ff2406fb92fe57cf275850f4d715fd2bf0940ada7303fd6",
+    "manuscript.md": "edacb8f421bac2e01a543c62c3a7bb197a3bd94a1633a644096846113278e806",
+    "article-preview.html": "138c1fb89f6b0c6a79f9dbc937321bdd2ffca898c6794fd58b5b8c147a37b92d",
+    "draft.json": "002db16cac7995ecde7e14e0ddc45d160e4f7eb5c967410882584c76175ea4e1",
+    "publication-status.json": "6c05d4830a7f6f86777988a5542a478eee8603d3208f9b56547a7e92ae1c69d0"
+  }
+}
