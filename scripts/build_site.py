@@ -2,8 +2,10 @@
 """Validate and package the approved directly edited website. Do not regenerate it from legacy templates."""
 from pathlib import Path
 import shutil,json,re
+from apply_verification_meta import apply as apply_verification_meta
 ROOT=Path(__file__).resolve().parents[1]
 def main():
+    apply_verification_meta(ROOT)
     files=['404.html','about','archive','articles','assets','favicon-16.png','favicon-32.png','feed.xml','icon-180.png','icon-192.png','icon-512.png','index.html','manifest.webmanifest','preview','privacy','robots.txt','sitemap.xml','stories.js','sw.js','article-identifiers.json']
     mapping=json.loads((ROOT/'article-identifiers.json').read_text())['aliases']
     for old,new in mapping.items():
