@@ -1,0 +1,645 @@
+{
+  "at": "2026-11-29T20:48:33.812066+08:00",
+  "base": "b498821ea056869682126f929d23bc857a4ca8a0",
+  "authority": [
+    "phonemsg-01M8KNFQVKSXHZ8WP58Z9318T4",
+    "phonemsg-01M8KNH0QSSHK6G8EHT6VJH2R3"
+  ],
+  "html_pages": 105,
+  "all_checks": [
+    {
+      "path": "404.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/seed-vault-withdrawal/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/v-formation-birds/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/earthquake-early-warning/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/hsr-tunnel-ears/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/traffic-light-timing/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/lottery-draw-integrity/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/etc-gantry-tolling/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/emergency-call-112/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/baggage-carousel-order/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/braille-six-dots/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/onigiri-wrap-engineering/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/qr-error-correction/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/queens-head-neck/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/altitude-boiling-eggs/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "review/metro-platform-doors/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/picture-frames/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/025-seed-banks/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/comet-windows/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/016-survivorship-bias/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/survivorship-bias/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/smallpox/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/tactile-paving/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/024-humidity/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/dead-mail/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/haenyeo/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/041-public-lending-right/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/027-juror-research/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/public-lending-right/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/005-maps/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/011-typhoon-names/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/juror-research/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/movie-popcorn/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/escalator-stand-walk/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/018-seven-day-week/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/leap-seconds/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/042-tactile-paving/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/concert-applause/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/007-webb-l2/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/008-smallpox/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/026-grand-parc/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/atkins/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/021-kilogram/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/monobloc/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/humidity/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/032-silbo/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/grand-parc/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/median/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/010-daylight-saving-time/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/runway-numbers/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/typhoon-names/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/012-power-frequency/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/015-movie-popcorn/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/004-stock/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/028-boro/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/insect-light/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/webb-l2/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/seven-day-week/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/silbo/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/imperial/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/039-insect-light/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/022-check-digits/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/029-concert-applause/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/017-antibiotic-course/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/009-comet-windows/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/maps/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/turf-houses/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/043-frigatebird-sleep/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/submarine-cables/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/stock/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/seed-banks/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/038-strike-origins/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/031-monobloc/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/003-imperial/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/023-leap-seconds/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/token-cost/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/frigatebird-sleep/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/040-picture-frames/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/034-haenyeo/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/013-runway-numbers/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/006-submarine-cables/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/036-dead-mail/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/roads/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/antibiotic-course/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/035-atkins/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/strike-origins/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/chinampas/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/002-median/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/daylight-saving-time/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/boro/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/037-token-cost/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/019-chauvet-dating/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/014-escalator-stand-walk/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/033-turf-houses/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/030-chinampas/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/power-frequency/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/020-river-personhood/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "articles/001-roads/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "preview/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "archive/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "privacy/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "guides/private-repost-setup/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    },
+    {
+      "path": "about/index.html",
+      "exact_meta_count": 1,
+      "only_metadata_changed": true,
+      "scripts_identical": true
+    }
+  ],
+  "no_ad_loader_added": true,
+  "no_account_action": true,
+  "parent_host_verification": "unverified",
+  "publication_edit_observation": "Compared current remote refs with Nov29 release and044ready baselines, no new owner edits; reread041and042rawpairs this evening; only metadata changed, exact original text recoverable by removing inserted tag/head wrapper."
+}
