@@ -1,0 +1,44 @@
+[
+  {
+    "section": 1,
+    "heading": "一、香料罐裡的長莢，來自攀爬的蘭花",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 2,
+    "heading": "二、一根細棒，跨過花裡的隔板",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 3,
+    "heading": "三、昆蟲會來，不等於能完成授粉",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 4,
+    "heading": "四、長得很快，成熟卻還要繼續等",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 5,
+    "heading": "五、採下來的綠莢，還不是熟悉的香味",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 6,
+    "heading": "六、香氣裡，有一連串先後相接的工作",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  }
+]

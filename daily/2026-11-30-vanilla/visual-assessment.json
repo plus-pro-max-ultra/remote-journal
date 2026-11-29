@@ -1,0 +1,76 @@
+{
+  "issue": "046-vanilla",
+  "status": "complete",
+  "assessed_at": "2026-11-30T00:59:51.761016+08:00",
+  "visual_role": "看清實際人工授粉動作及仍在藤上綠莢，避免只見成品黑莢。",
+  "existing_nontext_support": [],
+  "investigation": {
+    "performed": true,
+    "searches": [
+      {
+        "query_or_source": "CommonsStarr2167openflower2168pollination1108greenpods;filepagesandcurrentAPIextmetadata",
+        "checked_at": "2026-11-30T00:59:51.761016+08:00",
+        "result_summary": "三候選均實際像素，兩張功能不同採用；開放花單張不另疊。授粉與綠莢兩頁與目前API核權。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starr-130312-2168-Vanilla_planifolia-flower_being_hand_polinated-Pali_o_Waipio_Huelo-Maui_(25180555486).jpg",
+      "relevance": "兩隻手扶住淡綠色香草花，以一根細紅棒處理中央授粉構造。",
+      "decision": "selected",
+      "reason": "實物動作／狀態直接支持第二與第四節，完整構圖保留。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Starr-130312-2168-Vanilla_planifolia-flower_being_hand_polinated-Pali_o_Waipio_Huelo-Maui_(25180555486).jpg",
+        "license": "CC BY 3.0 US; https://creativecommons.org/licenses/by/3.0/us/deed.en",
+        "credit": "Forest and Kim Starr, Wikimedia Commons, resized uncropped"
+      },
+      "caption": "用細棒協助香草花授粉。Forest and Kim Starr，2013年3月12日攝於夏威夷茂宜島，Wikimedia Commons，CC BY 3.0 US；縮小尺寸，未裁切。",
+      "alt": "兩隻手扶住淡綠色香草花，以一根細紅棒處理中央授粉構造。",
+      "layout": "1238x928,maxwidth640px"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starr-121108-1108-Vanilla_planifolia-green_seedpods-Pali_o_Waipio-Maui_(25196769875).jpg",
+      "relevance": "厚實綠葉和攀爬莖旁，一串細長綠色香草果莢向下垂掛。",
+      "decision": "selected",
+      "reason": "實物動作／狀態直接支持第二與第四節，完整構圖保留。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Starr-121108-1108-Vanilla_planifolia-green_seedpods-Pali_o_Waipio-Maui_(25196769875).jpg",
+        "license": "CC BY 3.0 US; https://creativecommons.org/licenses/by/3.0/us/deed.en",
+        "credit": "Forest and Kim Starr, Wikimedia Commons, resized uncropped"
+      },
+      "caption": "仍掛在藤上的綠色香草果莢。Forest and Kim Starr，2012年11月8日攝於夏威夷茂宜島，Wikimedia Commons，CC BY 3.0 US；縮小尺寸，未裁切。",
+      "alt": "厚實綠葉和攀爬莖旁，一串細長綠色香草果莢向下垂掛。",
+      "layout": "1238x928,maxwidth640px"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starr-130312-2167-Vanilla_planifolia-flower-Pali_o_Waipio_Huelo-Maui_(24580055063).jpg",
+      "relevance": "開放花形",
+      "decision": "not_selected",
+      "reason": "已實看，但授粉照同時交代花形和人的操作，綠莢補另一階段，避免第三張重複。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Starr-130312-2167-Vanilla_planifolia-flower-Pali_o_Waipio_Huelo-Maui_(24580055063).jpg",
+        "license": "CC BY 3.0 US per research/API, no reuse"
+      }
+    }
+  ],
+  "decision": {
+    "outcome": "photos",
+    "rationale": "兩張各有解釋功能，不以裝飾花照替代過程。",
+    "selected_candidate_urls": [
+      "https://commons.wikimedia.org/wiki/File:Starr-130312-2168-Vanilla_planifolia-flower_being_hand_polinated-Pali_o_Waipio_Huelo-Maui_(25180555486).jpg",
+      "https://commons.wikimedia.org/wiki/File:Starr-121108-1108-Vanilla_planifolia-green_seedpods-Pali_o_Waipio-Maui_(25196769875).jpg"
+    ]
+  },
+  "verification": {
+    "pixels": "inspected",
+    "evidence": [
+      "/downloads/046-review/photo-390.png",
+      "/downloads/046-review/first-1440.png"
+    ]
+  },
+  "unresolved": []
+}

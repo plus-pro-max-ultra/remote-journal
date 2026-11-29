@@ -32,14 +32,14 @@
       "decision": "not_selected",
       "reason": "原館藏1798Woodward/Holland，像素實看可用但掃描再用條件未明，不代以Commons另一掃描授權；只採圖像目錄查核。",
       "rights": {
-        "status": "unresolved",
+        "status": "unknown",
         "source_url": "https://www.mahmah.ch/collection/oeuvres/lloyds-coffee-house/e-2012-1110",
         "license": "not asserted"
       }
     }
   ],
   "decision": {
-    "outcome": "original_diagram",
+    "outcome": "original_visual",
     "rationale": "原創SVG三卡說明，手機直排可讀；圖說非固定流程。",
     "selected_candidate_urls": []
   },

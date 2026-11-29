@@ -1,0 +1,45 @@
+{
+  "reviewed_at": "2026-11-30T01:00:19.967352+08:00",
+  "compared_gh_commit": "e012265564db845d369f37d9daba2847f3ebc942",
+  "examples_version": "E01-E09/latest041a04c08904217e9899fullpairs",
+  "checks": [
+    {
+      "example": "E01/E02/E03",
+      "classification": "explicit preference",
+      "location": "全文",
+      "decision": "applied in composition then reread",
+      "evidence": "主詞與時間明確，沒有為消除限定提高確定程度；機制直述，研究詮釋及歷史轉引各有歸屬；不用每段來源口吻。"
+    },
+    {
+      "example": "041a04c089/04217e9899",
+      "classification": "single-edit hypothesis",
+      "location": "具體工作與關係",
+      "decision": "full raw paragraph pairs reread; applicable meaning used not replacement word copied",
+      "evidence": "先交代參與者做什麼、各自需要什麼，再解釋關係；不是把對照表詞語套滿全文。作者舊文不改。"
+    },
+    {
+      "example": "E06/E08/Nov21",
+      "classification": "explicit preference",
+      "location": "全文與reflection",
+      "decision": "paragraph-intent and voice reread",
+      "evidence": "段落有行動、機制與後果；不用物品自行理解、提醒；延伸思考從生活選擇開放回答，不是抄正文答案。"
+    }
+  ],
+  "before_hashes": {
+    "draft.json": "c68d1b86a05c5dae319c51d56a549ec52eebfc6c18f725dbac268cc01a42f867",
+    "article-preview.html": "324c98d69044d66bd9808fe410fd29376089630a89a27a7a94076b694dff63b6",
+    "reader-body.html": "3aa26bc201e96cc28564e3616e51970f8a3e9b8afdb8acb9a5994b1f5728456d",
+    "manuscript.md": "c52613a27acfe94445112b4b96590b416216cc37ea04af0251cb31b47d99d3e6"
+  },
+  "after_hashes": {
+    "draft.json": "c68d1b86a05c5dae319c51d56a549ec52eebfc6c18f725dbac268cc01a42f867",
+    "article-preview.html": "324c98d69044d66bd9808fe410fd29376089630a89a27a7a94076b694dff63b6",
+    "reader-body.html": "3aa26bc201e96cc28564e3616e51970f8a3e9b8afdb8acb9a5994b1f5728456d",
+    "manuscript.md": "c52613a27acfe94445112b4b96590b416216cc37ea04af0251cb31b47d99d3e6"
+  },
+  "full_text_reread": true,
+  "facts_and_limits_preserved": true,
+  "owner_text_untouched": true,
+  "unresolved": [],
+  "limitations": "New composition with rules applied before hash snapshot; identical hashes do not demonstrate a check-driven rewrite or attained quality."
+}
