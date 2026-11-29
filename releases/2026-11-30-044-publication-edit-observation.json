@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30T00:49:49.602370+08:00",
+  "issue": "044-community-cookbooks",
+  "source_message": "phonemsg-01M8M37ES754DGTXVPZX1MS790",
+  "latest_owner_edit_records": [
+    "041-owner-a04c089.json",
+    "042-owner-17e9899.json"
+  ],
+  "full_paragraphs_reread": true,
+  "article_reread": true,
+  "application": {
+    "example": "Nov30 publication/latest041042",
+    "classification": "explicit preference and single-edit hypotheses distinguished",
+    "location": "全文",
+    "decision": "full reread before release; no forced body change",
+    "evidence": "本篇先寫團體編書和徵稿印刷售書，再進1915案例；借041具體工作／042關係結構作判斷，未照搬系統套語。範圍用美國社區食譜，售書利潤不明獨立歸Mastrangelo，末段生活合作非閱讀測驗。這次正文未改，不宣稱新學習必然提升品質。"
+  },
+  "body_unchanged_from_prepared_version": true,
+  "preview_date": "2026-11-30",
+  "official_date": null,
+  "main_untouched": true
+}

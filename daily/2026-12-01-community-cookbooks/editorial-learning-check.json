@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T20:05:01.493750+08:00",
-  "compared_gh_commit": "b498821ea056869682126f929d23bc857a4ca8a0",
+  "reviewed_at": "2026-11-30T00:49:49.602370+08:00",
+  "compared_gh_commit": "2866e7dffaa9bec5cefdadb58820140ac4ef4d43",
   "examples_version": "E01-E09;0409be6d14;041a04c089rawpairs;04217e9899rawpairs;Nov21paragraphs;Nov23title",
   "checks": [
     {
@@ -100,6 +100,13 @@
       "location": "題名",
       "decision": "applied or already present, existing owner text unchanged",
       "evidence": "問句與正文機制一一對應，不先評價賦權或預設成功。"
+    },
+    {
+      "example": "Nov30 publication/latest041042",
+      "classification": "explicit preference and single-edit hypotheses distinguished",
+      "location": "全文",
+      "decision": "full reread before release; no forced body change",
+      "evidence": "本篇先寫團體編書和徵稿印刷售書，再進1915案例；借041具體工作／042關係結構作判斷，未照搬系統套語。範圍用美國社區食譜，售書利潤不明獨立歸Mastrangelo，末段生活合作非閱讀測驗。這次正文未改，不宣稱新學習必然提升品質。"
     }
   ],
   "before_hashes": {
@@ -109,8 +116,8 @@
     "manuscript.md": "eae484db1ef55ca0db48263abf65ec9311d15390f4ac7be578f744dee55b85c7"
   },
   "after_hashes": {
-    "draft.json": "4a938d72fbf9d5d8e2b7385a2b7106ee8e2b073c17f543195efd6020d40dffed",
-    "article-preview.html": "aa05661198e01cf00d390727e836ca0b8bf88852a512d2fbafe85e43cb044aaa",
+    "draft.json": "1430d97551f2cb58dcbbcfc02970007adfe308c4f5fce7850b5b4df35a933781",
+    "article-preview.html": "8a2529323d562408b2a87d7a34336b6b86425987078946ca7c423e01725cc137",
     "reader-body.html": "9064bda7013d6a1723e15515aeac24c490c0cc4958565080bea56750f7764e83",
     "manuscript.md": "eae484db1ef55ca0db48263abf65ec9311d15390f4ac7be578f744dee55b85c7"
   },
