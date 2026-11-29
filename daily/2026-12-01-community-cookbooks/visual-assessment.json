@@ -1,0 +1,74 @@
+{
+  "issue": "044-community-cookbooks",
+  "status": "complete",
+  "assessed_at": "2026-11-29T20:05:01.493750+08:00",
+  "visual_role": "看見實際1915出版物與編者／團體書名頁，區分書本原件與一般料理裝飾照片。",
+  "existing_nontext_support": [],
+  "investigation": {
+    "performed": true,
+    "searches": [
+      {
+        "query_or_source": "Wikimedia Commons 1915 women suffrage category, actual file pages; Heinz collection title page and recipe portrait spread; Iowa State archival item",
+        "checked_at": "2026-11-29T20:05:01.493750+08:00",
+        "result_summary": "實讀Commons兩個權利頁與博物館頁，實看書名頁及天使蛋糕／Eliza Kennedy跨頁。Commons圖片直連429，採博物館同一書名頁原圖，未反覆重試。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Suffrage_Cookbook_cover,_edited_by_Mrs._L._O._Kleber_1915.jpg",
+      "relevance": "第三節1915出版物",
+      "decision": "selected",
+      "reason": "實際是書名頁而非檔名所稱封面，圖說更正為書名頁。姓名、團體與1915羅馬數字可見；整頁保留，不冒充藍色布封。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Suffrage_Cookbook_cover,_edited_by_Mrs._L._O._Kleber_1915.jpg",
+        "license": "PD-US-expired,1915publishedUSwork,unknownauthor; noCCclaim; USpublicdomainstatedincredit",
+        "credit": "Unknown creator,1915,HeinzHistoryCentercollectionimage via WikimediaCommons specimen; original museum download,uncropped"
+      },
+      "caption": "1915年《婦女參政食譜》的書名頁，列出編者、匹茲堡與西賓州平等參政聯合會。海因茲歷史中心館藏影像，作者不詳；Wikimedia Commons標示美國公有領域。保留整頁比例，未裁切。",
+      "alt": "泛黃的1915年食譜書名頁，印有The Suffrage Cook Book、編者Mrs. L. O. Kleber及出版團體。",
+      "layout": "662x1000original,portraitmax400px,afterthirdsection;wholepage"
+    },
+    {
+      "url": "https://www.heinzhistorycenter.org/wp-content/uploads/2015/06/Suffrage_Cookbook_AngelFoodCake.jpg",
+      "relevance": "可見食譜與投稿者並排",
+      "decision": "not_selected",
+      "reason": "實看全圖，手機上食譜字小，人物肖像會主導畫面；書名頁更直接交代編者與團體。未另核跨頁內肖像權利，不使用。",
+      "rights": {
+        "status": "unknown",
+        "source_url": "https://www.heinzhistorycenter.org/blog/detre-library-archives-cookbooks-with-a-cause/",
+        "license": "not established separately; not reused"
+      }
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Anti%27s_Favorite_Hash,_The_Suffrage_Cookbook,_1915.png",
+      "relevance": "第四節政治諷刺原頁",
+      "decision": "not_selected",
+      "reason": "實讀Commons說明與PD-US-expired標示，下載遇429；不為第二張配額增加冗長英文小字，正文已意譯所需詞句。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anti%27s_Favorite_Hash,_The_Suffrage_Cookbook,_1915.png",
+        "license": "PD-US-expired; no reuse"
+      }
+    }
+  ],
+  "decision": {
+    "outcome": "photos",
+    "rationale": "一張真實書名頁核對刊物身分；沒有用現代下廚照冒充歷史活動。",
+    "selected_candidate_urls": [
+      "https://commons.wikimedia.org/wiki/File:Suffrage_Cookbook_cover,_edited_by_Mrs._L._O._Kleber_1915.jpg"
+    ]
+  },
+  "verification": {
+    "pixels": "inspected",
+    "evidence": [
+      "/downloads/044-review/photo-390.png",
+      "/downloads/044-review/figure-end-320.png",
+      "/downloads/044-review/photo-1024.png",
+      "/downloads/044-review/first-1440.png",
+      "/downloads/044-review/reflection-390.png"
+    ]
+  },
+  "unresolved": []
+}

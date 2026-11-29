@@ -1,0 +1,121 @@
+{
+  "reviewed_at": "2026-11-29T20:05:01.493750+08:00",
+  "compared_gh_commit": "b498821ea056869682126f929d23bc857a4ca8a0",
+  "examples_version": "E01-E09;0409be6d14;041a04c089rawpairs;04217e9899rawpairs;Nov21paragraphs;Nov23title",
+  "checks": [
+    {
+      "example": "E01",
+      "classification": "explicit preference",
+      "location": "全文、五節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "美國傳統與1915個案分開，Mastrangelo未找到收益資料只歸屬她的搜尋，沒有擴成永遠不存在。"
+    },
+    {
+      "example": "E02",
+      "classification": "explicit preference",
+      "location": "一至三節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "通則先說明工作，Longone訪問與特定展覽見解保留歸屬；四處自然內嵌連結與八項完整來源。"
+    },
+    {
+      "example": "E03",
+      "classification": "explicit preference",
+      "location": "五節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "誰能投稿、誰被選中，用史料閱讀方法推進，沒有只排除感人故事的空泛警語。"
+    },
+    {
+      "example": "E04",
+      "classification": "single-edit hypothesis",
+      "location": "二節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "明寫徵稿、印刷、廣告、銷售的動作與資源關係。"
+    },
+    {
+      "example": "E05",
+      "classification": "single-edit hypothesis",
+      "location": "六節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "共同成果需要編選、成本與支持者，具體可討論，不套用菜園等特定措辭。"
+    },
+    {
+      "example": "E06",
+      "classification": "explicit preference",
+      "location": "延伸探討",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "讀者從自己的能力、希望一起合作的人、願做的整理工作開放回答，無標準答案。"
+    },
+    {
+      "example": "E07",
+      "classification": "single-edit hypothesis",
+      "location": "標題",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "問題直接對準合編家常菜為何能募款，正文回答內容、出版、支持動機。"
+    },
+    {
+      "example": "E08",
+      "classification": "explicit preference",
+      "location": "全文",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "投稿者、編者、讀者是行動者；食譜未自行記得、說話、理解，只有實際呈現和媒介作用。"
+    },
+    {
+      "example": "E09",
+      "classification": "single-edit hypothesis",
+      "location": "三至四節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "人使用料理格式表達政治訴求，媒介不代替人說話。"
+    },
+    {
+      "example": "040-9be6d14",
+      "classification": "observed-edit hypothesis",
+      "location": "全文",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "精準指工作對象與程序，不照學單篇疑似輸入問題，舊文零變動。"
+    },
+    {
+      "example": "041-a04c089",
+      "classification": "observed-edit hypothesis",
+      "location": "二與五節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "重讀十組實際前後句，具體區分內容捐出、廣告、售書等支持；041唯一50冊事實句以另行批准訂正為準，不學原疑義措辭。"
+    },
+    {
+      "example": "042-17e9899",
+      "classification": "observed-edit hypothesis",
+      "location": "三與五節",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "七組前後段重讀，明確適用範圍與環境、將家庭角色與公共行動一起分析；不把日本在地化回饋機械轉成本篇台灣個案。"
+    },
+    {
+      "example": "Nov21topicparagraph",
+      "classification": "explicit preference",
+      "location": "選題及十二段",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "038勞動039昆蟲光040畫框041PLR042導盲磚043睡眠後，轉飲食、合作出版與政治修辭。非傳統技藝傳承，也非測量機制解謎；各段五句發展一件事。"
+    },
+    {
+      "example": "Nov23title",
+      "classification": "explicit preference",
+      "location": "題名",
+      "decision": "applied or already present, existing owner text unchanged",
+      "evidence": "問句與正文機制一一對應，不先評價賦權或預設成功。"
+    }
+  ],
+  "before_hashes": {
+    "draft.json": "4a938d72fbf9d5d8e2b7385a2b7106ee8e2b073c17f543195efd6020d40dffed",
+    "article-preview.html": "1b31992bb64430d3107cea0a68692bfac9603aa5115e2f00566c98db781de118",
+    "reader-body.html": "9064bda7013d6a1723e15515aeac24c490c0cc4958565080bea56750f7764e83",
+    "manuscript.md": "eae484db1ef55ca0db48263abf65ec9311d15390f4ac7be578f744dee55b85c7"
+  },
+  "after_hashes": {
+    "draft.json": "4a938d72fbf9d5d8e2b7385a2b7106ee8e2b073c17f543195efd6020d40dffed",
+    "article-preview.html": "1b31992bb64430d3107cea0a68692bfac9603aa5115e2f00566c98db781de118",
+    "reader-body.html": "9064bda7013d6a1723e15515aeac24c490c0cc4958565080bea56750f7764e83",
+    "manuscript.md": "eae484db1ef55ca0db48263abf65ec9311d15390f4ac7be578f744dee55b85c7"
+  },
+  "full_text_reread": true,
+  "facts_and_limits_preserved": true,
+  "owner_text_untouched": true,
+  "unresolved": []
+}
