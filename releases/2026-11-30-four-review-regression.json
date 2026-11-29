@@ -1,0 +1,897 @@
+{
+  "as_of": "2026-11-30T01:05:00+08:00",
+  "live_exact_files": 122,
+  "exact_file_results": [
+    {
+      "mode": "official",
+      "file": "index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "archive/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "stories.js",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "feed.xml",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "sitemap.xml",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "article-identifiers.json",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "assets/site.css",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "assets/site.js",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "sw.js",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/001-roads/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/002-median/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/003-imperial/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/004-stock/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/005-maps/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/006-submarine-cables/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/007-webb-l2/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/008-smallpox/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/009-comet-windows/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/010-daylight-saving-time/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/011-typhoon-names/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/012-power-frequency/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/013-runway-numbers/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/014-escalator-stand-walk/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/015-movie-popcorn/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/016-survivorship-bias/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/017-antibiotic-course/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/018-seven-day-week/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/019-chauvet-dating/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/020-river-personhood/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/021-kilogram/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/022-check-digits/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/023-leap-seconds/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/024-humidity/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/025-seed-banks/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/026-grand-parc/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/027-juror-research/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/028-boro/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/029-concert-applause/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/030-chinampas/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/031-monobloc/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/032-silbo/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/033-turf-houses/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/034-haenyeo/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/035-atkins/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/036-dead-mail/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/037-token-cost/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/038-strike-origins/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/039-insect-light/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/040-picture-frames/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/041-public-lending-right/index.html",
+      "exact": true
+    },
+    {
+      "mode": "official",
+      "file": "articles/042-tactile-paving/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "archive/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "stories.js",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "feed.xml",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "sitemap.xml",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "article-identifiers.json",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "assets/site.css",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "assets/site.js",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "sw.js",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/001-roads/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/002-median/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/003-imperial/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/004-stock/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/005-maps/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/006-submarine-cables/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/007-webb-l2/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/008-smallpox/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/009-comet-windows/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/010-daylight-saving-time/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/011-typhoon-names/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/012-power-frequency/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/013-runway-numbers/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/014-escalator-stand-walk/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/015-movie-popcorn/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/016-survivorship-bias/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/017-antibiotic-course/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/018-seven-day-week/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/019-chauvet-dating/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/020-river-personhood/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/021-kilogram/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/022-check-digits/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/023-leap-seconds/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/024-humidity/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/025-seed-banks/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/026-grand-parc/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/027-juror-research/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/028-boro/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/029-concert-applause/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/030-chinampas/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/031-monobloc/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/032-silbo/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/033-turf-houses/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/034-haenyeo/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/035-atkins/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/036-dead-mail/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/037-token-cost/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/038-strike-origins/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/039-insect-light/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/040-picture-frames/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/041-public-lending-right/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/042-tactile-paving/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/043-frigatebird-sleep/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/044-community-cookbooks/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/045-lloyds-coffeehouse/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "articles/046-vanilla/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/seed-vault-withdrawal/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/v-formation-birds/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/earthquake-early-warning/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/hsr-tunnel-ears/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/traffic-light-timing/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/lottery-draw-integrity/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/etc-gantry-tolling/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/emergency-call-112/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/baggage-carousel-order/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/braille-six-dots/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/onigiri-wrap-engineering/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/qr-error-correction/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/queens-head-neck/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/altitude-boiling-eggs/index.html",
+      "exact": true
+    },
+    {
+      "mode": "preview",
+      "file": "review/metro-platform-doors/index.html",
+      "exact": true
+    }
+  ],
+  "random_click_results": [
+    {
+      "current": "001-roads",
+      "target": "015-movie-popcorn",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/015-movie-popcorn/"
+    },
+    {
+      "current": "002-median",
+      "target": "045-lloyds-coffeehouse",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/045-lloyds-coffeehouse/"
+    },
+    {
+      "current": "003-imperial",
+      "target": "022-check-digits",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/022-check-digits/"
+    },
+    {
+      "current": "004-stock",
+      "target": "020-river-personhood",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/020-river-personhood/"
+    },
+    {
+      "current": "005-maps",
+      "target": "038-strike-origins",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/038-strike-origins/"
+    },
+    {
+      "current": "006-submarine-cables",
+      "target": "009-comet-windows",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/009-comet-windows/"
+    },
+    {
+      "current": "007-webb-l2",
+      "target": "001-roads",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/001-roads/"
+    },
+    {
+      "current": "008-smallpox",
+      "target": "029-concert-applause",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/029-concert-applause/"
+    },
+    {
+      "current": "009-comet-windows",
+      "target": "014-escalator-stand-walk",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/014-escalator-stand-walk/"
+    },
+    {
+      "current": "010-daylight-saving-time",
+      "target": "027-juror-research",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/027-juror-research/"
+    },
+    {
+      "current": "011-typhoon-names",
+      "target": "045-lloyds-coffeehouse",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/045-lloyds-coffeehouse/"
+    },
+    {
+      "current": "012-power-frequency",
+      "target": "030-chinampas",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/030-chinampas/"
+    },
+    {
+      "current": "013-runway-numbers",
+      "target": "023-leap-seconds",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/023-leap-seconds/"
+    },
+    {
+      "current": "014-escalator-stand-walk",
+      "target": "006-submarine-cables",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/006-submarine-cables/"
+    },
+    {
+      "current": "015-movie-popcorn",
+      "target": "025-seed-banks",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/025-seed-banks/"
+    },
+    {
+      "current": "016-survivorship-bias",
+      "target": "037-token-cost",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/037-token-cost/"
+    },
+    {
+      "current": "017-antibiotic-course",
+      "target": "046-vanilla",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/046-vanilla/"
+    },
+    {
+      "current": "018-seven-day-week",
+      "target": "006-submarine-cables",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/006-submarine-cables/"
+    },
+    {
+      "current": "019-chauvet-dating",
+      "target": "007-webb-l2",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/007-webb-l2/"
+    },
+    {
+      "current": "020-river-personhood",
+      "target": "023-leap-seconds",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/023-leap-seconds/"
+    },
+    {
+      "current": "021-kilogram",
+      "target": "018-seven-day-week",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/018-seven-day-week/"
+    },
+    {
+      "current": "022-check-digits",
+      "target": "004-stock",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/004-stock/"
+    },
+    {
+      "current": "023-leap-seconds",
+      "target": "031-monobloc",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/031-monobloc/"
+    },
+    {
+      "current": "024-humidity",
+      "target": "019-chauvet-dating",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/019-chauvet-dating/"
+    },
+    {
+      "current": "025-seed-banks",
+      "target": "040-picture-frames",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/040-picture-frames/"
+    },
+    {
+      "current": "026-grand-parc",
+      "target": "009-comet-windows",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/009-comet-windows/"
+    },
+    {
+      "current": "027-juror-research",
+      "target": "014-escalator-stand-walk",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/014-escalator-stand-walk/"
+    },
+    {
+      "current": "028-boro",
+      "target": "019-chauvet-dating",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/019-chauvet-dating/"
+    },
+    {
+      "current": "029-concert-applause",
+      "target": "002-median",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/002-median/"
+    },
+    {
+      "current": "030-chinampas",
+      "target": "015-movie-popcorn",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/015-movie-popcorn/"
+    },
+    {
+      "current": "031-monobloc",
+      "target": "015-movie-popcorn",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/015-movie-popcorn/"
+    },
+    {
+      "current": "032-silbo",
+      "target": "021-kilogram",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/021-kilogram/"
+    },
+    {
+      "current": "033-turf-houses",
+      "target": "012-power-frequency",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/012-power-frequency/"
+    },
+    {
+      "current": "034-haenyeo",
+      "target": "046-vanilla",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/046-vanilla/"
+    },
+    {
+      "current": "035-atkins",
+      "target": "004-stock",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/004-stock/"
+    },
+    {
+      "current": "036-dead-mail",
+      "target": "023-leap-seconds",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/023-leap-seconds/"
+    },
+    {
+      "current": "037-token-cost",
+      "target": "036-dead-mail",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/036-dead-mail/"
+    },
+    {
+      "current": "038-strike-origins",
+      "target": "017-antibiotic-course",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/017-antibiotic-course/"
+    },
+    {
+      "current": "039-insect-light",
+      "target": "012-power-frequency",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/012-power-frequency/"
+    },
+    {
+      "current": "040-picture-frames",
+      "target": "037-token-cost",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/037-token-cost/"
+    },
+    {
+      "current": "041-public-lending-right",
+      "target": "013-runway-numbers",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/013-runway-numbers/"
+    },
+    {
+      "current": "042-tactile-paving",
+      "target": "010-daylight-saving-time",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/010-daylight-saving-time/"
+    },
+    {
+      "current": "043-frigatebird-sleep",
+      "target": "001-roads",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/001-roads/"
+    },
+    {
+      "current": "044-community-cookbooks",
+      "target": "034-haenyeo",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/034-haenyeo/"
+    },
+    {
+      "current": "045-lloyds-coffeehouse",
+      "target": "015-movie-popcorn",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/015-movie-popcorn/"
+    },
+    {
+      "current": "046-vanilla",
+      "target": "019-chauvet-dating",
+      "valid": true,
+      "url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/019-chauvet-dating/"
+    }
+  ],
+  "original_articles_001_042_byte_exact": true,
+  "official_main_unchanged": true,
+  "transition_unresolved": true
+}

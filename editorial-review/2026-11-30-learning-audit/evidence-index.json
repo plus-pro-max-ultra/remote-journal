@@ -1,0 +1,93 @@
+[
+  {
+    "issue": "036",
+    "folder": "daily/2026-11-23-dead-mail",
+    "learning_reviewed": "2026-11-21T22:32:04+08:00",
+    "different_hash_files": [
+      "draft.json",
+      "article-preview.html",
+      "reader-body.html",
+      "manuscript.md"
+    ],
+    "manuscript_git_history": [
+      "42499202d3ceaa1ee6acbfefb528815a17ac41a0"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  },
+  {
+    "issue": "037",
+    "folder": "daily/2026-11-24-token-cost",
+    "learning_reviewed": "2026-11-23T10:07:10+08:00",
+    "different_hash_files": [
+      "draft.json",
+      "article-preview.html",
+      "manuscript.md"
+    ],
+    "manuscript_git_history": [
+      "0e599e8e4447c39c5093fd9ecbcad55784c041cc",
+      "b64bd4606ad8a2efd7b29d0ec8cfd2060b966cba"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  },
+  {
+    "issue": "038",
+    "folder": "daily/2026-11-25-strike-origins",
+    "learning_reviewed": "2026-11-23T20:08:47+08:00",
+    "different_hash_files": [],
+    "manuscript_git_history": [
+      "e7ac4f4b9659c6360832a20af89a344f3a5bdbc4"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  },
+  {
+    "issue": "039",
+    "folder": "daily/2026-11-26-insect-light",
+    "learning_reviewed": "2026-11-24T20:06:55+08:00",
+    "different_hash_files": [],
+    "manuscript_git_history": [
+      "8dfbd1bb591406c2abbdcc5b732816f6433c0273"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  },
+  {
+    "issue": "040",
+    "folder": "daily/2026-11-27-picture-frames",
+    "learning_reviewed": "2026-11-25T20:07:27+08:00",
+    "different_hash_files": [],
+    "manuscript_git_history": [
+      "44ec00bc40f6d35051616fee34d27d788fc22a91"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  },
+  {
+    "issue": "041",
+    "folder": "daily/2026-11-28-public-lending-right",
+    "learning_reviewed": "2026-11-26T20:07:41.783097",
+    "different_hash_files": [
+      "draft.json",
+      "article-preview.html",
+      "reader-body.html",
+      "manuscript.md"
+    ],
+    "manuscript_git_history": [
+      "52209506aa751016078ef9461321d29503a09d5b"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  },
+  {
+    "issue": "042",
+    "folder": "daily/2026-11-29-tactile-paving",
+    "learning_reviewed": "2026-11-29T00:06:49.973400+08:00",
+    "different_hash_files": [
+      "draft.json",
+      "article-preview.html",
+      "reader-body.html",
+      "manuscript.md"
+    ],
+    "manuscript_git_history": [
+      "c5049f0c44edac69dafd96f02f47cce579e3c3e2",
+      "0abbac11bff003b47fd00ee457306a4397103847"
+    ],
+    "limitation": "Hash changes may reflect title, metadata or owner-requested revision. They are not a prose-quality measurement."
+  }
+]

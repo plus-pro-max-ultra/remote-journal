@@ -1,9 +1,11 @@
 {
   "issue": "043-frigatebird-sleep",
-  "status": "rewritten_review_pending_deployment",
+  "status": "live_review_official_date_pending",
   "preview_date": "2026-11-30",
   "nominal_date": null,
   "nominal_date_decision": "pending_owner",
   "official_hold": true,
-  "source_message": "phonemsg-01M8M2Z77W6JZA2B9GADWY3B0R"
+  "source_message": "phonemsg-01M8M2Z77W6JZA2B9GADWY3B0R",
+  "verified_at": "2026-11-30T01:05:00+08:00",
+  "review_url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/043-frigatebird-sleep/"
 }
