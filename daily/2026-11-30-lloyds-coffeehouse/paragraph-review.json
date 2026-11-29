@@ -1,0 +1,44 @@
+[
+  {
+    "section": 1,
+    "heading": "一、船出海之後，錢也一起離開視線",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 2,
+    "heading": "二、商人到咖啡館，找的也包括消息",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 3,
+    "heading": "三、消息快幾小時，為什麼值得付錢",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 4,
+    "heading": "四、知道船怎樣，也要知道人怎樣",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 5,
+    "heading": "五、咖啡館的名字，逐漸指向更有規則的市場",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  },
+  {
+    "section": 6,
+    "heading": "六、一個場所的價值，來自人們能在裡面完成什麼",
+    "intent_read": true,
+    "paragraphs_read_in_full": true,
+    "not_sentence_count_verdict": true
+  }
+]
