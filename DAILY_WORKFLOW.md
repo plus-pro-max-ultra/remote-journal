@@ -1,3 +1,6 @@
+# 2026-11-29 verification-only metadata approved
+MM phonemsg-01M8KNFQVKSXHZ8WP58Z9318T4 supplied exact account meta; phonemsg-01M8KNH0QSSHK6G8EHT6VJH2R3 approved proceeding with verification. Preserve this exact metadata once in every page head for both daily release branches. Run scripts/apply_verification_meta.py on the release worktree before packaging and assert all served pages. No ad script, ads, account submission, root-host route or domain change is included. Parent/main coordinates account-side verification. This supersedes the earlier preview-only hold for this exact metadata only.
+
 # 上架當次同步觀察作者修改（MM 2026-11-22 21:05）
 
 原訊息：phonemsg-01M81NS05WE81HCMQZ76PQZZZM，2026-11-22 21:05:23 Asia/Taipei。MM要求「觀察我的修改以增進修改策略」於上架時同時進行，以免遺漏。
