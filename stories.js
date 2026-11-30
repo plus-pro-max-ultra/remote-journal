@@ -1,4 +1,3 @@
-// Editable article mirror. Direct HTML is the current publication source.
 window.FARAWAY_STORIES = [
   {
     "id": "001-roads",
@@ -4484,7 +4483,7 @@ window.FARAWAY_STORIES = [
   {
     "id": "044-community-cookbooks",
     "num": "044",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": "把家常菜合編成書，如何成為社區的募款工具？",
     "subtitle": "從地方團體的食譜集到1915年的婦女參政食譜，料理知識、出版工作與公共訴求，在同一本書裡相遇。",
     "category": "飲食與社會",
@@ -4593,7 +4592,7 @@ window.FARAWAY_STORIES = [
   {
     "id": "045-lloyds-coffeehouse",
     "num": "045",
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "title": "一間咖啡館，為什麼會成為海上保險的交易場所？",
     "subtitle": "十八世紀倫敦的Lloyd’s，供應的不只是飲料。船舶消息、熟識的商人與願意承擔風險的人，在這裡聚集，逐漸形成一個市場。",
     "category": "商業與歷史",
@@ -4695,7 +4694,7 @@ window.FARAWAY_STORIES = [
   {
     "id": "046-vanilla",
     "num": "046",
-    "date": "2026-11-30",
+    "date": "2026-12-03",
     "title": "香草是一種蘭花，為什麼做成香料需要那麼多人工？",
     "subtitle": "一朵早晨開放的花，經過授粉、數月生長與採後處理，才成為甜點裡熟悉的深色果莢。香氣來自植物，也取決於人怎樣安排這段過程。",
     "category": "植物與農業",
