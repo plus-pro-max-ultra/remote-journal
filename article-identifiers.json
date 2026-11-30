@@ -1,5 +1,5 @@
 {
-  "description": "001–042official;043rewriteand044–046reviewNov30officialdatespending;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–044official;045–047reviewDec1;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -46,6 +46,7 @@
     "frigatebird-sleep": "043-frigatebird-sleep",
     "community-cookbooks": "044-community-cookbooks",
     "lloyds-coffeehouse": "045-lloyds-coffeehouse",
-    "vanilla": "046-vanilla"
+    "vanilla": "046-vanilla",
+    "solar-sails": "047-solar-sails"
   }
 }
