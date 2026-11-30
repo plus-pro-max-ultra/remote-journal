@@ -1,3 +1,9 @@
+# 2026-11-30 三日前預覽與已確定過渡日程
+
+MM 00:42 phonemsg-01M8M2Z77W6JZA2B9GADWY3B0R將一天提前期改為三天。MM 12:29 phonemsg-01M8NBDJ1ADA4YY7AEAXZ54PQK決定043於11/30、044於12/1、045於12/2、046於12/3正式發佈，拒絕延至12/3起刊的空窗方案。其後047為12/4刊，12/1預覽；048為12/5刊，12/2預覽，以此類推。當日06:00執行正式當日篇與三天後名義刊期預覽，08:00前核實交付；前晚準備四天後名義刊期的稿。保留表訂日自動正式發布、作者改稿及未細調另提醒。以下舊一天規則的提前期由本條取代。
+
+11/30修改學習稽核已承認：對照有做，不能把未改原稿一概稱精進。每篇分別記新寫時運用、查核後實改與不改，保存真的前後版本；記錄和hash不等於品質。
+
 # 2026-11-29 verification-only metadata approved
 MM phonemsg-01M8KNFQVKSXHZ8WP58Z9318T4 supplied exact account meta; phonemsg-01M8KNH0QSSHK6G8EHT6VJH2R3 approved proceeding with verification. Preserve this exact metadata once in every page head for both daily release branches. Run scripts/apply_verification_meta.py on the release worktree before packaging and assert all served pages. No ad script, ads, account submission, root-host route or domain change is included. Parent/main coordinates account-side verification. This supersedes the earlier preview-only hold for this exact metadata only.
 

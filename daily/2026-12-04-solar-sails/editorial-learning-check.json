@@ -1,0 +1,52 @@
+{
+  "reviewed_at": "2026-11-30T20:05:26.852624+08:00",
+  "compared_gh_commit": "6e2d672afed92a7a6a4df2ed1cf7b0e61c12b503",
+  "examples_version": "E01-E09/041a04c089/04217e9899 fullpairs Nov30evening",
+  "checks": [
+    {
+      "example": "041a04c089/04217e9899",
+      "classification": "single-edit hypothesis",
+      "location": "第四節第一段",
+      "decision": "revised mechanism chain with saved before composition",
+      "evidence": "原本只說改某方向速度影響路徑；改為沿行進助推增加能量、反向拖慢抵消，接到分段安排姿態。由環境和工具關係落到可追查的作用，未套用原文替換詞。"
+    },
+    {
+      "example": "MM-Nov30-043rejection",
+      "classification": "explicit preference",
+      "location": "首段/第一節/結尾",
+      "decision": "applied in composition, not counted as later rewrite",
+      "evidence": "以實際帆照、收帆與展帆起，物理及量測後置，結尾回實際帆，不讓實驗摘要取代航行。效果仍待MM審閱。"
+    },
+    {
+      "example": "E01/E02/E03/E08",
+      "classification": "explicit preference",
+      "location": "第二至五節/楔子",
+      "decision": "facts checked, direct explanation and agency reread",
+      "evidence": "IKAROS非星際改為行星際；推力標明特定任務與日期。LS2軌道條件與終期下降保留，不用未實現NASA預期。楔子去掉物品準備的意圖用語。"
+    },
+    {
+      "example": "E06/Nov21",
+      "classification": "explicit preference",
+      "location": "全文/延伸探討",
+      "decision": "full paragraph intent and reflection review",
+      "evidence": "十二段各有意旨，說明收納、光動量、累積、轉向、阻力與長時操作，非句數填充。延伸由生活長期安排與衝刺選擇回答，不考軌道原理。"
+    }
+  ],
+  "before_hashes": {
+    "draft.json": "2d49bf7a9d0ba17e8147d36e1c979805802182b5f7783df79a07702de169562c",
+    "article-preview.html": "310df30be269359abdde6d7de613be2f513330eebdf34d29202c60026b7aefd4",
+    "reader-body.html": "b90fc28618b14582da4fea6046c963b5f6119bca2ff44cd74c61e68ed9ebfe1f",
+    "manuscript.md": "34f2bc7f1926fc105762d8c6d2c5e2af111df4c92f08fb93a4a7f5cee2e86ea4"
+  },
+  "after_hashes": {
+    "draft.json": "2d49bf7a9d0ba17e8147d36e1c979805802182b5f7783df79a07702de169562c",
+    "article-preview.html": "310df30be269359abdde6d7de613be2f513330eebdf34d29202c60026b7aefd4",
+    "reader-body.html": "b90fc28618b14582da4fea6046c963b5f6119bca2ff44cd74c61e68ed9ebfe1f",
+    "manuscript.md": "34f2bc7f1926fc105762d8c6d2c5e2af111df4c92f08fb93a4a7f5cee2e86ea4"
+  },
+  "before_hash_note": "Final artifact baseline only. Actual pre-review composition preserved separately in composition-before-review.py; do not use equal hashes as improvement proof.",
+  "full_text_reread": true,
+  "facts_and_limits_preserved": true,
+  "owner_text_untouched": true,
+  "unresolved": []
+}

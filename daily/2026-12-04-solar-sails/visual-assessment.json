@@ -1,0 +1,60 @@
+{
+  "issue": "047-solar-sails",
+  "status": "complete",
+  "assessed_at": "2026-11-30T20:05:26.852624+08:00",
+  "visual_role": "實際軌道展帆照片顯示薄膜皺褶、支桿、地球背景，連結開頭與結尾，不冒充推力圖。",
+  "existing_nontext_support": [],
+  "investigation": {
+    "performed": true,
+    "searches": [
+      {
+        "query_or_source": "CommonsLightSailcategory,selectedfilepages,currentAPIextmetadata,Planetaryoriginalredirect",
+        "checked_at": "2026-11-30T20:05:26.852624+08:00",
+        "result_summary": "兩候選頁及API核CCBYSA3；空中圖成功下載像素已看，地面測試檔429故未採。Planetary舊頁錯轉DVD照片不當原圖驗證。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LightSail_2_with_deployed_solar_sail.png",
+      "relevance": "實際2019Jul23展帆軌道影像",
+      "decision": "selected",
+      "reason": "物件狀態和題材一致，非概念圖；現行Commons權利可核。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LightSail_2_with_deployed_solar_sail.png",
+        "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+        "credit": "The Planetary Society via Wikimedia Commons"
+      },
+      "caption": "The Planetary Society，2019-07-23，原圖已校正畸變色彩，本刊未裁切調色。",
+      "alt": "銀色薄膜及支桿上方、地球下方",
+      "layout": "800x584,max640px"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:LightSail_2_Deployment_Test.jpg",
+      "relevance": "地面展開測試",
+      "decision": "not_selected",
+      "reason": "下載429，沒有檢視完整像素；與實際軌道照功能重複，不趕用。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LightSail_2_Deployment_Test.jpg",
+        "license": "CC BY-SA 3.0 percurrentCommonsAPI, no reuse"
+      }
+    }
+  ],
+  "decision": {
+    "outcome": "photos",
+    "rationale": "一張實際展帆照片直接支撐，無需重複第二張。",
+    "selected_candidate_urls": [
+      "https://commons.wikimedia.org/wiki/File:LightSail_2_with_deployed_solar_sail.png"
+    ]
+  },
+  "verification": {
+    "pixels": "inspected",
+    "evidence": [
+      "/downloads/047-prepared/photo-390.png",
+      "/downloads/047-prepared/law-1440.png"
+    ]
+  },
+  "unresolved": []
+}
