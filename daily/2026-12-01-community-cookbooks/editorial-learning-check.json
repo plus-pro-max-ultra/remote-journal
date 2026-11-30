@@ -116,8 +116,8 @@
     "manuscript.md": "eae484db1ef55ca0db48263abf65ec9311d15390f4ac7be578f744dee55b85c7"
   },
   "after_hashes": {
-    "draft.json": "1430d97551f2cb58dcbbcfc02970007adfe308c4f5fce7850b5b4df35a933781",
-    "article-preview.html": "8a2529323d562408b2a87d7a34336b6b86425987078946ca7c423e01725cc137",
+    "draft.json": "205d9f2894f869b54a9d4f8d508037de5b66f31f24ba7af596956fc9419511c5",
+    "article-preview.html": "4bd4720b79c3aee701c6a64cf1a3d76ea6cb2caedca21ce7869345437754e62f",
     "reader-body.html": "9064bda7013d6a1723e15515aeac24c490c0cc4958565080bea56750f7764e83",
     "manuscript.md": "eae484db1ef55ca0db48263abf65ec9311d15390f4ac7be578f744dee55b85c7"
   },
@@ -125,5 +125,6 @@
   "facts_and_limits_preserved": true,
   "owner_text_untouched": true,
   "unresolved": [],
-  "metadata_only_update_authority": "phonemsg-01M8KNH0QSSHK6G8EHT6VJH2R3"
+  "metadata_only_update_authority": "phonemsg-01M8KNH0QSSHK6G8EHT6VJH2R3",
+  "metadata_refresh_note": "Nov30 12:34 resolved formal dates and metadata only; prose unchanged; not counted as writing improvement."
 }

@@ -61,12 +61,13 @@
   },
   "after_hashes": {
     "draft.json": "7e76613387dd058fe058d30ad8e624a1b8eae4867f1a8e1fc356e8594fe46087",
-    "article-preview.html": "d0166d19c7b0e808b7bca7ef27cd9a0f3124d6695fb95c632e3078387a4de652",
+    "article-preview.html": "35a1d06496077abeca7b563e9c38de851c2b91edb42d884fb4f73bfd904bda5c",
     "reader-body.html": "f061e521d938a2c165970b64cd78ec6eb3f6d26dfe2952315051108f42a01306",
     "manuscript.md": "5f2826a429f8b356b0f5ee0a8caeac3929392481b4bb37421fc896c5c6a6e3d1"
   },
   "full_text_reread": true,
   "facts_and_limits_preserved": true,
   "owner_text_untouched": true,
-  "unresolved": []
+  "unresolved": [],
+  "metadata_refresh_note": "Nov30 12:34 resolved formal dates and metadata only; prose unchanged; not counted as writing improvement."
 }

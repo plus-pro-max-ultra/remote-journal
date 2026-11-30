@@ -32,8 +32,8 @@
     "manuscript.md": "c52613a27acfe94445112b4b96590b416216cc37ea04af0251cb31b47d99d3e6"
   },
   "after_hashes": {
-    "draft.json": "c68d1b86a05c5dae319c51d56a549ec52eebfc6c18f725dbac268cc01a42f867",
-    "article-preview.html": "dcac7c41dcd7d62406256e945d83906b3f1d1bb55b7a008a5f9535802e606804",
+    "draft.json": "d50b4acc4a45310fdbc3d29f6b80e33b237db347655d8fc9a2d1fadbb529d9e8",
+    "article-preview.html": "2205517c1d589dad3c0f302cfe10ecaba6d387ff1f65c7442ee76ac3b7f81dd4",
     "reader-body.html": "3aa26bc201e96cc28564e3616e51970f8a3e9b8afdb8acb9a5994b1f5728456d",
     "manuscript.md": "c52613a27acfe94445112b4b96590b416216cc37ea04af0251cb31b47d99d3e6"
   },
@@ -41,5 +41,6 @@
   "facts_and_limits_preserved": true,
   "owner_text_untouched": true,
   "unresolved": [],
-  "limitations": "New composition with rules applied before hash snapshot; identical hashes do not demonstrate a check-driven rewrite or attained quality."
+  "limitations": "New composition with rules applied before hash snapshot; identical hashes do not demonstrate a check-driven rewrite or attained quality.",
+  "metadata_refresh_note": "Nov30 12:34 resolved formal dates and metadata only; prose unchanged; not counted as writing improvement."
 }
