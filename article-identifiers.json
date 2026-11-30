@@ -1,5 +1,5 @@
 {
-  "description": "Official001–043;044–046 preview only, excluded.",
+  "description": "Official001–044;045–046 preview only, excluded.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -43,6 +43,7 @@
     "picture-frames": "040-picture-frames",
     "public-lending-right": "041-public-lending-right",
     "tactile-paving": "042-tactile-paving",
-    "frigatebird-sleep": "043-frigatebird-sleep"
+    "frigatebird-sleep": "043-frigatebird-sleep",
+    "community-cookbooks": "044-community-cookbooks"
   }
 }
