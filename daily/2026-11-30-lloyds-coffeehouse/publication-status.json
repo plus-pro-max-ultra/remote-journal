@@ -1,9 +1,10 @@
 {
   "issue": "045-lloyds-coffeehouse",
   "actual_gh_review_date": "2026-11-30",
-  "nominal_date": null,
-  "status": "live_review_official_date_pending",
-  "official_hold": true,
+  "nominal_date": "2026-12-02",
+  "status": "live_review_scheduled",
+  "official_hold": false,
   "verified_at": "2026-11-30T01:05:00+08:00",
-  "review_url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/045-lloyds-coffeehouse/"
+  "review_url": "https://plus-pro-max-ultra.github.io/remote-journal/articles/045-lloyds-coffeehouse/",
+  "transition_authority": "phonemsg-01M8NBDJ1ADA4YY7AEAXZ54PQK"
 }
