@@ -1,7 +1,7 @@
 {
-  "reviewed_at": "2026-11-30T20:05:26.852624+08:00",
-  "compared_gh_commit": "6e2d672afed92a7a6a4df2ed1cf7b0e61c12b503",
-  "examples_version": "E01-E09/041a04c089/04217e9899 fullpairs Nov30evening",
+  "reviewed_at": "2026-12-01T06:09:33.575430+08:00",
+  "compared_gh_commit": "dcea603e476c10c436e231f2162aab827874ecc8",
+  "examples_version": "E01-E09/041a04c089/04217e9899 fullpairs Nov30evening + MM-Dec1-044-edits 3b213a4/dcea603",
   "checks": [
     {
       "example": "041a04c089/04217e9899",
@@ -30,6 +30,13 @@
       "location": "全文/延伸探討",
       "decision": "full paragraph intent and reflection review",
       "evidence": "十二段各有意旨，說明收納、光動量、累積、轉向、阻力與長時操作，非句數填充。延伸由生活長期安排與衝刺選擇回答，不考軌道原理。"
+    },
+    {
+      "example": "MM-Dec1-044-edits 3b213a4/dcea603",
+      "classification": "explicit preference",
+      "location": "第二、三、五節",
+      "decision": "revised stiff negations to affirmative-led wording in own draft, keeping substantive contrasts",
+      "evidence": "MM改044：並不都屬於→願景各有差異、常被菜名遮住的出版勞動→婦女們為了出版而付出的努力。047跟著改：把帆做大為的是接住更多陽光而非給人看見、光壓非太陽風粒子推擠、展帆後速度一點一點累積、省下推進劑整套系統依然都在、參與控制→幫忙調整。保留有資訊的對比（光沒有靜止質量、目的地不是箭頭、結尾並沒有像海船那樣鼓起）。"
     }
   ],
   "before_hashes": {
@@ -39,10 +46,10 @@
     "manuscript.md": "34f2bc7f1926fc105762d8c6d2c5e2af111df4c92f08fb93a4a7f5cee2e86ea4"
   },
   "after_hashes": {
-    "draft.json": "2d49bf7a9d0ba17e8147d36e1c979805802182b5f7783df79a07702de169562c",
-    "article-preview.html": "310df30be269359abdde6d7de613be2f513330eebdf34d29202c60026b7aefd4",
-    "reader-body.html": "b90fc28618b14582da4fea6046c963b5f6119bca2ff44cd74c61e68ed9ebfe1f",
-    "manuscript.md": "34f2bc7f1926fc105762d8c6d2c5e2af111df4c92f08fb93a4a7f5cee2e86ea4"
+    "draft.json": "eab2910f9cbbc21af9ea489fbbda09aca6f87fae069a5809056ca64cd7af786a",
+    "article-preview.html": "6cbf05d386700fd42f1f1be05da169616d406ab82372180e316fc7390d58c156",
+    "reader-body.html": "ebd97724b99ef8d9c9307d549934c7af488ce9b2450c99eda91cc8cb6267cc87",
+    "manuscript.md": "addc068272781fee23f4bacaabaa11b7cf6e6f5b476e01077831fe886e99244e"
   },
   "before_hash_note": "Final artifact baseline only. Actual pre-review composition preserved separately in composition-before-review.py; do not use equal hashes as improvement proof.",
   "full_text_reread": true,
