@@ -1,0 +1,38 @@
+{
+  "issue": "045-lloyds-coffeehouse",
+  "gh_commit": "c1f96ca3",
+  "edited_at": "2026-12-02T00:47:07+08:00",
+  "recorded_at": "2026-12-02T01:34:01.640494+08:00",
+  "source": "gh-pages direct owner edit, fetched and diffed against 9475d467",
+  "pairs": [
+    {
+      "location": "第一節第二段末",
+      "before": "才知道這筆保費是否值得接下。",
+      "after": "才知道這筆保費是否值得接下、風險能否承擔。",
+      "classification": "由一次手改推得的編輯假設",
+      "hypothesis": "補足判斷的兩個面向（值不值得接、能不能承擔），不讓單一標準概括承保判斷"
+    },
+    {
+      "location": "第二節第二段末",
+      "before": "就在同一個房間裡運作。",
+      "after": "就在同一個房間裡互相交織。",
+      "classification": "由一次手改推得的編輯假設",
+      "hypothesis": "用具體關係動詞（交織）取代抽象運作描述"
+    },
+    {
+      "location": "第三節標題",
+      "before": "消息快幾小時，為什麼值得付錢",
+      "after": "為什麼值得為快幾個小時的消息付錢",
+      "classification": "由一次手改推得的編輯假設",
+      "hypothesis": "疑問詞前置，標題以核心問題起頭而非陳述起頭"
+    },
+    {
+      "location": "第六節末段",
+      "before": "逐步做成可以依賴的合作。",
+      "after": "逐步發展為可以依賴的合作。",
+      "classification": "由一次手改推得的編輯假設",
+      "hypothesis": "以中性發展動詞取代帶功利感的「做成」"
+    }
+  ],
+  "notes": "四處均為措辭微調，無事實或意思改變；045 於 12/2 06:00 正式上架時以此 c1f96ca3 版本為準鏡像。"
+}
