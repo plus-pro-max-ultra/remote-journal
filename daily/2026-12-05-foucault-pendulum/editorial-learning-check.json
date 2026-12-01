@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-01T20:02:42.543735+08:00",
+  "reviewed_at": "2026-12-02T00:45:45.243991+08:00",
   "compared_gh_commit": "9475d467646d05ad0232e2d6b6e0302c2a789858",
   "examples_version": "E01-E09/041a04c089/04217e9899 fullpairs + MM-Dec1-043/044-edits 3b213a4/dcea603/003fe61",
   "checks": [
@@ -30,6 +30,13 @@
       "location": "選題",
       "decision": "new topic/angle/core question vs recent run",
       "evidence": "044飲食社會、045商業史、046植物農業、047太空工程之後，取科學史與測量：把已知事實做成可見證據；非技藝傳授（032/034）亦非AI語言（037）。"
+    },
+    {
+      "example": "MM 2026-12-02 選題框架偏好（phonemsg-01M8S7TD04D016XZVJJ2SKJVHY + 01M8S7WQF3JXBEN17M41YQXNXE）：歷史題可行，但不純歷史，帶入現今制度或由今推古",
+      "classification": "MM明說的偏好",
+      "location": "intro 與第六節",
+      "decision": "已修改",
+      "evidence": "intro 改為今日先賢祠場景開頭再回溯 1851；第六節以 IERS 快速服務逐日觀測對照今日量測，新增第 8 項來源"
     }
   ],
   "before_hashes": {
@@ -39,10 +46,16 @@
     "manuscript.md": ""
   },
   "after_hashes": {
-    "draft.json": "2a575536976ccef16497b9cb100ace8235b6c1c59a3f2af801be6f5719a1251e",
-    "article-preview.html": "698f677d950aff84b98179fc017b32a20f61af585b8d7898af33d3dc6ad78161",
-    "reader-body.html": "dcb215c4427c914633e0883454f07f024af16190bd74259ded53d758dd241a7f",
-    "manuscript.md": "c04f92f3a2400f5110838c460aeaea8c965da0bb524d98e496ab2e05ac4d00cd"
+    "article-preview.html": "d051dced120a746f2c2329e7ce5658c6e5fff7a7a8f7b60cb0550f4cb72247be",
+    "draft.json": "04148c9871058f0e2e2f9a58defc286ea5298f184150dd4b3843ce81078b4e33",
+    "manuscript.md": "b72082a97429ae66597035247df9f4599117714fdc9c4abdfca3a30e0187e2f5",
+    "notes.md": "07503e1519edcdb818f62e5dd7d5dbce9fdb5c00bc25dc556c7bcd8f2ba47b81",
+    "publication-status.json": "66de4f0651cf495777187e7bb563c66c060d7ff4b44f4b77db60dd1f5f7f3f7a",
+    "reader-body.html": "d18034d2212024b3c3fb0780dbf4d36ef7f4da377855b6ffeb4c7c60eaaa46d6",
+    "report.md": "cf5fe3deb41de7b1f12ac7af265cb2eb8fa5fcd942a7c2b8b2939064e18aabbc",
+    "research-plan.md": "8329a65d90b5d1ffe1bbeeb60a5ebeeade0de4679371b5fa81d601f4f717aa6f",
+    "sources.md": "dc21d420bd9718b5eb49845d5092ed3c9b9cf884f7ad2114d62d7a0a7b287be7",
+    "visual-assessment.json": "fe7b6145cb48863bc511207521c5d7078acfeac72c786370929cb89a1aa4bbce"
   },
   "before_hash_note": "new composition; before state empty",
   "full_text_reread": true,

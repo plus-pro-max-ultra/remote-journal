@@ -25,3 +25,7 @@ https://world.lapla.si/en/pendulum/
 ## Foucault Pendulum，Harvard Natural Sciences Lecture Demonstrations
 https://sciencedemonstrations.fas.harvard.edu/presentations/foucault-pendulum
 從科里奧利觀點解釋擺面偏轉方向，並記錄巴黎當年觀測為每小時十一度十五分；教學演示頁，數值與博物館手冊的約略值一致。
+
+## IERS Rapid Service / Prediction Centre
+https://www.iers.org/iers/en/organization/productcentres/rapidservicepredictioncentre/rapid
+國際地球自轉服務的快速服務逐日發布地球自轉觀測結果（極移與日長變化）；此為現行大地測量業務頁，與傅科擺的演示性質不同，僅用來對照今日量測方式。
