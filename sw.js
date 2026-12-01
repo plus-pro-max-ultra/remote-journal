@@ -1,4 +1,4 @@
-const CACHE_NAME = "faraway-zine-044title-dec1-v55";
+const CACHE_NAME = "faraway-zine-045official-048preview-dec2-v57";
 const APP_SHELL = [
   "./", "./index.html", "./archive/", "./about/", "./privacy/", "./preview/",
   "./stories.js", "./assets/site.css", "./assets/site.js",
