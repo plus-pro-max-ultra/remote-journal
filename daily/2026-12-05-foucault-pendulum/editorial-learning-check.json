@@ -1,0 +1,52 @@
+{
+  "reviewed_at": "2026-12-01T20:02:42.543735+08:00",
+  "compared_gh_commit": "9475d467646d05ad0232e2d6b6e0302c2a789858",
+  "examples_version": "E01-E09/041a04c089/04217e9899 fullpairs + MM-Dec1-043/044-edits 3b213a4/dcea603/003fe61",
+  "checks": [
+    {
+      "example": "MM-Dec1-044-edits 3b213a4/dcea603",
+      "classification": "explicit preference",
+      "location": "全文",
+      "decision": "affirmative-led composition with plain wording; negations only where they carry information",
+      "evidence": "開頭直接寫景象與機制（動的其實是房間）；保留有資訊的否定（不再那麼適合圍觀、不會永遠走直線、誤讀只在極點成立）。"
+    },
+    {
+      "example": "MM-Nov30-043rejection + Dec1 title edit 003fe61",
+      "classification": "explicit preference",
+      "location": "標題與楔子",
+      "decision": "concrete scene-led title and invitation-line subtitle from primary material",
+      "evidence": "標題用具體物件提問（一顆來回擺動的金屬球），副標用先賢祠官方頁記載的邀請函原句改寫，不空泛。"
+    },
+    {
+      "example": "E01/E02/E03 draft discipline",
+      "classification": "applied rule",
+      "location": "第一、四節",
+      "decision": "dated claims attributed to their own source; no unsupported absolutes",
+      "evidence": "一六七二圭亞那、一七三八拉普蘭、一〇六次投放、二十五城市、一九三一沙龍環均繫年繫源；單一來源（沙龍環）於sources註明未查原始論文。"
+    },
+    {
+      "example": "Nov21 topic variety",
+      "classification": "explicit preference",
+      "location": "選題",
+      "decision": "new topic/angle/core question vs recent run",
+      "evidence": "044飲食社會、045商業史、046植物農業、047太空工程之後，取科學史與測量：把已知事實做成可見證據；非技藝傳授（032/034）亦非AI語言（037）。"
+    }
+  ],
+  "before_hashes": {
+    "draft.json": "",
+    "article-preview.html": "",
+    "reader-body.html": "",
+    "manuscript.md": ""
+  },
+  "after_hashes": {
+    "draft.json": "2a575536976ccef16497b9cb100ace8235b6c1c59a3f2af801be6f5719a1251e",
+    "article-preview.html": "698f677d950aff84b98179fc017b32a20f61af585b8d7898af33d3dc6ad78161",
+    "reader-body.html": "dcb215c4427c914633e0883454f07f024af16190bd74259ded53d758dd241a7f",
+    "manuscript.md": "c04f92f3a2400f5110838c460aeaea8c965da0bb524d98e496ab2e05ac4d00cd"
+  },
+  "before_hash_note": "new composition; before state empty",
+  "full_text_reread": true,
+  "facts_and_limits_preserved": true,
+  "owner_text_untouched": true,
+  "unresolved": []
+}

@@ -1,0 +1,50 @@
+{
+  "issue": "048-foucault-pendulum",
+  "status": "complete",
+  "assessed_at": "2026-12-01T20:02:42.543735+08:00",
+  "visual_role": "先賢祠實景照片顯示擺錘、刻度環與穹頂空間，連結開頭景象，不冒充1851原物。",
+  "existing_nontext_support": [],
+  "investigation": {
+    "performed": true,
+    "searches": [
+      {
+        "query_or_source": "Commons category Foucault pendulum at Panthéon, selected file pages, license tags",
+        "checked_at": "2026-12-01T20:02:42.543735+08:00",
+        "result_summary": "48檔中選2006實景照；CC BY-SA 3.0標籤與作者Rsk6400於檔案頁核對；下載1024版像素已看。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Foucault_pendulum_pantheon_paris_2006.jpg",
+      "relevance": "先賢祠實景，擺錘與刻度環可見",
+      "decision": "selected",
+      "reason": "真實場景，非示意圖；權利可核。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Foucault_pendulum_pantheon_paris_2006.jpg",
+        "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+        "credit": "Rsk6400 via Wikimedia Commons"
+      },
+      "caption": "Rsk6400攝於2006年，本刊未裁切調色；圖說註明為1995重置裝置非1851原物。",
+      "alt": "先賢祠內部，金屬球懸在圓形刻度環上方",
+      "layout": "1024x768,max640px"
+    }
+  ],
+  "decision": {
+    "outcome": "photos",
+    "rationale": "一張實景照片直接支撐。",
+    "selected_candidate_urls": [
+      "https://commons.wikimedia.org/wiki/File:Foucault_pendulum_pantheon_paris_2006.jpg"
+    ]
+  },
+  "verification": {
+    "pixels": "inspected",
+    "evidence": [
+      "/downloads/048-prepared/p048-top-390.png",
+      "/downloads/048-prepared/p048-fig-390.png",
+      "/downloads/048-prepared/p048-top-1440.png"
+    ]
+  },
+  "unresolved": []
+}

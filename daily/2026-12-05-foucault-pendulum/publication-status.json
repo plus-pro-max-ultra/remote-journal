@@ -1,0 +1,8 @@
+{
+  "issue": "048-foucault-pendulum",
+  "nominal_date": "2026-12-05",
+  "planned_gh_review_date": "2026-12-02",
+  "status": "prepared_pending_gh_staging",
+  "not_published_to_gh": true,
+  "not_published_to_main": true
+}
