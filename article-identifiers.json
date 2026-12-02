@@ -1,5 +1,5 @@
 {
-  "description": "001–045official;046–048review;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–046official;047–049review;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -48,6 +48,7 @@
     "lloyds-coffeehouse": "045-lloyds-coffeehouse",
     "vanilla": "046-vanilla",
     "solar-sails": "047-solar-sails",
-    "foucault-pendulum": "048-foucault-pendulum"
+    "foucault-pendulum": "048-foucault-pendulum",
+    "receipt-lottery": "049-receipt-lottery"
   }
 }
