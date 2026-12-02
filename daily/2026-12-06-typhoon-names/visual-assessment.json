@@ -1,0 +1,49 @@
+{
+  "issue": "049-typhoon-names",
+  "status": "complete",
+  "assessed_at": "2026-12-02T20:01:25.944182+08:00",
+  "visual_role": "颱風摩羯的衛星影像呈現颱風名字所指的天氣系統，並標出華南、海南、越南與菲律賓位置，連結第五節除名例子。",
+  "existing_nontext_support": [],
+  "investigation": {
+    "performed": true,
+    "searches": [
+      {
+        "query_or_source": "Commons 颱風Yagi類別、NASA Earth Observatory 影像頁與NASA媒體使用指引",
+        "checked_at": "2026-12-02T20:01:25.944182+08:00",
+        "result_summary": "選NASA Earth Observatory 2024-09-05 Terra MODIS影像；NASA指引說明其內容一般不受美國著作權保護，需註明來源，並檢視720x700像素。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/southeast-china-braces-for-yagi-153288/",
+      "relevance": "摩羯衛星影像，標示地名與比例尺",
+      "decision": "selected",
+      "reason": "官方影像，與第五節除名例子直接相關。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://science.nasa.gov/earth/earth-observatory/southeast-china-braces-for-yagi-153288/",
+        "license": "NASA content generally not subject to copyright in the US; credit NASA Earth Observatory (NASA media usage guidelines, nasa.gov brand center)",
+        "credit": "NASA Earth Observatory image by Michala Garrison, MODIS data from NASA EOSDIS LANCE and GIBS/Worldview"
+      },
+      "caption": "NASA Earth Observatory，Michala Garrison製作；本刊未裁切調色。",
+      "alt": "衛星影像：颱風摩羯的螺旋雲系位於南海上空",
+      "layout": "720x700,max640px"
+    }
+  ],
+  "decision": {
+    "outcome": "photos",
+    "rationale": "一張官方衛星影像直接支撐第五節。",
+    "selected_candidate_urls": [
+      "https://science.nasa.gov/earth/earth-observatory/southeast-china-braces-for-yagi-153288/"
+    ]
+  },
+  "verification": {
+    "pixels": "inspected",
+    "evidence": [
+      "/downloads/048-prepared/p049-top-390.png",
+      "/downloads/048-prepared/p049-fig-390.png"
+    ]
+  },
+  "unresolved": []
+}
