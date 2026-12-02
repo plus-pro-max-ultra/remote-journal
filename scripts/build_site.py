@@ -6,7 +6,7 @@ from apply_verification_meta import apply as apply_verification_meta
 ROOT=Path(__file__).resolve().parents[1]
 def main():
     apply_verification_meta(ROOT)
-    files=['404.html','about','archive','articles','assets','favicon-16.png','favicon-32.png','feed.xml','icon-180.png','icon-192.png','icon-512.png','index.html','manifest.webmanifest','preview','privacy','robots.txt','sitemap.xml','stories.js','sw.js','article-identifiers.json']
+    files=['404.html','about','archive','articles','assets','favicon-16.png','favicon-32.png','feed.xml','icon-180.png','icon-192.png','icon-512.png','index.html','manifest.webmanifest','preview','privacy','robots.txt','ads.txt','sitemap.xml','stories.js','sw.js','article-identifiers.json']
     mapping=json.loads((ROOT/'article-identifiers.json').read_text())['aliases']
     for old,new in mapping.items():
         assert (ROOT/'articles'/new/'index.html').is_file(),new
@@ -19,7 +19,7 @@ def main():
         page=(ROOT/'articles'/story['id']/'index.html').read_text()
         assert 'reader-body' in page and 'class="sources"' in page,story['id']
         assert '品質控管' not in page,story['id']
-        assert 'https://journal-for-far.learnman.workers.dev/articles/'+story['id']+'/' in page,story['id']
+        assert 'https://journal-for-far.pages.dev/articles/'+story['id']+'/' in page,story['id']
     for filename in ['feed.xml','sitemap.xml']:
         assert '017-antibiotic-course' in (ROOT/filename).read_text()
         assert '018-seven-day-week' in (ROOT/filename).read_text()
