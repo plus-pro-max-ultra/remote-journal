@@ -1,0 +1,70 @@
+{
+  "reviewed_at": "2026-12-02T22:07:23.783462+08:00",
+  "compared_gh_commit": "90e9881dbc55b1be00f86e6532de117f562073ef",
+  "examples_version": "E01-E09/041a04c089/04217e9899 fullpairs + MM-Dec1-043/044-edits 3b213a4/dcea603/003fe61",
+  "checks": [
+    {
+      "example": "MM Dec1 044 edits (3b213a4/dcea603) + Dec2 045 edits (c1f96ca)",
+      "classification": "explicit preference",
+      "location": "全文",
+      "decision": "plain human-motive wording, affirmative-led statements, concrete verbs",
+      "evidence": "句子以主動事實起頭（營業稅依銷售額計算、獎金出自營業稅）；動詞用研擬、提撥、歸戶、增開；沒有堆疊否定，否定只出現在帶來資訊處（史料沒有拆分來源）。"
+    },
+    {
+      "example": "MM 2026-12-02 選題框架偏好 (phonemsg-01M8S7TD04D016XZVJJ2SKJVHY, 01M8S7WQF3JXBEN17M41YQXNXE)",
+      "classification": "MM明說的偏好",
+      "location": "選題與開頭",
+      "decision": "applied",
+      "evidence": "主題是現行制度，從今日結帳的「發票存載具嗎」與單數月二十五日開獎開頭，再回溯一九五一年，由今推古；非歷史源流題。"
+    },
+    {
+      "example": "Nov21 topic variety + duplicate scan",
+      "classification": "explicit preference",
+      "location": "選題",
+      "decision": "replaced duplicate topic",
+      "evidence": "初版颱風命名與011重複而撤回；新題已掃描001至048標題與審閱草稿，無同主題；核心問題（誘因設計如何讓顧客參與查核）與044至048不同。"
+    },
+    {
+      "example": "E01/E02/E03 draft discipline",
+      "classification": "applied rule",
+      "location": "第三節",
+      "decision": "attribute and limit claims",
+      "evidence": "百分之七十五標為財政部史料的整年稅收數字並說明未拆分；碩士論文只讀摘要並引作者的「可能」；明說相關不等於因果；三立的預算數字標明為新聞整理。"
+    },
+    {
+      "example": "MM Nov6/Nov15 evidence-scope and negation guidance",
+      "classification": "explicit preference",
+      "location": "第四、六節",
+      "decision": "qualification advances understanding",
+      "evidence": "「只能說明錢從哪裡來，不能直接回答划不划算」推進讀者理解資料界線；「沒拿到統一發票不一定代表店家違規」補上小規模營業人的資訊。"
+    }
+  ],
+  "before_hashes": {
+    "article-preview.html": "",
+    "draft.json": "",
+    "manuscript.md": "",
+    "notes.md": "",
+    "reader-body.html": "",
+    "report.md": "",
+    "research-plan.md": "",
+    "sources.md": "",
+    "visual-assessment.json": ""
+  },
+  "after_hashes": {
+    "article-preview.html": "512496ac06fde8a5c857ba58fe81e0697af73885130af4608ace73e46be1e79f",
+    "draft.json": "c7800919d00e880bf5a5acab2f76bef18610879d954af89669ec339c9f7c0660",
+    "manuscript.md": "93534eed06861ee3fb157e9e072d0dba640633fd440e0b07fafc725c0a542165",
+    "notes.md": "d26cadfe9cf49cf8185a4f73b1cdea6c7f0a788bad343720b50e673aa4d21523",
+    "publication-status.json": "cfb06b40530a0f641a3a7b3740a402afdb0d2b43196ca9fa81ebfc8c4d3b31b0",
+    "reader-body.html": "6f29295b57c42c5646ddc46723c5db1164bccb3c11a93ca76e1b93e1340161ee",
+    "report.md": "c08b073a2063f65f9a9fe08c60561cea2d285b57379d1cb6f31dff486815422e",
+    "research-plan.md": "c6e5cd5dbb3add3be44d65484a0404b8f9d5a2dc2f8ef1bce4547a43a75bae87",
+    "sources.md": "4d59cd14633915ab97faf5bd96143ce55597af7cf84b8a6b63a17b83eec517b8",
+    "visual-assessment.json": "dcd378e7056c0e284125db23832ffbbc3aefb1f03eb81de4a0ad174b13a2c5ab"
+  },
+  "before_hash_note": "new composition; before state empty",
+  "full_text_reread": true,
+  "facts_and_limits_preserved": true,
+  "owner_text_untouched": true,
+  "unresolved": []
+}

@@ -1,0 +1,49 @@
+{
+  "issue": "049-receipt-lottery",
+  "status": "complete",
+  "assessed_at": "2026-12-02T22:06:52.793045+08:00",
+  "visual_role": "電子發票證明聯範例，讓讀者看到發票號碼、金額、隨機碼與QR Code，連結第五節從紙本到載具的內容。",
+  "existing_nontext_support": [],
+  "investigation": {
+    "performed": true,
+    "searches": [
+      {
+        "query_or_source": "Wikimedia Commons Uniform Invoice (Taiwan) 類別與檔案頁",
+        "checked_at": "2026-12-02T22:06:52.793045+08:00",
+        "result_summary": "選Littlebtc製作的電子發票範例SVG，檔案頁載明CC0；轉PNG 480x758，已檢視原圖像素。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Taiwan_Uniform_E-invoice_Example.svg",
+      "relevance": "電子發票證明聯示意",
+      "decision": "selected",
+      "reason": "CC0授權、內容為示範資料，無真實店家或個資。",
+      "rights": {
+        "status": "verified",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taiwan_Uniform_E-invoice_Example.svg",
+        "license": "CC0 1.0 Universal Public Domain Dedication",
+        "credit": "Littlebtc, Wikimedia Commons, 2018-06-08"
+      },
+      "caption": "電子發票證明聯範例。Littlebtc製作，CC0；店名與號碼為示範用。",
+      "alt": "電子發票證明聯範例：上方是店名、期別與發票號碼，下方有條碼和兩個 QR Code。",
+      "layout": "480x758,max320px"
+    }
+  ],
+  "decision": {
+    "outcome": "photos",
+    "rationale": "一張範例圖直接說明電子發票樣貌。",
+    "selected_candidate_urls": [
+      "https://commons.wikimedia.org/wiki/File:Taiwan_Uniform_E-invoice_Example.svg"
+    ]
+  },
+  "verification": {
+    "pixels": "inspected",
+    "evidence": [
+      "/downloads/048-prepared/p049b-top-390.png",
+      "/downloads/048-prepared/p049b-fig-390.png"
+    ]
+  },
+  "unresolved": []
+}
