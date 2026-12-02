@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30T12:30:27.507770+08:00",
+  "authority": "phonemsg-01M8NBDJ1ADA4YY7AEAXZ54PQK",
+  "source_gh": "bc4eb3552212ee3b3699535e9846de9b21330ada",
+  "official_issue": "043-frigatebird-sleep",
+  "schedule": {
+    "043": "2026-11-30",
+    "044": "2026-12-01",
+    "045": "2026-12-02",
+    "046": "2026-12-03"
+  },
+  "older_001_042_html_exact": true,
+  "owner_edits_since_review": false,
+  "latest_pairs_reread": [
+    "041-owner-a04c089.json",
+    "042-owner-17e9899.json"
+  ],
+  "rejected_and_rewritten_full_manuscripts_reread": true,
+  "application": "043rewritten structure foregrounds flight/feeding/airflow before instruments; ending returns to bird.044full reread preserves actual editorial, printing and advertising work; no new prose revision made in this publication run. Not claimed as additional demonstrated improvement.",
+  "nofinetuning_reminder": true,
+  "subsequent_three_day_previews": true
+}

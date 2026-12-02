@@ -1,0 +1,97 @@
+{
+  "timezone": "Asia/Taipei",
+  "issues": [
+    {
+      "date": "2026-10-25",
+      "number": "007",
+      "id": "webb-l2"
+    },
+    {
+      "date": "2026-10-26",
+      "number": "008",
+      "id": "smallpox"
+    },
+    {
+      "date": "2026-10-27",
+      "number": "009",
+      "id": "comet-windows"
+    },
+    {
+      "date": "2026-10-28",
+      "number": "010",
+      "id": "daylight-saving-time"
+    },
+    {
+      "date": "2026-10-29",
+      "number": "011",
+      "id": "typhoon-names"
+    },
+    {
+      "date": "2026-10-30",
+      "number": "012",
+      "id": "power-frequency"
+    },
+    {
+      "date": "2026-10-31",
+      "number": "013",
+      "id": "runway-numbers"
+    },
+    {
+      "date": "2026-11-01",
+      "number": "014",
+      "id": "escalator-stand-walk"
+    },
+    {
+      "date": "2026-11-02",
+      "number": "015",
+      "id": "movie-popcorn"
+    },
+    {
+      "date": "2026-11-03",
+      "number": "016",
+      "id": "survivorship-bias"
+    },
+    {
+      "date": "2026-11-06",
+      "number": "017",
+      "id": "antibiotic-course",
+      "release_type": "confirmed_batch",
+      "original_prepared_date": "2026-11-04"
+    },
+    {
+      "date": "2026-11-06",
+      "number": "018",
+      "id": "seven-day-week",
+      "release_type": "confirmed_batch",
+      "original_prepared_date": "2026-11-05"
+    },
+    {
+      "date": "2026-11-07",
+      "number": "020",
+      "id": "river-personhood",
+      "release_type": "proofread_approved",
+      "approval_message_id": "phonemsg-01M6T9DXTJPGH829SZJ2S522QJ",
+      "correction_approval_message_id": "phonemsg-01M6T9H23KYQMQVH3DN8QNMRRT"
+    }
+  ],
+  "current_official_release": {
+    "scheduled_date": "2026-11-14",
+    "number": "027",
+    "id": "027-juror-research",
+    "authority": "phonemsg-01M70C8H0Q4XD8AVX932SD6KHW",
+    "source_gh_commit": "c41d287953532503d64a40007690fec36b605dde",
+    "owner_finetuning_detected": true,
+    "owner_finetuning_commits": [
+      "6f4f77f"
+    ],
+    "status": "prepared_for_deploy",
+    "excluded": "028futuredate;15unscheduledreviewdrafts"
+  },
+  "production_rule": {
+    "source_message_id": "phonemsg-01M70C8H0Q4XD8AVX932SD6KHW",
+    "gh_review": "one calendar day before scheduled issue date",
+    "main_release": "automatic on scheduled issue date regardless manual edits or change requests; preserve edits and handle requested corrections",
+    "no_finetuning": "separate reminder to MM, not a release blocker",
+    "morning_deadline": "08:00 Asia/Taipei for current-main and next-gh verified delivery"
+  }
+}
