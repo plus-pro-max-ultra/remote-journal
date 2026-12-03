@@ -49,6 +49,7 @@
     "vanilla": "046-vanilla",
     "solar-sails": "047-solar-sails",
     "foucault-pendulum": "048-foucault-pendulum",
-    "receipt-lottery": "049-receipt-lottery"
+    "receipt-lottery": "049-receipt-lottery",
+    "rain-probability": "050-rain-probability"
   }
 }
