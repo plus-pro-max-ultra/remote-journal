@@ -124,3 +124,5 @@ figcaption,.story-fig figcaption{font-size:12px}
 .top-actions a[href$="about/"]{display:none}
 .topbar{gap:6px}
 }
+@media(min-width:761px){.filters{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}}
+@media(max-width:480px){body[data-page="home"] .brandeng{display:none}}
