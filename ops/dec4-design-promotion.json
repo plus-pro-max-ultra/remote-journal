@@ -3,5 +3,6 @@
   "approval": "MM phonemsg-01M8YGZB4TJN590BJKKW3QW0E6 (2026-12-04 01:59 Taipei), earlier direction phonemsg-01M8Y6H0H63APCV7Z9E781RFS6 and phonemsg-01M8XH1QVNTG3SDRT6QT6F764N",
   "scope": "Design pass promoted to official: 12 categories (article meta, index, archive, preview, feed, stories.js, content JSON), type floor 12px, tap targets, skip link and landmarks, h1 on page heads, back-to-top button, edition-status banner removed, mobile dek 15px, mobile section headings kept at old size, sw cache faraway-zine-design-dec4-v65",
   "keywords": "unchanged and searchable",
-  "article_text": "unchanged"
+  "article_text": "unchanged",
+  "preview_page": "MM phonemsg-01M8YM97QSEVEGWY36F36EXYAS: removed stale preview intro line, empty prose section and empty block; page keeps the 018/017 list"
 }
