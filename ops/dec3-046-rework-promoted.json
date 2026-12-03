@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-03T15:32:13.064088+08:00",
+  "issue": "046-vanilla",
+  "kind": "rework-promoted-to-official",
+  "authority": "phonemsg-01M8XD0CGTEP0BS7TNM46Q35KK (MM 好, replying to main question phonemsg-01M8WYPETHJSKVR7XK1QPD8PNY asking whether the rework replaces official)",
+  "source_gh": "45564e363fd747599271438df7fba80a30b3a468",
+  "changes": "main 046 page replaced with rework (meta 改寫刊出, span 已正式刊出, canonical pages.dev); main stories/index/archive/feed titles+subtitle+tags+data-search updated; gh index topics JSON + topic row + note updated to match official; gh article page keeps preview state per 045 convention; sw bumped both",
+  "pages_dev_reupload": "pending"
+}
