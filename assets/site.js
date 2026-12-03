@@ -271,4 +271,16 @@
       note.addEventListener("input", function () { setNote(id, note.value); });
     }
   }
+
+  // back-to-top button (icon only)
+  (function () {
+    if (document.querySelector(".totop")) return;
+    var b = document.createElement("button");
+    b.className = "totop"; b.type = "button"; b.setAttribute("aria-label", "回到最上方");
+    b.innerHTML = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l5-5 5 5"/></svg>';
+    b.addEventListener("click", function () { window.scrollTo({ top: 0, left: 0, behavior: "smooth" }); });
+    document.body.appendChild(b);
+    function upd() { b.classList.toggle("show", (window.pageYOffset || document.documentElement.scrollTop) > 700); }
+    window.addEventListener("scroll", upd, { passive: true }); upd();
+  })();
 })();
