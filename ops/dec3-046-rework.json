@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-03T11:18:35.933923+08:00",
+  "issue": "046-vanilla",
+  "kind": "rework-preview",
+  "authority_request": "phonemsg-01M8WY3JFY38J3CZHTKXE1QTXK",
+  "rule_confirmed": "phonemsg-01M8WYCJ4RYJX3S03G91ZJHTGY",
+  "new_title": "蘭花如何變成香草？",
+  "scope": "gh-pages only; main/official untouched pending MM decision",
+  "changes": "retitle; rebuild 6 sections around title question; keep S5/S6 with minimal edits; drop insect-pollination sections and PLOS source; sources 7 to 6; index/archive/feed titles updated except official-linking topic row and topics JSON",
+  "claim_checks": "all claims re-verified against EP656/HS1348/Kew/Plants2024/Fruits2006/Reunion1999 full text; dropped unsupported whole-raceme-more-common wording"
+}
