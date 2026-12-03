@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-03T16:43:35.839063+08:00",
+  "authority": "phonemsg-01M8XH1QVNTG3SDRT6QT6F764N + phonemsg-01M8XH3AC89TTJ75BJ4MSVWVPH (relayed by main)",
+  "scope": "gh-pages preview only; main/official untouched pending MM approval",
+  "items": [
+    "figcaption 13px->12px desktop, 11px mobile",
+    "reader action buttons smaller",
+    "mobile h1 38px/600 vs h2 21px with top rule; dek 15px muted with rust left bar",
+    "home category chips single scrollable row (interim; tag audit proposal pending)",
+    "edition-status banner removed from index.html + css",
+    "icon-only back-to-top (site.js/site.css)"
+  ],
+  "tag_audit": "36 categories, 22 singletons; 186 distinct article tags, 180 used once; proposal sent to main, no restructure yet"
+}
