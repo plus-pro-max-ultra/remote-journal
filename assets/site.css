@@ -97,7 +97,7 @@ figcaption,.story-fig figcaption{font-size:12px;line-height:1.7}
 @media(max-width:760px){
 figcaption,.story-fig figcaption{font-size:11px}
 .reader h1{font-size:38px;line-height:1.22;font-weight:600;letter-spacing:-.03em;margin:12px 0 18px}
-.dek{font-size:15px;line-height:1.85;color:var(--muted);border-left:2px solid var(--rust);padding-left:13px}
+.dek{font-size:15px;line-height:1.85;color:#59645d;border-left:2px solid var(--rust);padding-left:13px}
 .reader-body h2{font-size:21px;line-height:1.45;margin:38px 0 10px;padding-top:14px;border-top:1px solid var(--line);letter-spacing:0}
 .reader-body h2:first-child{border-top:0;padding-top:0}
 }
