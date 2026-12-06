@@ -1,5 +1,5 @@
 {
-  "description": "001–049official;050–052review;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–049official;050–053review;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -52,6 +52,7 @@
     "receipt-lottery": "049-receipt-lottery",
     "rain-probability": "050-rain-probability",
     "bridge-expansion-joint": "051-bridge-expansion-joint",
-    "body-temperature": "052-body-temperature"
+    "body-temperature": "052-body-temperature",
+    "coin-edge": "053-coin-edge"
   }
 }
