@@ -1,5 +1,5 @@
 {
-  "description": "Official001–051;052–054 preview only, excluded.",
+  "description": "Official001–052;053–055 preview only, excluded.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -51,6 +51,7 @@
     "foucault-pendulum": "048-foucault-pendulum",
     "receipt-lottery": "049-receipt-lottery",
     "rain-probability": "050-rain-probability",
-    "bridge-expansion-joint": "051-bridge-expansion-joint"
+    "bridge-expansion-joint": "051-bridge-expansion-joint",
+    "body-temperature": "052-body-temperature"
   }
 }
