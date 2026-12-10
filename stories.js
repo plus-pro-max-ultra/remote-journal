@@ -5423,5 +5423,79 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-10"
+  },
+  {
+    "id": "054-granary-rat-guard",
+    "num": "054",
+    "date": "2026-12-11",
+    "title": "穀倉的柱子上，為什麼要裝一塊圓板？",
+    "subtitle": "倉底抬高了，老鼠還是能沿著柱子往上爬。圓板擋的，正是這條路。",
+    "category": "建築與設計",
+    "tags": [
+      "穀倉",
+      "防鼠",
+      "高床式建築",
+      "原住民族"
+    ],
+    "minutes": 5,
+    "related": [],
+    "intro": "英格蘭南部漢普郡的莊園農場（Manor Farm）有一座木造穀倉。木牆下露出一排矮石柱，每根石柱上都頂著一塊向外伸出的石帽。從側面看，石帽比柱子寬了好一截。想從地面沿著柱子摸到倉底，到了石帽下方，手就不能繼續直直往上。老鼠走的也是這條路。",
+    "body": "\n<p>英格蘭南部漢普郡的莊園農場（Manor Farm）有一座木造穀倉。木牆下露出一排矮石柱，每根石柱上都頂著一塊向外伸出的石帽。從側面看，石帽比柱子寬了好一截。想從地面沿著柱子摸到倉底，到了石帽下方，手就不能繼續直直往上。老鼠走的也是這條路。</p>\n<figure class=\"article-figure\" style=\"max-width:640px;margin:2rem auto\"><img src=\"../../assets/img/054-manor-farm-granary.jpg\" width=\"640\" height=\"427\" loading=\"lazy\" alt=\"英格蘭漢普郡一座木造穀倉架在有寬石帽的石柱上\" style=\"display:block;width:100%;height:auto\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">漢普郡莊園農場的穀倉。石柱上方的石帽比柱身寬。攝影：Peter Facey，<a href=\"https://commons.wikimedia.org/wiki/File:Staddle_stone_barn_at_Manor_Farm,_Church_Lane_-_geograph.org.uk_-_738504.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，<a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 2.0</a>，未裁切或改作。</figcaption></figure>\n<h2>一、倉離了地，柱子還在</h2>\n<p>把穀物抬離地面，倉底就有空氣流通。英格蘭亨格福德的老海沃德農場有一座十七世紀的穀倉，底下有十二顆墊石，讓空氣穿過倉底，免得穀物受潮。可是一根支柱從地面接到倉底，對老鼠來說，也是一條現成的路。倉底留出了空隙，柱子上還得設法把這條路截斷。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<h2>二、圓板把落腳處移到柱身之外</h2>\n<p>防鼠板套在柱子上，板緣向外伸。鼠沿柱身上爬，先碰到的是板底，下一個抓得住的地方卻在柱身外側。要繞上去，牠得離開原來貼著的柱面，沿板底往外，再翻過板緣。擋板的作用不在於把倉再抬高一點，而是讓支柱不再有一面能一路攀到頂。英格蘭為何把傳統穀倉的墊石做成蘑菇形？寬石帽配上細柱身，正是為了阻斷這條路。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<h2>三、石帽和穿孔的圓板</h2>\n<p>同樣的做法也能從台灣的穀倉上看出來。臺灣原住民族文化園區展示的泰雅族穀倉，是在木柱上裝圓形防鼠板，架高的倉壁則用當地取得的箭竹、孟竹或五節芒等材料。<sup><a href=\"#src-3\">[3]</a></sup> 屏東泰武舊佳平的排灣族穀倉紀錄裡，柱上那塊中間穿孔的圓石板叫 kiriv。倉裡存的是小米、芋頭乾等乾糧。<sup><a href=\"#src-4\">[4]</a></sup> 英格蘭的石帽坐在石柱上，排灣族這座穀倉的石板則套在木柱上。支撐的做法不同，柱身和倉底之間卻都多了一段伸出去的板緣。</p>\n<h2>四、一塊板只擋得住一條路</h2>\n<p>黑鼠也會在倉庫的屋頂附近築巢。糧食被牠吃掉的部分還能秤重，沾到糞尿的部分卻可能整批不能用。因此到了門縫、通風口或屋頂和牆的接縫，防鼠又成了另一件事：破口得修，支柱上的板替不了。<sup><a href=\"#src-5\">[5]</a></sup> 再看穀倉下面那一圈空地，就看得出這個構造各處怎麼分工：地面與倉底之間留給空氣，柱子最上頭那塊圓板，則留下一道鼠不易跨過的轉折。</p>\n",
+    "sections": [
+      {
+        "heading": "一、倉離了地，柱子還在",
+        "paragraphs": [
+          "把穀物抬離地面，倉底就有空氣流通。英格蘭亨格福德的老海沃德農場有一座十七世紀的穀倉，底下有十二顆墊石，讓空氣穿過倉底，免得穀物受潮。可是一根支柱從地面接到倉底，對老鼠來說，也是一條現成的路。倉底留出了空隙，柱子上還得設法把這條路截斷。"
+        ]
+      },
+      {
+        "heading": "二、圓板把落腳處移到柱身之外",
+        "paragraphs": [
+          "防鼠板套在柱子上，板緣向外伸。鼠沿柱身上爬，先碰到的是板底，下一個抓得住的地方卻在柱身外側。要繞上去，牠得離開原來貼著的柱面，沿板底往外，再翻過板緣。擋板的作用不在於把倉再抬高一點，而是讓支柱不再有一面能一路攀到頂。英格蘭為何把傳統穀倉的墊石做成蘑菇形？寬石帽配上細柱身，正是為了阻斷這條路。"
+        ]
+      },
+      {
+        "heading": "三、石帽和穿孔的圓板",
+        "paragraphs": [
+          "同樣的做法也能從台灣的穀倉上看出來。臺灣原住民族文化園區展示的泰雅族穀倉，是在木柱上裝圓形防鼠板，架高的倉壁則用當地取得的箭竹、孟竹或五節芒等材料。 屏東泰武舊佳平的排灣族穀倉紀錄裡，柱上那塊中間穿孔的圓石板叫 kiriv。倉裡存的是小米、芋頭乾等乾糧。 英格蘭的石帽坐在石柱上，排灣族這座穀倉的石板則套在木柱上。支撐的做法不同，柱身和倉底之間卻都多了一段伸出去的板緣。"
+        ]
+      },
+      {
+        "heading": "四、一塊板只擋得住一條路",
+        "paragraphs": [
+          "黑鼠也會在倉庫的屋頂附近築巢。糧食被牠吃掉的部分還能秤重，沾到糞尿的部分卻可能整批不能用。因此到了門縫、通風口或屋頂和牆的接縫，防鼠又成了另一件事：破口得修，支柱上的板替不了。 再看穀倉下面那一圈空地，就看得出這個構造各處怎麼分工：地面與倉底之間留給空氣，柱子最上頭那塊圓板，則留下一道鼠不易跨過的轉折。"
+        ]
+      }
+    ],
+    "reflection": "下次看到一座架高的老屋或倉房，不妨沿著柱子找一遍：如果從地面出發，哪裡還能繼續往上？假如在倉邊靠上一塊木板，原先的防鼠設計還管用嗎？",
+    "sources": [
+      {
+        "title": "Granary at Old Hayward Farm，Historic England",
+        "url": "https://historicengland.org.uk/education/schools-resources/educational-images/granary-at-old-hayward-farm-old-hayward-lane-hungerford-5379",
+        "supports": "記錄亨格福德的十七世紀穀倉，四組共十二顆墊石使倉底通風，減少穀物受潮。"
+      },
+      {
+        "title": "Agricultural Buildings Listing Selection Guide，Historic England",
+        "url": "https://historicengland.org.uk/images-books/publications/dlsg-agricultural-buildings/heag122-agricultural-buildings-lsg",
+        "supports": "說明英格蘭傳統穀倉的蘑菇形墊石用來阻擋老鼠沿支撐爬上去。"
+      },
+      {
+        "title": "泰雅族傳統家屋，臺灣原住民族文化園區",
+        "url": "https://www.tacp.gov.tw/cultural-park/introduction/21",
+        "supports": "所載穀倉為高架式建築，木柱裝圓形防鼠板，並記錄倉壁在地取材。"
+      },
+      {
+        "title": "排灣族：泰武鄉舊佳平部落文化生態園區：穀倉，數位典藏與數位學習聯合目錄",
+        "url": "https://catalog.digitalarchives.tw/item/00/43/4b/2f.html",
+        "supports": "記錄木柱、中央穿孔的圓石板 kiriv，以及以小米、芋頭乾等為主的儲藏物。"
+      },
+      {
+        "title": "Manual of the prevention of post-harvest grain losses: Rodent pests，FAO",
+        "url": "https://www.fao.org/4/x5065e/x5065E0j.htm",
+        "supports": "黑鼠善攀爬且常在倉庫屋頂附近築巢；糞尿污染可能讓整批糧食報廢；新倉防鼠要注意門、通風口和屋頂接縫。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-11"
   }
 ];
