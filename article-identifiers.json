@@ -1,5 +1,5 @@
 {
-  "description": "001–049official;050–058review;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–049official;050–059review;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -58,6 +58,7 @@
     "bubble-tea-emoji": "055-bubble-tea-emoji",
     "aurora-forecast": "056-aurora-forecast",
     "track-gauge": "057-track-gauge",
-    "double-line-notes": "058-double-line-notes"
+    "double-line-notes": "058-double-line-notes",
+    "traffic-loop": "059-traffic-loop"
   }
 }
