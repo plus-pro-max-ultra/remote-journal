@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-11T12:05:00+08:00",
+  "issues": [
+    "051-bridge-expansion-joint",
+    "052-body-temperature",
+    "053-coin-edge",
+    "054-granary-rat-guard"
+  ],
+  "kind": "depth-repair replacements",
+  "source_gh": "95d8427",
+  "owner_instruction": "phonemsg-01M9HM7TXT0XW5FA922KEAD443"
+}
