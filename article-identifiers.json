@@ -1,5 +1,5 @@
 {
-  "description": "Official001–054;055–057 preview only, excluded.",
+  "description": "001–055official;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -54,6 +54,7 @@
     "bridge-expansion-joint": "051-bridge-expansion-joint",
     "body-temperature": "052-body-temperature",
     "coin-edge": "053-coin-edge",
-    "granary-rat-guard": "054-granary-rat-guard"
+    "granary-rat-guard": "054-granary-rat-guard",
+    "bubble-tea-emoji": "055-bubble-tea-emoji"
   }
 }
