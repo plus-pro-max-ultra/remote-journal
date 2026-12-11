@@ -5164,14 +5164,14 @@ window.FARAWAY_STORIES = [
         "supports": "降雨門檻為至少 0.1 毫米；機率與降雨強度、累積雨量不同。"
       },
       {
-        "title": "Probabilistic Forecasting: A Primer，美國國家強風暴實驗室",
-        "url": "https://www.nssl.noaa.gov/users/brooks/public_html/prob/Probability.html",
-        "supports": "第三節：單筆結果不能判定預報表現；可靠度檢查預報機率與實際頻率是否相近，並非整體表現的唯一面向。"
-      },
-      {
         "title": "Glossary of Forecast Verification Metrics，美國國家氣象局",
         "url": "https://www.weather.gov/media/owp/oh/rfcdev/docs/Glossary_Forecast_Verification_Metrics.pdf",
         "supports": "白氏計分是預報機率與二元結果的均方誤差；本文的單筆算例由定義推得。"
+      },
+      {
+        "title": "Probabilistic Forecasting: A Primer，美國國家強風暴實驗室",
+        "url": "https://www.nssl.noaa.gov/users/brooks/public_html/prob/Probability.html",
+        "supports": "第三節：單筆結果不能判定預報表現；可靠度檢查預報機率與實際頻率是否相近，並非整體表現的唯一面向。"
       },
       {
         "title": "從定量降水預報、定量降水機率預報到機率定量降水預報，黃椿喜等，2014",
