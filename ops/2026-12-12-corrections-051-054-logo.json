@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-12T11:15:00+08:00",
+  "change": "corrections-051-052-053-054-and-homepage-logo",
+  "owner_instruction": "phonemsg-01M9M3J70W4KRMR07Q0B2965K4",
+  "scope": {
+    "051-bridge-expansion-joint": "revised copy from gh-pages review (official date kept 2026-12-08)",
+    "052-body-temperature": "study interpretation correction (pooled raw readings vs modeled baselines)",
+    "053-coin-edge": "revised copy from gh-pages review (official date kept 2026-12-10)",
+    "054-granary-rat-guard": "revised copy from gh-pages review (official date kept 2026-12-11)",
+    "index.html": "homepage logo inline brandmark (preview fix 073b4e8)"
+  },
+  "source_gh": "63ff8b0b3509aa3937468a31b84a21d1923e6ff8",
+  "not_included": "050 replacement draft (held for review); unpublished issues keep scheduled dates"
+}
