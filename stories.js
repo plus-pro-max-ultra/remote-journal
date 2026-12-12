@@ -5183,6 +5183,59 @@ window.FARAWAY_STORIES = [
     "official_date": null
   },
   {
+    "id": "050-calcutta-icehouse",
+    "num": "050",
+    "date": "2026-12-12",
+    "title": "冰從美國運到印度，為什麼還得趕著卸船？",
+    "subtitle": "湖冰在船艙裡撐了幾個月。到了加爾各答，能不能趕快送進冰庫，卻得先看海關讓不讓過。",
+    "category": "社會與城市",
+    "tags": [
+      "冰庫",
+      "加爾各答",
+      "港口"
+    ],
+    "minutes": 5,
+    "related": [],
+    "intro": "1833 年 9 月，一船從波士頓來的冰到了加爾各答。船在海上走了約四個月，冰還沒化完。替這批貨出面交涉的威廉・羅傑斯，卻怕它到了碼頭才來不及搬。他寫信給海關：冰要是拆開來等過磅，在岸上化掉的，可能比整趟船程融掉的還多。隔天海關回覆，可以讓貨直接送進倉庫，不必照一般貨物的程序在碼頭等；有需要，也可以安排夜間搬運。至於這批冰是不是夜裡卸的，這封回信沒有交代。但一船貨走了那麼遠，為什麼離冰庫只剩一小段路，反而最怕耽擱？",
+    "body": "<p>1833 年 9 月，一船從波士頓來的冰到了加爾各答。船在海上走了約四個月，冰還沒化完。替這批貨出面交涉的威廉・羅傑斯，卻怕它到了碼頭才來不及搬。他寫信給海關：冰要是拆開來等過磅，在岸上化掉的，可能比整趟船程融掉的還多。隔天海關回覆，可以讓貨直接送進倉庫，不必照一般貨物的程序在碼頭等；有需要，也可以安排夜間搬運。至於這批冰是不是夜裡卸的，這封回信沒有交代。但一船貨走了那麼遠，為什麼離冰庫只剩一小段路，反而最怕耽擱？<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<h2>一、船艙裡的冰，不用一塊一塊拿</h2>\n<p>出港時，船上的冰已經切成大小相近的方塊。工人把它們疊緊，再用木屑減慢熱傳進冰堆的速度。買一袋冰塊回家，裝進保冷袋，比提著它直接走能保住更多冰。船上的木屑也做這件事，只是裡面裝的不是一袋袋零碎的冰，而是一整堆貼緊的大冰塊。兩塊冰貼得愈密，露在外面的冰面就愈少。只要還不用卸貨，就不必把這一整堆拆開。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<h2>二、卸了船，就怕在碼頭多等一會兒</h2>\n<p>卸貨一開始，原本一路疊在一起的冰就得一批批分開。海關要是照一般程序查驗、過磅，冰便得離開木屑，在倉庫外多等幾道手續。羅傑斯還有一個理由要求免稅：在岸上多等一刻，就可能多融一點，能賣的也跟著少一點，船錢卻不會少付。從碼頭到倉庫的路不長，商人怕的是冰停在半路，既不能搬進陰涼處，也不能放回原來的包裝。海關能做的不是讓冰不融，而是把原本得停下查驗的時間省下來。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<h2>三、先有地方存，才有地方買</h2>\n<p>卸得再快，也得有地方接住這批貨。倉庫要是離岸太遠，每趟卸貨都得多搬一程；要是沒有能存冰的地方，就得船一到便趕著賣。加爾各答的冰庫由當地出資興建，殖民政府提供了靠近卸貨地點的土地。後來，冰庫委員會又和政府商量添一小塊地。買家到冰庫買冰，再自己找人運回去。相較於等船靠岸才有冰可買，把貨先放進庫裡，才可能在船不在港的日子裡也去買一塊。<sup class=\"cite\"><a href=\"#src-2\">[2]</a></sup><sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup></p>\n<figure class=\"article-figure\" style=\"max-width:720px;margin:2rem auto\"><img alt=\"加爾各答冰庫的歷史照片，街道上的馬車前方是冰庫建築\" height=\"687\" loading=\"lazy\" src=\"../../assets/img/050-calcutta-icehouse.jpg\" style=\"display:block;width:100%;height:auto\" width=\"960\"/><figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">約 1851 年的加爾各答冰庫。這是進口冰有了固定存放處之後的街景，不是首船卸貨的現場。攝影：Frederick Fiebig，大英圖書館 Photo 247/2(36)，<a href=\"https://commons.wikimedia.org/wiki/File:The_Ice_House_Calcutta_by_Frederick_Fiebig_1851.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>；公有領域，採用縮小版，未裁切。</figcaption></figure>\n<h2>四、船還沒來以前，就已經有人在做冰</h2>\n<p>加爾各答的人不是看到美國船才知道冰。十八世紀的記錄就已提到，當地有人趁較冷的季節製冰：入夜把水分裝在淺陶盤裡，天亮前把結出的薄冰收起來。遇到不合適的天氣，那一晚就沒有冰可收。港口來的大冰塊改變的，是供應的方式：不必在本地等到能結冰的夜晚，有貨時可以直接去冰庫買。冰到了城裡，誰能付錢買、誰有辦法運回家，又是另一回事。<sup class=\"cite\"><a href=\"#src-4\">[4]</a></sup><sup class=\"cite\"><a href=\"#src-5\">[5]</a></sup></p>\n<p>拿了冰才想起還要買別的東西，順序就弄反了：冰得最後拿，拿了就往家走。當年加爾各答的買家到了冰庫，也還得張羅怎麼送回家。酒杯裡那塊冰在海上能撐幾個月，到了岸上卻最怕停下來。碼頭上少等一會兒、冰庫離卸貨的地方近一點，買家才有機會把它帶到家裡。<sup class=\"cite\"><a href=\"#src-2\">[2]</a></sup></p>",
+    "sections": [
+      "一、船艙裡的冰，不用一塊一塊拿",
+      "二、卸了船，就怕在碼頭多等一會兒",
+      "三、先有地方存，才有地方買",
+      "四、船還沒來以前，就已經有人在做冰"
+    ],
+    "reflection": "買冷凍食品或冰塊回家時，哪一段你最難掌握：在店裡等結帳、路上轉車，還是回到家才有地方放？如果只能請一個人幫忙，你會請誰在哪一段接手？",
+    "sources": [
+      {
+        "title": "Devika Shankar，A Contingent Commodity: Boston, Bombay and the End of the Global Ice Trade ↗",
+        "url": "https://www.cambridge.org/core/journals/itinerario/article/contingent-commodity-boston-bombay-and-the-end-of-the-global-ice-trade/45415D8285D1040CC4CB1F423C0EFC84",
+        "note": "支持內容：初航時程與冰塊堆疊、木屑隔熱；The Weight of Water 一節引述 1833 年 9 月 6、7 日的海關往返公文。"
+      },
+      {
+        "title": "David G. Dickason，The Nineteenth-Century Indo-American Ice Trade: An Hyperborean Epic ↗",
+        "url": "https://www.researchgate.net/publication/231852343_The_Nineteenth-Century_Indo-American_Ice_Trade_An_Hyperborean_Epic",
+        "note": "支持內容：第 68 至 71 頁：加爾各答冰庫、募款、選址、買家自行安排運送，以及進口冰在部分家庭的用途。"
+      },
+      {
+        "title": "英國圖書館 India Office Records，IOR/F/4/1812/74641 ↗",
+        "url": "https://searcharchives.bl.uk/catalog/041-000750797",
+        "note": "支持內容：1836 至 1838 年檔案目錄：冰庫委員會與孟加拉政府就加爾各答 Bankshall 冰庫用地擴建往來。"
+      },
+      {
+        "title": "Robert Barker，The Process of Making Ice in the East Indies ↗",
+        "url": "https://royalsocietypublishing.org/rstl/article/doi/10.1098/rstl.1775.0023/120394/XXII-The-process-of-making-ice-in-the-East-Indies",
+        "note": "支持內容：1775 年刊載的觀察：加爾各答等地在一定季節與天氣下，會在日出前收取製成的冰。"
+      },
+      {
+        "title": "Holly Shaffer，Beyond Ice: Cooling through Cloth, Scent, and Hue in Eighteenth-Century South Asia ↗",
+        "url": "https://www.journal18.org/16-cold/beyond-ice-cooling-through-cloth-scent-and-hue-in-eighteenth-century-south-asia/",
+        "note": "支持內容：New England Ice 一節說明夜間以淺陶器製薄冰的做法，以及進口冰與當地既有降溫手段的關係。"
+      }
+    ],
+    "review_only": true,
+    "official_date": "2026-12-12"
+  },
+  {
     "id": "051-bridge-expansion-joint",
     "num": "051",
     "date": "2026-12-08",
