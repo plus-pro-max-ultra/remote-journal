@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-12T12:00:00+08:00",
+  "change": "050-topic-replacement",
+  "new_issue_050": "050-calcutta-icehouse",
+  "official_date": "2026-12-12",
+  "retired": {
+    "050-rain-probability": "page stays live with superseded notice; feed item of 2026-12-07 kept as history"
+  },
+  "owner_instruction": "phonemsg-01M9M6CA74AA52WE2R9FQVVCY4",
+  "source_gh": "63ff8b0b3509aa3937468a31b84a21d1923e6ff8",
+  "schedules": "unchanged; 056-059 keep dates"
+}
