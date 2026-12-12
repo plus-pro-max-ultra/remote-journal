@@ -30,3 +30,8 @@
 - 正式網址為 https://journal-for-far.pages.dev/ ；舊 workers.dev 網址保持上線，canonical 指向新網址。
 - 正式刊出後，將 main 的根目錄內容（不含 dist、.git、ops 以外的非網站檔）打包上傳至 Cloudflare Pages 專案 journal-for-far，並從外部檢查首頁、新文章、ads.txt、sitemap、feed。
 - AdSense 由 MM 自行操作；Cloudflare 登入使用 mimi 帳號、免費方案、不使用簡訊驗證與信用卡。
+
+## 已刊文章的小修正
+
+- 依 [編輯準則](EDITORIAL_STANDARD.md#出刊與修訂流程) 核對是否僅改錯字、標點或引註格式，且不改事實、文意、原始引文或所據來源；符合者可直接更新正式站，驗證改動頁面後回報。
+- 若涉及事實或文意，先取得確認。這一流程不變更新刊的排程，也不將舊文修正當成新刊。

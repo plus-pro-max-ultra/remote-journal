@@ -4,7 +4,7 @@
 
 ## 批准與合併
 
-- [ ] 取得 MM 對本次更動的正式批准（分支不自行合併）。
+- [ ] 取得 MM 對本次架構更動的正式批准（分支不自行合併）。已刊單篇文章的小修不適用本架構清單，見 [編輯準則](../EDITORIAL_STANDARD.md#出刊與修訂流程)。
 - [ ] 決定合併目標：Option A（remote-journal 原地成為正式版）或 Option B（新的正式版 repo）。
 - [ ] 合併前把分支更新到最新 main（每日出刊持續更新文章與 stories.js），重新執行 `python -m unittest discover -s tests` 與 `python3 scripts/build_site.py`。
 
