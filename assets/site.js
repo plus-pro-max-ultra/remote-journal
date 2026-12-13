@@ -158,6 +158,19 @@
       var box = $("#previewTopics");
       if (!box || !window.FARAWAY_TOPICS || !window.FARAWAY_STORIES) return;
       var today = taipeiTodayStr();
+      var schedule = box.closest("[data-confirmed-schedule]");
+      if (schedule) {
+        box.querySelectorAll("[data-scheduled-issue]").forEach(function(row) {
+          var issue = row.dataset.scheduledIssue;
+          var date = row.querySelector("time").dateTime;
+          if (date < today || window.FARAWAY_STORIES.some(function(story) { return story.num === issue; })) row.remove();
+        });
+        if (!box.children.length) {
+          box.closest(".topic-block").hidden = true;
+          schedule.querySelector(".section-head p").textContent = "目前沒有已排定、尚未刊出的期號。已刊出的文章請見文章索引。";
+        }
+        return;
+      }
       var dates = [];
       for (var i = 1; i <= 7; i++) dates.push(addDaysStr(today, i));
       var byDate = {};
