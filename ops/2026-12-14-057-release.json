@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-14T06:00:00+08:00",
+  "issue": "057-track-gauge",
+  "official_date": "2026-12-14",
+  "source_gh": "0ea005b5fd6a72ca46c9ef867a563a744921da66",
+  "owner_instruction": [
+    "phonemsg-01M9NFRNEKHZ5Q49BYWG4HY8D2",
+    "phonemsg-01M9NFT6EFSN4E47RS55MKESHR"
+  ],
+  "source_check": "Repaired two truncated citation URLs, switched the original NTU PDF to HTTPS and made explicit that 213 miles is track mileage, not route mileage."
+}
