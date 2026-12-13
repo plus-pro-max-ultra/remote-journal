@@ -30,6 +30,14 @@ def main():
         p=ROOT/name
         if p.is_dir():shutil.copytree(p,out/name)
         else:shutil.copy2(p,out/name)
+    # Keep the displayed homepage total tied to the published catalog.
+    # Derive this after copying, without changing article or layout files.
+    archive = (out/'archive/index.html').read_text()
+    assert re.findall(r'id="archiveCount"[^>]*>共 (\d+) 篇<', archive) == [str(len(stories))]
+    home = out/'index.html'
+    updated, count = re.subn(r'查看全部文章（共 \d+ 篇）',f'查看全部文章（共 {len(stories)} 篇）',home.read_text())
+    assert count == 1
+    home.write_text(updated)
     (out/'.nojekyll').write_text('')
     print('Direct-edit official001–056 validated and packaged.')
     return 0
