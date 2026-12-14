@@ -38,7 +38,19 @@
 <div class="reader-actions"><button class="ghost bookmark js-only" id="bookmarkBtn">＋ 收藏這篇</button><button class="ghost js-only" id="printBtn">列印 / 存成 PDF</button><button class="ghost js-only" id="copyLinkBtn">複製文章連結</button>
 </div></header>
 <div class="reader-body"><p>轉車順不順，常常不是看上一班有多快，而是看下車之後還得等多久。十九世紀英國有兩種客車：一種跑在約 1435 毫米寬的軌道上，另一種腳下的軌道多了約七十公分。各自跑都沒問題；等路線接上，乘客能換到下一班車，剛才坐的那列卻過不去。<sup class="cite"><a href="#src-1">[1]</a></sup></p>
-<figure class="article-figure" style="max-width:720px;margin:2rem auto"><img alt="道岔上有多條鋼軌交錯，讓兩種軌距共用同一組軌枕" height="1080" loading="lazy" src="../../assets/img/057-mixed-gauge-didcot.jpg" style="display:block;width:100%;height:auto" width="1440"/><figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">英國牛津郡 Didcot 鐵道中心的混合軌距道岔。攝影：Afterbrunel，<a href="https://commons.wikimedia.org/wiki/File:Mixed_gauge_track_Didcot.JPG" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 3.0</a>。僅縮小尺寸，未裁切。</figcaption></figure>
+<figure class="article-figure" style="max-width:720px;margin:2rem auto"><img id="didcot-track-photo" alt="道岔上有多條鋼軌交錯，讓兩種軌距共用同一組軌枕" height="1080" loading="lazy" src="../../assets/img/057-mixed-gauge-didcot.jpg" style="display:block;width:100%;height:auto" width="1440"/><script>
+(function () {
+  var photo = document.getElementById('didcot-track-photo');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script><figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">英國牛津郡 Didcot 鐵道中心的混合軌距道岔。攝影：Afterbrunel，<a href="https://commons.wikimedia.org/wiki/File:Mixed_gauge_track_Didcot.JPG" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 3.0</a>。僅縮小尺寸，未裁切。</figcaption></figure>
 <h2>一、先有車走，再有標準</h2>
 <p>軌距是兩根鋼軌內側之間的距離。十九世紀初，英格蘭東北部的煤礦場已經有軌道，讓馬拉著運煤車走；這些早期鐵路本是替馬和車造的，軌道的寬度沿襲自馬車。</p>
 <p>史蒂芬森蓋鐵路時選的四英尺八英寸半，沿用了他熟悉的礦場鐵路尺寸。後來經他手鋪出去的鐵路，也就沿用這個寬度。那個年代沒有一張藍圖要替全國的列車決定寬度：先有一條條路各自鋪起來，然後才有接在一起的問題。<sup class="cite"><a href="#src-1">[1]</a></sup></p>
