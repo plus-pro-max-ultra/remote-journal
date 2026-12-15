@@ -1,5 +1,5 @@
 {
-  "description": "001–058official;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–059official;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -59,6 +59,7 @@
     "calcutta-icehouse": "050-calcutta-icehouse",
     "aurora-forecast": "056-aurora-forecast",
     "track-gauge": "057-track-gauge",
-    "double-line-notes": "058-double-line-notes"
+    "double-line-notes": "058-double-line-notes",
+    "traffic-loop": "059-traffic-loop"
   }
 }
