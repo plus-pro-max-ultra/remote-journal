@@ -5898,7 +5898,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-16"
   },
   {
     "id": "060-banana-ripening",
