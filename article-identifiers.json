@@ -1,5 +1,5 @@
 {
-  "description": "001–059official;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–060official;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -60,6 +60,7 @@
     "aurora-forecast": "056-aurora-forecast",
     "track-gauge": "057-track-gauge",
     "double-line-notes": "058-double-line-notes",
-    "traffic-loop": "059-traffic-loop"
+    "traffic-loop": "059-traffic-loop",
+    "banana-ripening": "060-banana-ripening"
   }
 }

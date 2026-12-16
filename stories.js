@@ -5830,5 +5830,76 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-16"
+  },
+  {
+    "id": "060-banana-ripening",
+    "num": "060",
+    "date": "2026-12-17",
+    "title": "香蕉還是綠的，為什麼就能採下來？",
+    "subtitle": "同樣一批青蕉，在貨櫃裡要盡量慢一點熟，到了市場卻得一起轉黃。兩段路的做法正好相反。",
+    "category": "自然與生命",
+    "tags": [
+      "香蕉",
+      "乙烯",
+      "冷鏈",
+      "後熟"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "週日買回來的一把香蕉，蒂頭還帶著綠；隔兩天再看，幾根幾乎同時轉黃。對買香蕉的人來說，熟得這麼整齊，意味著得趕在同幾天吃完。對賣香蕉的人來說，讓一箱果子在差不多的時間變黃，卻正是工作的一部分。",
+    "body": "<p>週日買回來的一把香蕉，蒂頭還帶著綠；隔兩天再看，幾根幾乎同時轉黃。對買香蕉的人來說，熟得這麼整齊，意味著得趕在同幾天吃完。對賣香蕉的人來說，讓一箱果子在差不多的時間變黃，卻正是工作的一部分。</p>\n<figure class=\"article-figure\" style=\"max-width:330px;margin:2rem auto\"><img alt=\"印度喀拉拉邦店家掛起一整串已轉黃的香蕉\" height=\"889\" loading=\"lazy\" src=\"../../assets/img/060-bananas-kerala.jpg\" style=\"display:block;width:100%;height:auto\" width=\"500\"/><figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">印度喀拉拉邦一家店裡掛著一串黃蕉。照片呈現展售情形，無法看出採後經過哪些處理。攝影：Varghese K James，<a href=\"https://commons.wikimedia.org/wiki/File:Banana_in_a_shop_-_Kerala_-_DJI_0185.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，<a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 4.0</a>，縮小，未裁切。</figcaption></figure>\n<h2>一、綠色可以是採收的顏色</h2>\n<p>蕉農判斷能不能採，不只看皮色，也看一根香蕉長得夠不夠飽滿。果實的截面原本有明顯稜角，發育得愈充分，稜角便愈不明顯。同樣是綠色，一根還在長，另一根已經可以摘下。後者留待運到市場再熟，既有時間搬運，也可避開香蕉在株上熟到裂開、口感變差的問題。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<p>這個差別，到了催熟室還認得出來。有人做香蕉與芒果的催熟室，遇上了一批怎麼都熟不過來的香蕉：乙烯並不缺，果肉還是硬。加州大學戴維斯分校的採後專家指出，生長不夠成熟就採下的青蕉，即使接觸乙烯多天，仍可能不會正常後熟。運輸要留時間，卻不能一味提早採；秤重、看尺寸之外，連果實的稜角都值得看。<sup class=\"cite\"><a href=\"#src-2\">[2]</a></sup></p>\n<h2>二、香蕉摘下來，裡面還在變</h2>\n<p>青蕉離開植株之後，果實仍在呼吸。後熟啟動時，呼吸速率會突然升高，果實也會產生更多乙烯。果皮退綠，澱粉逐漸轉成糖，果肉變軟，皮和肉也比較容易分開。香蕉變甜，靠的是果子原本就有的澱粉；乙烯讓這些變化啟動，並不是替香蕉加糖。<sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup></p>\n<p>不開催熟室，採下來的成熟青蕉也會自己熟。難的是這一把開始變黃時，旁邊那一把未必已到同一個階段。若是一戶人家，先吃熟的就好；換成一批得在某天出貨的香蕉，有的還太硬、有的已經軟了，就很難一起上架。催熟室的用處，在於讓一批已經長足的果實大致同時開始後熟。</p>\n<h2>三、貨櫃要做的，恰好和催熟室相反</h2>\n<p>香蕉剛從田裡進包裝場時，果肉還帶著田間的熱。台灣的產銷冷鏈指引建議外銷青蕉先預冷，再上冷藏貨櫃，因為貨櫃比較擅長維持溫度，不擅長把一整櫃溫熱的果子迅速冷下來。光看櫃內的空氣到了設定溫度，不能當成果肉早已冷透。<sup class=\"cite\"><a href=\"#src-4\">[4]</a></sup></p>\n<p>青蕉也不是愈冷愈好。以卡文迪許香蕉來說，貯運常用攝氏十三至十四度；低於適宜溫度太久，就可能發生寒害。輕則果皮暗了、皮下有褐色條紋，重則不能正常後熟。冷鏈省下來的是可以運貨的時間，條件是別把果實冷壞。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<p>長程貯運還可以調整箱櫃周圍的氣體。降低氧氣、提高二氧化碳，果子的呼吸和乙烯產生會慢下來，成熟青蕉能多保留一段時間。這種氣調貯藏和單純降溫是兩回事：不是把貨再冷幾度，而是在果子可以耐受的範圍內，讓後熟慢一點開始。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<h2>四、到站以後，要讓一整批一起變黃</h2>\n<p>進了催熟室，才輪到乙烯做在路上不想讓它做的事。果實各處的溫度要接近，氣流也得穿過堆起來的箱子，把乙烯送得均勻。果子呼吸會放出二氧化碳；濃度太高反而會拖慢乙烯的作用。因此一間催熟室得能把氣體留在裡面，也得能在需要的時候換氣。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<p>對貨架來說，全黃也不是唯一的交貨顏色。美國農業部的圖卡把果皮從全綠到帶褐斑分成七級；台灣冷鏈指引舉的上架時點是第四級，黃已多於綠。店家接到這樣的果子，還有一點展售時間；顧客買回去，也不用等它從全綠開始變。<sup class=\"cite\"><a href=\"#src-5\">[5]</a> <a href=\"#src-4\">[4]</a></sup></p>\n<p>硬要把時間縮短，也不見得划算。果溫在一定範圍內升高，香蕉確實熟得快；但溫度太高，果肉也可能軟得太快。採後專家在回答催熟問題時特別區分果溫和室溫：同一間房裡，靠近風口的一箱和裡面的一箱，不會因溫度計掛在同一面牆上，就熟得一樣快。<sup class=\"cite\"><a href=\"#src-6\">[6]</a></sup></p>\n<h2>五、果皮和果肉並不總在同一天準備好</h2>\n<p>在台灣，曾讓外銷業者頭痛的是一把香蕉黃得不均勻，行內稱為兩段著色或陰陽蕉。輕的只有一兩根比較慢，重的同一根就能看到黃綠相間。研究記錄了品種和季節的差別：低溫時開花、春末到初夏採收的果實更常遇到。成因還沒完全釐清，不能光從外皮回推是哪一道工出了錯。<sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup></p>\n<p>果肉也有自己的變化。硬心蕉的果皮可以已經黃熟，裡面卻還硬脆、糖度低。色卡很適合讓出貨方和採購方說清楚彼此看見的顏色，卻不能替人切開香蕉，也不能代替對口感的檢查。這正是為什麼一張色卡很有用，卻沒有把成熟變成只看顏色的事。<sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup></p>\n<p>也有另一種容易誤會的顏色：低溫把青蕉的皮傷成灰褐色，和一根黃蕉熟久了出現褐斑，都可能讓人說它變黑了。前者可能連果肉都還沒正常變軟，後者則可能正適合拿來做需要軟甜果肉的點心。看顏色還得知道，是從青轉黃以後才有斑，還是根本沒有黃過。<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup></p>\n<h2>六、把一整箱的問題帶回果盤</h2>\n<p>在家想讓成熟青蕉快一點變軟，可以在室溫用鬆口紙袋把它收在一起，讓果實自己放出的氣體不那麼快散掉。如果不想一把同時熟，買的時候就不用全挑同一個色階；把熟的先吃、想慢慢吃的和已熟的水果分開，比把整把悶在塑膠袋裡更合適。<sup class=\"cite\"><a href=\"#src-7\">[7]</a> <a href=\"#src-8\">[8]</a></sup></p>\n<p>冰箱也不是給青蕉趕熟的地方。等室溫放到想吃的熟度，再冷藏通常還能多留一兩天；外皮可能變褐，切開卻仍是淺色。買的時候看皮色，是為了猜接下來幾天怎麼吃；決定手上這根還值不值得剝開時，可以先看裡面。從田裡到果盤，一路在安排的都是同一件事：別讓香蕉在還沒到需要它的地方，就先把最好吃的那段時間用掉。<sup class=\"cite\"><a href=\"#src-8\">[8]</a></sup></p>",
+    "sections": [
+      "一、綠色可以是採收的顏色",
+      "二、香蕉摘下來，裡面還在變",
+      "三、貨櫃要做的，恰好和催熟室相反",
+      "四、到站以後，要讓一整批一起變黃",
+      "五、果皮和果肉並不總在同一天準備好",
+      "六、把一整箱的問題帶回果盤"
+    ],
+    "reflection": "下次買香蕉時，照平常會吃的天數，挑兩種不同色階。記下哪一天最好剝、吃起來最合口味。換一個季節再試，果皮顏色還能替你抓準同樣的時間嗎？",
+    "sources": [
+      {
+        "title": "Banana (Cavendish)，UC Davis 採後研究與推廣中心",
+        "url": "https://postharvest.ucdavis.edu/produce-facts-sheets/banana",
+        "note": "成熟度與稜角；綠熟採收；貯運溫度、寒害、氣調貯藏、催熟室氣流與二氧化碳。"
+      },
+      {
+        "title": "Why do the bananas sometimes not ripen?，UC Davis 採後問答",
+        "url": "https://postharvest.ucdavis.edu/ask-produce-docs/why-do-bananas-sometimes-not-ripen-when-i-treat-them-ripening-champber",
+        "note": "採收過早的果實可能接觸乙烯多日仍不能正常後熟。"
+      },
+      {
+        "title": "香蕉的後熟生理，臺中區農業改良場",
+        "url": "https://www.tcdares.gov.tw/upload/tdais/files/web_structure/8187/TC0211612.pdf",
+        "note": "呼吸、乙烯、糖與軟化；兩段著色及果肉硬心的觀察與限制。"
+      },
+      {
+        "title": "香蕉產銷貯運冷鏈，農糧署",
+        "url": "https://www.afa.gov.tw/cht/index.php?act=download&ids=44938",
+        "note": "台灣外銷青蕉預冷、冷藏貨櫃的作用及第四級上架建議。"
+      },
+      {
+        "title": "Banana Ripening Guide，美國農業部農業行銷局",
+        "url": "https://www.ams.usda.gov/sites/default/files/media/Bananas_Visual_Aid%5B1%5D.pdf",
+        "note": "七級果皮色卡。"
+      },
+      {
+        "title": "香蕉對乙烯的反應與果溫，UC Davis 採後問答",
+        "url": "https://postharvest.ucdavis.edu/ask-produce-docs/do-bananas-respond-ethylene-when-they-are-below-16-deg-c",
+        "note": "果溫與氣溫的區別，偏高果溫與果肉過快軟化。"
+      },
+      {
+        "title": "採摘後會繼續成熟的水果，內布拉斯加大學林肯分校推廣部",
+        "url": "https://food.unl.edu/article/fruits-continue-ripen-after-picking/",
+        "note": "室溫後熟及鬆口紙袋的用法。"
+      },
+      {
+        "title": "延長香蕉保存時間，內布拉斯加大學林肯分校推廣部",
+        "url": "https://food.unl.edu/article/prolonging-life-bananas/",
+        "note": "分開存放、塑膠袋限制、到達喜愛熟度後冷藏與外皮褐變。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-17"
   }
 ];
