@@ -42,7 +42,19 @@
 <h2>一、柏油底下的門鈴</h2>
 <p>先說範圍：這篇談的是裝了車輛感應器的路口。也有路口照固定時制運作，或跟著幹道連鎖的時相走；行人則可能靠按鈕提出請求。在那些路口，「沒被感應到」不是燈不轉綠的解釋。</p>
 <p>有些路口在停止線前留著幾道筆直的深色切痕，轉角合起來像個長方形。開槽的目的不是讓輪胎壓下什麼；槽裡繞著導線，再用填縫材料封起來，導線一路通到路邊的設備箱。設備箱裡的電子單元讓線圈通著每秒上萬次交替的電流，頻率遠高於市電；線圈周圍因此有不斷變化的磁場。<sup class="cite"><a href="#src-1">[1]</a></sup></p>
-<figure class="article-figure" style="max-width:640px;margin:2rem auto"><img alt="路口柏油上有深色長方形線條，是埋設線圈後留下的封縫" height="1039" loading="lazy" src="../../assets/img/059-saw-cut-loop-detectors.jpg" style="display:block;width:100%;height:auto" width="1393"/>
+<figure class="article-figure" style="max-width:640px;margin:2rem auto"><img id="loop-detector-photo" alt="路口柏油上有深色長方形線條，是埋設線圈後留下的封縫" height="1039" loading="lazy" src="../../assets/img/059-saw-cut-loop-detectors.jpg" style="display:block;width:100%;height:auto" width="1393"/><script>
+(function () {
+  var photo = document.getElementById('loop-detector-photo');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">路面上深色的長方形是封好的切槽，導線在槽裡。攝影：Z22，<a href="https://commons.wikimedia.org/wiki/File:Saw_Cut_Loop_Detectors.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，未裁切或改作。</figcaption>
 </figure>
 <p>車子進入這個磁場，導電的車身內部會感應出繞行的電流，稱為渦電流。它產生的磁場會抵銷一部分線圈原本的磁場，讓電路的電感下降。設備讀的是電路共振頻率隨之下降的變化；汽車停在原地，電流還在交替，偵測也就不必等車再往前動。</p>
