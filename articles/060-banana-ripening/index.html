@@ -39,7 +39,19 @@
 </div></header>
 <div class="reader-body">
 <p>週日買回來的一把香蕉，蒂頭還帶著綠；隔兩天再看，幾根幾乎同時轉黃。對買香蕉的人來說，熟得這麼整齊，意味著得趕在同幾天吃完。對賣香蕉的人來說，讓一箱果子在差不多的時間變黃，卻正是工作的一部分。</p>
-<figure class="article-figure" style="max-width:330px;margin:2rem auto"><img alt="印度喀拉拉邦店家掛起一整串已轉黃的香蕉" height="889" loading="lazy" src="../../assets/img/060-bananas-kerala.jpg" style="display:block;width:100%;height:auto" width="500"/><figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">印度喀拉拉邦一家店裡掛著一串黃蕉。照片呈現展售情形，無法看出採後經過哪些處理。攝影：Varghese K James，<a href="https://commons.wikimedia.org/wiki/File:Banana_in_a_shop_-_Kerala_-_DJI_0185.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a>，縮小，未裁切。</figcaption></figure>
+<figure class="article-figure" style="max-width:330px;margin:2rem auto"><img id="banana-ripening-photo" alt="印度喀拉拉邦店家掛起一整串已轉黃的香蕉" height="889" loading="lazy" src="../../assets/img/060-bananas-kerala.jpg" style="display:block;width:100%;height:auto" width="500"/><script>
+(function () {
+  var photo = document.getElementById('banana-ripening-photo');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script><figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">印度喀拉拉邦一家店裡掛著一串黃蕉。照片呈現展售情形，無法看出採後經過哪些處理。攝影：Varghese K James，<a href="https://commons.wikimedia.org/wiki/File:Banana_in_a_shop_-_Kerala_-_DJI_0185.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a>，縮小，未裁切。</figcaption></figure>
 <h2>一、綠色可以是採收的顏色</h2>
 <p>蕉農判斷能不能採，不只看皮色，也看一根香蕉長得夠不夠飽滿。果實的截面原本有明顯稜角，發育得愈充分，稜角便愈不明顯。同樣是綠色，一根還在長，另一根已經可以摘下。後者留待運到市場再熟，既有時間搬運，也可避開香蕉在株上熟到裂開、口感變差的問題。<sup class="cite"><a href="#src-1">[1]</a></sup></p>
 <p>以台灣常見的卡文迪許系香蕉為例，<a href="https://www.afa.gov.tw/cht/index.php?act=download&amp;ids=44938">農糧署指引</a>中的外銷青蕉通常比內銷蕉採得早，果指也沒那麼飽滿，為長途貯運留出時間。內銷蕉可等果實更飽滿再採；實際採收時機還得看品種、季節和生育條件，不能只憑皮色。</p>
