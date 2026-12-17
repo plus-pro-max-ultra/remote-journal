@@ -5901,5 +5901,81 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-17"
+  },
+  {
+    "id": "061-compulsory-voting",
+    "num": "061",
+    "date": "2026-12-18",
+    "title": "澳洲規定要投票，為什麼還能不讓人知道投給誰？",
+    "subtitle": "名冊記誰領了票，票箱收的是另一回事。從一張沒填完的選票，看澳洲怎麼把投票義務和投票祕密分開。",
+    "category": "法律與制度",
+    "tags": [
+      "澳洲",
+      "強制投票",
+      "秘密投票",
+      "選票"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "在澳洲的聯邦選舉，工作人員可以在名冊上劃掉一個人的名字，卻不能照著名冊找出他投給誰。選民領了票，得進隔間填寫，再把選票投進票箱。到了開票桌，工作人員面對的是一張紙，不是剛才站在櫃檯前的那個人。強制投票和秘密投票能並存，靠的正是中間這段路。",
+    "body": "\n<p>在澳洲的聯邦選舉，工作人員可以在名冊上劃掉一個人的名字，卻不能照著名冊找出他投給誰。選民領了票，得<a href=\"https://www.legislation.gov.au/C1918A00027/latest\" rel=\"noopener noreferrer\" target=\"_blank\">進隔間填寫</a>，再把選票投進票箱。到了開票桌，工作人員面對的是一張紙，不是剛才站在櫃檯前的那個人。<a href=\"https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm\" rel=\"noopener noreferrer\" target=\"_blank\">強制投票</a>和秘密投票能並存，靠的正是中間這段路。</p>\n<figure class=\"article-figure\" style=\"max-width:720px;margin:2rem auto\"><img alt=\"澳洲岡加林學院的投票所外，有選民排隊和選舉告示\" height=\"720\" loading=\"lazy\" src=\"../../assets/img/061-gungahlin-polling-place.jpg\" style=\"display:block;width:100%;height:auto\" width=\"960\"/><figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">2025 年 5 月 3 日，澳洲聯邦大選在坎培拉岡加林學院設置的投票所。攝影：Nick-D，<a href=\"https://commons.wikimedia.org/wiki/File:Polling_place_at_Gungahlin_College_May_2025.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，<a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 4.0</a>。縮小，未裁切。</figcaption></figure>\n<h2>一、登記的是人，投入的是票</h2>\n<p>對一般<a href=\"https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm\" rel=\"noopener noreferrer\" target=\"_blank\">在選舉日親自投票</a>的選民，領取選票之後，<a href=\"https://www.legislation.gov.au/C1918A00027/latest\" rel=\"noopener noreferrer\" target=\"_blank\">法律要求他獨自走進空出的隔間</a>，在裡面填票，再投進票箱。隔間不是讓選民躲開投票的地方；相反，它是整套程序的一部分。需要協助的人有另外的規定，符合條件的人也能提早投票或郵寄，並非人人都得在同一天到同一個櫃檯。</p>\n<p>名冊是查核投票義務的線索。但把選民的到場記下來，和把選票上的排序記在那個人名下，是兩件事。但在一般現場投票，選務人員不會把設於隔間內的選擇與該選民的名字連起來。也因此，<a href=\"https://www.aec.gov.au/learn/files/poster-counting-hor-pref-voting.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">票上若有足以辨認選民身分的記號</a>，反而可能不算有效票。</p>\n<h2>二、沒去投票，和沒投出有效票</h2>\n<p><a href=\"https://www.legislation.gov.au/C1918A00027/latest\" rel=\"noopener noreferrer\" target=\"_blank\">澳洲法律寫的是選民有義務投票</a>，不能只說成「到場簽到」。但到場查核和有效票判定，是兩套不同的程序。選務機關如果發現某個人的投票紀錄缺漏，可能寄通知請他說明；他可以說明自己在哪裡或如何投了票、提出沒投票的充分理由，或依通知<a href=\"https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm\" rel=\"noopener noreferrer\" target=\"_blank\">繳二十澳元的行政罰款</a>。收到通知，並不是已經被認定逃避投票。</p>\n<p>如果理由是「我對這些候選人都沒有偏好」呢？澳洲選舉委員會整理的判例指出，<a href=\"https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm\" rel=\"noopener noreferrer\" target=\"_blank\">這本身不足以免除投票義務</a>。這與開票時能不能把一張票計入結果不同：即使核對得到一個人參與了投票，仍不能從名冊知道他的票有沒有填對，更不能知道他真正贊成誰。</p>\n<h2>三、義務改變了誰會出現在票箱旁</h2>\n<p>澳洲先在 1912 年規定強制登記，1924 年才把投票本身也<a href=\"https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm\" rel=\"noopener noreferrer\" target=\"_blank\">列為聯邦選舉的義務</a>。這兩步之間隔了十二年：知道誰有投票資格，並不表示這些人都會有空、願意，或特地出門去投票。澳洲眾議院的官方紀錄裡，<a href=\"https://aec.gov.au/Elections/federal_elections/voter-turnout.htm\" rel=\"noopener noreferrer\" target=\"_blank\">1922 年投票率是 59.38%</a>；改制後的 1925 年是 91.38%。</p>\n<p>前後差了三十二個百分點，但兩場選舉的差距不能全算在新法頭上。政治學者 Anthony Fowler 利用各州採用強制投票的時間不同做比較，估計這項制度<a href=\"https://www.emerald.com/qjps/article-abstract/8/2/159/1328459/Electoral-and-Policy-Consequences-of-Voter-Turnout\" rel=\"noopener noreferrer\" target=\"_blank\">提高了約二十四個百分點的投票率</a>。他也從早期資料發現，改制前較富裕的人比工人階層更常投票。投票率上升的意義，於是不止多了多少張票：原本比較少去投票的人，也更常出現在同一場選舉裡。</p>\n<h2>四、進了票箱，還不等於算進結果</h2>\n<p>聯邦眾議院的選票請選民依偏好把候選人排好順序，<a href=\"https://www.aec.gov.au/Voting/How_to_vote/Voting_HOR.htm\" rel=\"noopener noreferrer\" target=\"_blank\">在每個方格填連續的數字</a>。有六位候選人，就在六格中各填一個名次。開票先數第一偏好；如果還沒有人取得多數，得票最少的候選人先出局，他的票<a href=\"https://www.aec.gov.au/learn/files/poster-counting-hor-pref-voting.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">再按票上寫的下一個順位移給還在競爭的人</a>。第一名之外的數字，便在這時派上用場。</p>\n<p>比如你把一位小黨候選人排第一，另一位排第二。第一位若先被淘汰，這張票就<a href=\"https://www.aec.gov.au/learn/files/poster-counting-hor-pref-voting.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">沿著你的排序往下找</a>還沒被淘汰的人，不用請你再回來投一次。選票要求的是先把備選寫好，不是要你猜哪兩個人會留到最後。</p>\n<p>2025 年聯邦大選，澳洲眾議院的官方統計有 16,409,748 張選票，其中 <a href=\"https://results.aec.gov.au/31496/Website/HouseInformalByState-31496.htm\" rel=\"noopener noreferrer\" target=\"_blank\">919,512 張被列為無效票</a>，占 5.60%。這些紙有進入點票的總數，但沒有替候選人增加有效票。這個比例的分母是收到的眾議院選票，並不是全體登記選民；它也不會告訴我們，有多少人是故意不讓自己的票算進去。</p>\n<h2>五、空白和填錯，需要不同的解釋</h2>\n<p>選舉委員會事後<a href=\"https://www.aec.gov.au/About_AEC/research/files/analysis-informal-voting-2025-election.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">檢視了二十五個選區的無效票</a>。它刻意多找無效票比率較高的選區，目的在找出可以改善的地方，不是抽出全國的縮影。這份報告把空白票列為推定刻意不作有效選擇，把重複、跳號等列入另一類。即使是空白，開票人員也只能知道紙上沒有填，不能知道留下空白的人是在抗議、猶豫，還是有其他理由。</p>\n<p>在新南威爾斯州，<a href=\"https://elections.nsw.gov.au/elections/how-voting-works/voting-in-new-south-wales/how-to-cast-your-vote-in-a-state-election\" rel=\"noopener noreferrer\" target=\"_blank\">州議會下議院選舉只填第一偏好也可以</a>；遇到聯邦眾議院選舉，同樣的習慣就可能讓選票無效。另一種痕跡是有人在候選人更多的眾議院選票上，<a href=\"https://www.aec.gov.au/About_AEC/research/files/analysis-informal-voting-2025-election.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">只填到第六名</a>。報告指出，這可能是把聯邦參議院另一張票的填法帶過來了。少了幾個數字，紙面看起來像同一種錯，原因卻可能出在兩套選舉指示沒有分清楚。</p>\n<p>同一份調查也指出一種可能不是選民自己弄錯的情形：新南威爾斯州一處票所出現不少只填到第六名的眾議院無效票，當時有報導稱<a href=\"https://www.aec.gov.au/About_AEC/research/files/analysis-informal-voting-2025-election.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">臨時選務人員可能給錯指示</a>。報告把它當成值得追查的線索，不是從那些選票反推每個人聽到了什麼。</p>\n<h2>六、不看誰填的，也能改善那張票</h2>\n<p>假設一個選區回收的票裡，<a href=\"https://www.aec.gov.au/About_AEC/research/files/analysis-informal-voting-2025-election.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">有不少張都寫了「1」就停</a>。選務人員不必追到每個選民家問他怎麼想，便有一件事可先查：領票和填票時，普通人能不能一眼分辨兩張票各該<a href=\"https://www.aec.gov.au/Voting/How_to_vote/Voting_HOR.htm\" rel=\"noopener noreferrer\" target=\"_blank\">怎麼填</a>？這不同於為了提高有效票比例，要求工作人員檢視每個人在隔間裡寫了什麼。前者改的是說明，後者改的是誰能看見選擇。</p>\n<p>走進隔間以前，制度在乎選民有沒有履行投票義務；投票後，它還得判斷桌上每一張紙能不能照規則計入結果。這兩道查核應當都做得仔細，卻不必做成同一本帳。否則票箱開了，隔間也就白設了。</p>\n",
+    "sections": [
+      "一、登記的是人，投入的是票",
+      "二、沒去投票，和沒投出有效票",
+      "三、義務改變了誰會出現在票箱旁",
+      "四、進了票箱，還不等於算進結果",
+      "五、空白和填錯，需要不同的解釋",
+      "六、不看誰填的，也能改善那張票"
+    ],
+    "reflection": "假如同一天要填兩種選票，一張只填第一名就可以，另一張得把人選排完。你會先改票面、工作人員領票時的說明，還是投票前的示範？怎麼知道改了真的有用，又不用知道任何人的選擇？",
+    "sources": [
+      {
+        "title": "Commonwealth Electoral Act 1918，澳洲聯邦法規登記冊",
+        "url": "https://www.legislation.gov.au/C1918A00027/latest",
+        "note": "聯邦投票義務、選票應私下填寫及票效規則，見第 233、239、245、268 條。"
+      },
+      {
+        "title": "Compulsory voting in Australia，澳洲選舉委員會",
+        "url": "https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm",
+        "note": "強制登記與投票的年代、現場及其他投票方式、未投票通知、二十澳元行政罰款與判例。"
+      },
+      {
+        "title": "Voting in Australia：眾議院開票教學，澳洲選舉委員會",
+        "url": "https://www.aec.gov.au/learn/files/poster-counting-hor-pref-voting.pdf",
+        "note": "票效與身分識別、首選點票與後續順位轉移的示例。"
+      },
+      {
+        "title": "Voter turnout，澳洲選舉委員會",
+        "url": "https://aec.gov.au/Elections/federal_elections/voter-turnout.htm",
+        "note": "聯邦眾議院 1922 年與 1925 年的投票率，與參議院分列。"
+      },
+      {
+        "title": "Electoral and Policy Consequences of Voter Turnout，Anthony Fowler",
+        "url": "https://www.emerald.com/qjps/article-abstract/8/2/159/1328459/Electoral-and-Policy-Consequences-of-Voter-Turnout",
+        "note": "改制前的投票率不均，以及利用各州採用強制投票時差估計的效果。"
+      },
+      {
+        "title": "Voting in the House of Representatives，澳洲選舉委員會",
+        "url": "https://www.aec.gov.au/Voting/How_to_vote/Voting_HOR.htm",
+        "note": "聯邦眾議院選票的連續編號指示。"
+      },
+      {
+        "title": "2025 House of Representatives informal votes by state，澳洲選舉委員會",
+        "url": "https://results.aec.gov.au/31496/Website/HouseInformalByState-31496.htm",
+        "note": "2025 年聯邦眾議院全國選票總數、有效票與無效票。"
+      },
+      {
+        "title": "Informal Ballot Paper Review：2025 Federal Election，澳洲選舉委員會",
+        "url": "https://www.aec.gov.au/About_AEC/research/files/analysis-informal-voting-2025-election.pdf",
+        "note": "高無效票選區的抽選方式、票面分類及可能的指示混淆。"
+      },
+      {
+        "title": "How to cast your vote in a state election，新南威爾斯州選舉委員會",
+        "url": "https://elections.nsw.gov.au/elections/how-voting-works/voting-in-new-south-wales/how-to-cast-your-vote-in-a-state-election",
+        "note": "州議會下議院可只填第一偏好，與聯邦眾議院的填法不同。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-18"
   }
 ];

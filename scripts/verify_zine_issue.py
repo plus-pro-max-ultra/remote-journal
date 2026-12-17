@@ -36,7 +36,16 @@ for sel in ['#bookmarkBtn','#printBtn','#copyLinkBtn','.topbar .brandmark','.nex
 assert norm(read('.reflection p',d).get_text())==norm(e['reflection']); order=read('.sources ol',d).find_all('li',recursive=False);assert len(order)==len(e['sources']) and order
 assert read('.sources > details:first-of-type .src-count',d).get_text(strip=True)==f'{len(order)} 項'
 for j,(li,s) in enumerate(zip(order,e['sources']),1):assert li['id']==f'src-{j}' and li.a['href']==s['url']
-refs=b.select('a[href^="#src-"]');assert list(dict.fromkeys(x['href'] for x in refs))==[f'#src-{i}' for i in range(1,len(order)+1)];assert all(a.get_text(strip=True)==f'[{a["href"][5:]}]' for a in refs)
+refs=b.select('a[href^="#src-"]')
+if a.edition=='preview':
+ assert list(dict.fromkeys(x['href'] for x in refs))==[f'#src-{i}' for i in range(1,len(order)+1)]
+ assert all(x.get_text(strip=True)==f'[{x["href"][5:]}]' for x in refs)
+else:
+ assert not refs and not re.search(r'\[\s*\d+(?:\s*[,、–-]\s*\d+)*\s*\]',b.get_text()), 'legacy body citation'
+ sources={x['href'] for li in order for x in li.select('a[href]')}
+ direct={x['href'] for x in b.select('p a[href]') if x.get_text(strip=True) and urlsplit(x['href']).scheme in ('http','https')}
+ assert direct & sources, 'no descriptive direct citation to a listed original source'; assert b.select('p a[href]')
+
 for img in d.select('img'):
  src=img.get('src',''); assert src
  if not urlsplit(src).scheme: assert (page.parent/unquote(urlsplit(src).path)).is_file(),src
