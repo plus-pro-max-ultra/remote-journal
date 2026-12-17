@@ -41,7 +41,19 @@
 <p>讀到一句看不懂的話，註解如果在書末，就得一手壓住原頁，另一手往後翻。古書有另一種做法：大字還在原處，往下接的卻是兩列並排的小字。看完這兩列，眼睛就能接回大字，不必為了這幾個字另翻一頁。這篇從一頁《毛詩注疏》看雙行小字，談的是經書的注疏合刻本。</p>
 <h2>一、先沿著一欄往下讀</h2>
 <p>從圖上最右邊的完整一欄找「許晏」。這個人名寫得和前後一樣大，接下去卻擠進了兩列小字：右邊的「陳留人」說他是哪裡人，左邊的「為博士」說他做過什麼官。大字接著寫「又薛廣德」，名單往下走，到下一個人名又有一段小字。先認人名或順手查來歷，兩種讀法走的是同一欄。<sup class="cite"><a href="#src-1">[1]</a></sup></p>
-<figure class="article-figure" style="max-width:500px;margin:2rem auto"><img alt="《毛詩注疏》直排書頁，許晏二字之後，陳留人、為博士分作兩列小字" height="682" loading="lazy" src="../../assets/img/058-maoshizhushu-page.jpg" style="display:block;width:100%;height:auto" width="500"/>
+<figure class="article-figure" style="max-width:500px;margin:2rem auto"><img id="double-line-notes-photo" alt="《毛詩注疏》直排書頁，許晏二字之後，陳留人、為博士分作兩列小字" height="682" loading="lazy" src="../../assets/img/058-maoshizhushu-page.jpg" style="display:block;width:100%;height:auto" width="500"/><script>
+(function () {
+  var photo = document.getElementById('double-line-notes-photo');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">《四庫全書》本《毛詩注疏》〈毛詩注解傳述人〉。從右側的「許晏」可看見雙行小字如何接入大字。故宮宋建刊本的字數另據館藏著錄。掃描：CADAL／浙江大學，<a href="https://commons.wikimedia.org/wiki/File:CADAL06066363_%E6%AF%9B%E8%A9%A9%E6%B3%A8%E7%96%8F%C2%B7%E5%8D%B7%E4%B8%80.djvu" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，公有領域，未裁切或改作。</figcaption></figure>
 <p>這一葉排的是《毛詩》傳授者的名單，還不是《詩經》的詩句。看得出來的是小字怎麼插進大字，不是全書哪些話叫作傳、箋或疏。同一套大小字可以排人名和小傳，也可以排原文和解釋。在這裡，字變小等於提醒讀者：這幾個字是回過頭來說許晏的，不是名單上的下一個人。</p>
 <p>若把「陳留人，為博士」用同樣大小的字一路往下排，仍讀得懂，只是讀到「又薛廣德」才知道前頭那半句已經說完。換成兩列小字，話還沒讀完，眼睛就先看見哪裡可以接回名單。省下來的不全是紙，也有一點找回原句的工夫。</p>
