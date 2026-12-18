@@ -39,7 +39,19 @@
 </div></header>
 <div class="reader-body">
 <p>在澳洲聯邦選舉的一般現場投票中，工作人員會在名冊上記下誰領了票，卻不能照著名冊找出他投給誰。選民領了票，得<a href="https://www.legislation.gov.au/C1918A00027/latest" rel="noopener noreferrer" target="_blank">進隔間填寫</a>，再把選票投進票箱。到了開票桌，工作人員面對的是一張紙，不是剛才站在櫃檯前的那個人。<a href="https://www.aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm" rel="noopener noreferrer" target="_blank">強制投票</a>和秘密投票能並存，靠的正是中間這段路。</p>
-<figure class="article-figure" style="max-width:720px;margin:2rem auto"><img alt="澳洲岡加林學院的投票所外，有選民排隊和選舉告示" height="720" loading="lazy" src="../../assets/img/061-gungahlin-polling-place.jpg" style="display:block;width:100%;height:auto" width="960"/><figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">2025 年 5 月 3 日，澳洲聯邦大選在坎培拉岡加林學院設置的投票所。攝影：Nick-D，<a href="https://commons.wikimedia.org/wiki/File:Polling_place_at_Gungahlin_College_May_2025.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a>。縮小，未裁切。</figcaption></figure>
+<figure class="article-figure" style="max-width:720px;margin:2rem auto"><img id="gungahlin-polling-place-photo" alt="澳洲岡加林學院的投票所外，有選民排隊和選舉告示" height="720" loading="lazy" src="../../assets/img/061-gungahlin-polling-place.jpg" style="display:block;width:100%;height:auto" width="960"/><script>
+(function () {
+  var photo = document.getElementById('gungahlin-polling-place-photo');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script><figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">2025 年 5 月 3 日，澳洲聯邦大選在坎培拉岡加林學院設置的投票所。攝影：Nick-D，<a href="https://commons.wikimedia.org/wiki/File:Polling_place_at_Gungahlin_College_May_2025.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a>。縮小，未裁切。</figcaption></figure>
 <h2>一、登記的是人，投入的是票</h2>
 <p>對一般在選舉日親自投票的選民，領取選票之後，<a href="https://www.legislation.gov.au/C1918A00027/latest" rel="noopener noreferrer" target="_blank">法律要求他獨自走進空出的隔間</a>，在裡面填票，再投進票箱。隔間不是讓選民躲開投票的地方；相反，它是整套程序的一部分。符合條件、無法自行填票的選民，可以<a href="https://www.legislation.gov.au/C1918A00027/latest" rel="noopener noreferrer" target="_blank">請自己指定的人協助填票</a>；這時協助者會知道他的選擇。</p>
 <p>郵寄投票，或在投票所用附有身分聲明的信封投票，走的是另一條路。選務人員先核對信封上的資料，確認可以受理，再把<a href="https://www.aec.gov.au/FAQs/privacy-election.htm" rel="noopener noreferrer" target="_blank">票紙和信封分開</a>，不查看票面就把票投入票箱。身分和選擇仍分開，只是分開的時點不同。也因此，選票上若有<a href="https://www.legislation.gov.au/C1918A00027/latest" rel="noopener noreferrer" target="_blank">足以辨認身分的未經許可記號</a>，經選區選務主管認定可辨識選民，就不算有效票。</p>
