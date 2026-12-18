@@ -52,7 +52,19 @@
 <p><a href="https://collection.cooperhewitt.org/objects/1108827543/" target="_blank" rel="noopener noreferrer">Cooper Hewitt 收藏的一張兒童睡墊</a>，將多層手織靛染棉布碎片組合起來。館方描述，布片邊緣經過整理，再以遍及表面的密集針腳固定各層。這類墊子可直接用來睡，或鋪在日式被褥下方。</p>
 <p>密集的縫線把零散布片與多層材料固定在一起，讓墊子能承受繼續使用。衣物與睡墊的構造不盡相同，但都讓我們看見：延長一件東西的生命，需要時間與具體的手上工作。</p>
 <p>瑞典東亞博物館在 2021 年的 boro 展覽中，將日本北方農漁村的這類工藝放回女性勞動的脈絡。那些看來「沒有浪費」的物品，背後有人持續辨認磨損、找布、穿針、縫好，再在下一次損壞時重新開始。今天稱讚一件物品耐用，也可以順便問：維持耐用的人，付出了什麼？</p>
-<figure class="story-fig"><img alt="多塊深淺不一的靛染棉布拼接成兒童睡墊，表面可見密集縫線。" loading="lazy" src="../../assets/img/028-boro-sleeping-mat.jpg"/>
+<figure class="story-fig"><img id="028-boro-figure-1" alt="多塊深淺不一的靛染棉布拼接成兒童睡墊，表面可見密集縫線。" loading="lazy" src="../../assets/img/028-boro-sleeping-mat.jpg"/><script>
+(function () {
+  var photo = document.getElementById('028-boro-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>Cooper Hewitt 收藏的兒童睡墊，編號 2017-15-1。館方說明它由多層靛染棉布碎片拼接、密縫而成。這張睡墊與開篇的 Mia 工作衣是不同館藏。<span class="fig-credit"><a href="https://collection.cooperhewitt.org/objects/1108827543/" rel="noopener noreferrer" target="_blank">圖：Cooper Hewitt, Smithsonian Design Museum，公有領域；等比例縮放</a></span>
 </figcaption>
 </figure>

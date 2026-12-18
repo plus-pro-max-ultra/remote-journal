@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>城市塞車時，很容易想到一個解法：再多蓋幾條車道。道路變寬，能容納的車輛不是應該更多嗎？這個推理只考慮道路能容納多少車，還沒問道路變寬後，人們會不會改變用路方式。</p>
-<figure class="story-fig"><img alt="從正上方俯瞰的多層高速公路交流道，車道與匝道交錯成幾何圖形" loading="lazy" src="../../assets/img/001-freeway-aerial.jpg"/>
+<figure class="story-fig"><img id="001-roads-figure-1" alt="從正上方俯瞰的多層高速公路交流道，車道與匝道交錯成幾何圖形" loading="lazy" src="../../assets/img/001-freeway-aerial.jpg"/><script>
+(function () {
+  var photo = document.getElementById('001-roads-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>鳥瞰一座高速公路交流道。車道愈多，供給愈大；本文要問的是：供給增加之後，用路的需求會不會跟著改變？<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Top_view_of_a_freeway_(Unsplash).jpg" rel="noopener noreferrer" target="_blank">照片：Roman Logov，CC0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

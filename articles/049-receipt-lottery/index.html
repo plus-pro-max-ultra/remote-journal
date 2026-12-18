@@ -49,7 +49,19 @@
 <p>獎金出自營業稅本身。一九八〇年營業稅法修訂，明定從全年營業稅收入提撥百分之一作為給獎經費，一九八八年改為百分之三，沿用至今。<a href="https://law-out.mof.gov.tw/LawContent.aspx?id=FL006082" rel="noopener noreferrer" target="_blank">現行營業稅法第五十八條</a>明定這筆經費用於防止逃漏、控制稅源與促進統一發票的推行。<a href="https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026012207/20000052022261362002.pdf" rel="noopener noreferrer" target="_blank">財政部二〇二六年二月送交立法院的書面說明</a>記載，二〇二六年度全國營業稅收入預算案為新臺幣六千五百七十點二六億元，依法提撥百分之三，編列給獎及推行經費一百九十七點一一億元；其中一百八十八點七九億元用於中獎獎金、兌獎手續費與相關行政費用，較前一年度增加二十六點八五億元，增加的部分將優先用於增開雲端發票專屬獎。現行獎金從八位數號碼全中的特獎新臺幣二百萬元，到末三碼相同的六獎二百元，另可視財政狀況增開一千萬元的特別獎。這筆近兩百億的經費換回多少原本收不到的稅，財政部的說明沒有估算；錢從哪裡來是清楚的，划不划算則還沒有公開的對照。</p>
 <h2>五、從紙本到載具</h2>
 <p>電子發票讓這套做法換了形式。依<a href="https://museum.mof.gov.tw/singlehtml/bcc65f6b73e146d1976722c240a4feb4?cntId=2bbbe2271ced43dd82574238b802e6f2" rel="noopener noreferrer" target="_blank">財政部史料</a>，二〇〇〇年十二月開始試辦網際網路傳輸統一發票，二〇〇六年十二月六日電子發票整合服務平臺上線；當年網購業者開立約七百萬張企業對消費者的電子發票，每張平均處理成本可減少十五到二十元。為了鼓勵民眾使用載具，二〇一三年起增開雲端發票專屬獎，二〇一五年增開一百萬元獎項，二〇一九與二〇二一年再各加五百元與八百元獎。現在民眾可以把各種載具歸戶到手機條碼，開獎前設好匯款帳戶，中獎獎金就會自動匯入。<a href="https://www.ntbt.gov.tw/singlehtml/41ae3594197f4f69b47753ce08188516?cntId=111b18740d524ca1bc2763436dedd033" rel="noopener noreferrer" target="_blank">財政部臺北國稅局</a>提醒，每期開獎都有逾期仍無人兌領的獎金，自動匯款是為了避免這種情形。</p>
-<figure class="article-figure" style="max-width:320px;margin:2rem auto"><img alt="電子發票證明聯範例：上方是店名、期別與發票號碼，下方有條碼和兩個 QR Code。" height="758" loading="lazy" src="../../assets/img/049-receipt-lottery.png" style="width:100%;height:auto;display:block" width="480"/>
+<figure class="article-figure" style="max-width:320px;margin:2rem auto"><img id="049-receipt-lottery-figure-1" alt="電子發票證明聯範例：上方是店名、期別與發票號碼，下方有條碼和兩個 QR Code。" height="758" loading="lazy" src="../../assets/img/049-receipt-lottery.png" style="width:100%;height:auto;display:block" width="480"/><script>
+(function () {
+  var photo = document.getElementById('049-receipt-lottery-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption><a href="https://commons.wikimedia.org/wiki/File:Taiwan_Uniform_E-invoice_Example.svg" rel="noopener noreferrer" target="_blank">電子發票證明聯範例</a>。Littlebtc 製作，CC0 公眾領域貢獻宣告；店名與號碼均為示範用，非實際店家。</figcaption>
 </figure>
 <h2>六、讓全民查稅，也要補漏洞</h2>

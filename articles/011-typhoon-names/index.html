@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>每年夏秋，颱風一個接一個來，名字卻早已排好：動物、花、食物，有時甚至是形容詞。這些名字既不像人名，也不像編號，它們從哪裡來？名字來自一份由 14 個國家和地區合寫的名單，再由東京的氣象中心依規則使用；這套制度已運行了四分之一世紀。而名字背後還有一個更微妙的問題：一個原本為了方便溝通而取的名字，會不會反過來影響我們對風險的判斷？</p>
-<figure class="story-fig"><img alt="從太空俯瞰颱風，白色雲系旋繞出清楚的圓形颱風眼" loading="lazy" src="../../assets/img/011-typhoon-neoguri-iss.jpg"/>
+<figure class="story-fig"><img id="011-typhoon-names-figure-1" alt="從太空俯瞰颱風，白色雲系旋繞出清楚的圓形颱風眼" loading="lazy" src="../../assets/img/011-typhoon-neoguri-iss.jpg"/><script>
+(function () {
+  var photo = document.getElementById('011-typhoon-names-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>2014 年 7 月，太空人從國際太空站拍下颱風浣熊（Neoguri）。它的名字來自颱風委員會 140 個名字的共用名單，由韓國提供。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Typhoon_Neoguri_viewed_from_International_Space_Station_3.jpg" rel="noopener noreferrer" target="_blank">照片：NASA/ESA，Alexander Gerst，公有領域</a></span>
 </figcaption>
 </figure>

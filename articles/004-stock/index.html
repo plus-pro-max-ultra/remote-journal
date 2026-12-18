@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>小攤商收攤時，貨架空空如也，看起來生意很好。但若商品在下午兩點就賣完，之後還有很多顧客上門，「全部售罄」也可能代表錯過了後來的生意。反過來說，有剩貨也不一定是決策失敗。</p>
-<figure class="story-fig"><img alt="超市貨架被搶購一空，只剩零星商品與價格標籤" loading="lazy" src="../../assets/img/004-empty-shelves-2020.jpg"/>
+<figure class="story-fig"><img id="004-stock-figure-1" alt="超市貨架被搶購一空，只剩零星商品與價格標籤" loading="lazy" src="../../assets/img/004-empty-shelves-2020.jpg"/><script>
+(function () {
+  var photo = document.getElementById('004-stock-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>2020 年 3 月 15 日，澳洲一間超市被搶購一空的貨架。對顧客是搶不到的焦慮，對店家則是一道數學題：提早賣完，究竟是好生意還是錯過的收入？<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_01.jpg" rel="noopener noreferrer" target="_blank">照片：Maksym Kozlenko，CC BY-SA 4.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

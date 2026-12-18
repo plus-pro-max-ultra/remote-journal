@@ -48,7 +48,19 @@
 <p>藍曬是使用感光鐵鹽的攝影方法，由 John Herschel 在 1842 年提出。阿特金斯把處理過的紙、海藻標本與標籤安排好，再用玻璃壓住，放到日光下曝光。製作時不需要鏡頭把遠處的景物投射進來，影像就在物件與紙接觸的地方形成。</p>
 <p>光照得到的部分，經過處理後形成藍色；標本遮住光的地方則比較淺。海藻有些部分較厚，有些較薄、可以透光，於是同一片圖像裡也會出現明暗差別。最後用水清洗，才得到可以保存的圖版。這裡的藍，是成像材料形成的顏色，並非海藻原本就是藍色。</p>
 <p>這類不用相機、直接由物件遮光形成的照片，稱為物影照片（photogram）。它和隔著鏡頭拍下海藻的做法不同：壓平的程度、物件與紙的距離、分枝是否重疊，都會影響紙上呈現的線條。</p>
-<figure class="article-figure" style="max-width:460px;margin:2rem auto"><img alt="藍色書頁上淡白色海藻斜向展開，下方有Sargassum bacciferum手寫名稱" height="1400" loading="lazy" src="../../assets/img/035-atkins-sargassum.jpg" style="display:block;width:100%;height:auto" width="1143"/>
+<figure class="article-figure" style="max-width:460px;margin:2rem auto"><img id="035-atkins-figure-1" alt="藍色書頁上淡白色海藻斜向展開，下方有Sargassum bacciferum手寫名稱" height="1400" loading="lazy" src="../../assets/img/035-atkins-sargassum.jpg" style="display:block;width:100%;height:auto" width="1143"/><script>
+(function () {
+  var photo = document.getElementById('035-atkins-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">Anna Atkins，《Sargassum bacciferum》，約1853年，藍曬。可見標本形態、明暗差異與名稱標籤；此處沿用原件題名，不代替今日物種鑑定。<a href="https://www.metmuseum.org/en/art/collection/search/291504" rel="noopener noreferrer" target="_blank">The Metropolitan Museum of Art，2005.100.557 (7)</a>，<a href="https://www.metmuseum.org/policies/image-resources" rel="noopener noreferrer" target="_blank">Open Access／CC0</a>；僅縮小尺寸與JPEG壓縮，未裁切。</figcaption>
 </figure>
 <h2>三、印得很細，仍有看不到的部分</h2>
@@ -59,7 +71,19 @@
 <p>今天買一本印刷攝影書，通常拿到的是由同一套印版或數位檔複製的頁面。阿特金斯的書裡，圖版本身就是一張張藍曬原作。想再做另一份，就得準備另一張感光紙，重新放上標本、曝光、清洗。</p>
 <p>標本可以用來製作多張圖版，卻不會把整本書的製作一起省掉。她還要取得不同種類的海藻，配上名稱，整理成批。<a href="https://www.nypl.org/events/exhibitions/galleries/visual-world/item/4105" rel="noopener noreferrer" target="_blank">第一批分冊在 1843 年 10 月出現</a>，後續持續製作到 1853 年。這段時間，包含了大量重複而細緻的手工。</p>
 <p>分冊也影響讀者如何收到它。Aperture 在 2019 年的展評描述，紐約公共圖書館保存的一部、原屬 Herschel 的存本，仍由手縫的小冊組成，沒有合訂成一大本。這個存本讓人看見，書的形成其實有可能是一批批寄給同好的頁面，再由持有人整理裝訂。</p>
-<figure class="article-figure" style="max-width:420px;margin:2rem auto"><img alt="英國海藻藍曬書的藍色扉頁，白色花體字寫著書名Photographs of British Algae與Cyanotype Impressions" height="1400" loading="lazy" src="../../assets/img/035-atkins-title.jpg" style="display:block;width:100%;height:auto" width="1143"/>
+<figure class="article-figure" style="max-width:420px;margin:2rem auto"><img id="035-atkins-figure-2" alt="英國海藻藍曬書的藍色扉頁，白色花體字寫著書名Photographs of British Algae與Cyanotype Impressions" height="1400" loading="lazy" src="../../assets/img/035-atkins-title.jpg" style="display:block;width:100%;height:auto" width="1143"/><script>
+(function () {
+  var photo = document.getElementById('035-atkins-figure-2');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">《Photographs of British Algae: Cyanotype Impressions》的扉頁，書冊製作於1843–53年。書名、邊框與紙張一同保存在圖像中，和單獨觀看一片海藻有所不同。Anna Atkins／<a href="https://www.metmuseum.org/art/collection/search/286656" rel="noopener noreferrer" target="_blank">The Metropolitan Museum of Art，2005.100.557 (1–154)</a>，<a href="https://www.metmuseum.org/policies/image-resources" rel="noopener noreferrer" target="_blank">Open Access／CC0</a>；僅縮小尺寸與JPEG壓縮，未裁切。此為大都會博物館存本，非前段所述紐約公共圖書館的未合訂存本。</figcaption>
 </figure>
 <h2>五、她的圖冊，還靠哪些人與條件？</h2>

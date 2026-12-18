@@ -48,7 +48,19 @@
 <p>平常說話時，一個聲音包含豐富的頻率成分。舌頭、嘴唇與口腔形狀的變化，讓我們分辨不同母音和子音。換成口哨後，可傳送的聲音變得集中，許多細節省去了，使用者便得把重要差異放進音高、轉折和中斷之中。</p>
 <p>以西班牙語的哨語為例，母音的差異會反映在相對高低上；子音則可透過聲音如何從一處轉向另一處、是否中斷等特徵呈現。重點在聲音之間的關係：同一個人的吹法、力道與傳話距離，也會影響整段哨聲的音高。</p>
 <p>這也使練習需要身體的細小配合。<a href="https://www3.gobiernodecanarias.org/medusa/ecoescuela/ensenas/nuevo-recurso-educativo-la-ensenanza-del-silbo-gomero-en-el-aula-videotutoriales/" rel="noopener noreferrer" target="_blank">加那利群島的教學資源</a>介紹嘴唇、舌頭和手指的位置，也說明用另一隻手幫助聲音投射。不同技巧可以用兩根手指、一根，或不用手指。把手放到嘴邊，只是照片上容易看見的部分；穩定發聲與控制變化，還得反覆練。</p>
-<figure class="story-fig" style="max-width:640px;margin:1.6em auto"><img alt="西班牙語詞句沿用，說話的豐富頻率成分轉成口哨的相對音高、轉折和中斷；聽懂仍需要練習和語句脈絡。" height="500" loading="lazy" src="../../assets/img/032-silbo-message.svg" style="width:100%;height:auto" width="640"/>
+<figure class="story-fig" style="max-width:640px;margin:1.6em auto"><img id="032-silbo-figure-1" alt="西班牙語詞句沿用，說話的豐富頻率成分轉成口哨的相對音高、轉折和中斷；聽懂仍需要練習和語句脈絡。" height="500" loading="lazy" src="../../assets/img/032-silbo-message.svg" style="width:100%;height:auto" width="640"/><script>
+(function () {
+  var photo = document.getElementById('032-silbo-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>說話換成口哨時，保留的是詞語與句法，傳送語音的線索則改變了。依語音知覺研究整理的概念示意，不是實測頻譜或固定聲音對照表。圖：遠方誌。</figcaption>
 </figure>
 <h2>三、聲音省下來，理解靠什麼補上？</h2>

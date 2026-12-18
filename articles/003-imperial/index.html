@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>日本皇室常以「萬世一系」來表述皇統的延續。這個說法容易讓人以為，皇位自古就按同一套規則傳承。但王朝的延續、繼承規則，以及誰實際掌權，是不同的問題。</p>
-<figure class="story-fig fig-medium"><img alt="即位禮正殿之儀會場，天皇立於高御座前，兩側排列儀式人員" loading="lazy" src="../../assets/img/003-enthronement-ceremony.jpg"/>
+<figure class="story-fig fig-medium"><img id="003-imperial-figure-1" alt="即位禮正殿之儀會場，天皇立於高御座前，兩側排列儀式人員" loading="lazy" src="../../assets/img/003-enthronement-ceremony.jpg"/><script>
+(function () {
+  var photo = document.getElementById('003-imperial-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>2019 年 10 月 22 日，即位禮正殿之儀在皇居宮殿舉行。儀式的形式延續傳統，但規範繼承的制度本身，其實經過多次改寫。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Ceremony_of_the_Enthronement_of_His_Majesty_the_Emperor_at_the_Seiden7.jpg" rel="noopener noreferrer" target="_blank">照片：首相官邸，CC BY 4.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

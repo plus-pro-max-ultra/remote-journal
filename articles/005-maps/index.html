@@ -59,7 +59,19 @@
 <p>失真有多嚴重，可以用數字比較。<a href="https://www.reuters.com/graphics/AFRICA-MAP/lgpdaqrdyvo/" target="_blank" rel="noopener noreferrer">路透社 2025 年的圖像報導</a>用格陵蘭和非洲作比較：格陵蘭面積約 210 萬平方公里，非洲約 3,030 萬平方公里，報導稱非洲約是格陵蘭的 14 倍，但在墨卡托地圖上，格陵蘭常常看起來和非洲一樣大。</p>
 <blockquote>同一種失真，在一種工作裡可能是優點，換個用途卻可能誤導判斷。</blockquote>
 <div class="callout">不要只問某張地圖「有沒有失真」；應問它讓哪一種資訊準確、讓哪一種資訊失真，以及為什麼。</div>
-<figure class="story-fig fig-medium"><img alt="墨卡托投影的世界地圖，經線等距平行，緯線間距隨緯度升高而增大。" loading="lazy" src="../../assets/img/005-mercator-projection.jpg"/>
+<figure class="story-fig fig-medium"><img id="005-maps-figure-1" alt="墨卡托投影的世界地圖，經線等距平行，緯線間距隨緯度升高而增大。" loading="lazy" src="../../assets/img/005-mercator-projection.jpg"/><script>
+(function () {
+  var photo = document.getElementById('005-maps-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>墨卡托投影的世界地圖：經線被拉成平行直線，恆向線成為直線，航海規劃因此變得簡單；代價是高緯度地區的面積被大幅放大。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Mercator_projection_SW.jpg" rel="noopener noreferrer" target="_blank">圖：Strebe，CC BY-SA 3.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

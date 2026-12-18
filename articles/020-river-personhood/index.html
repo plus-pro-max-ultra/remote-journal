@@ -41,7 +41,19 @@
 </div></header>
 <div class="reader-body">
 <p>一條河不會簽名，也不會走進會議室。當有人申請在流域內進行一項工程，河的利益要由誰提出？如果每個人都能說「我是為河好」，法律又怎麼辨認，誰有資格以河的名義行動？2017 年，紐西蘭通過《Te Awa Tupua（旺格努伊河請求和解）法》，承認這條河的法律人格。看起來像一句宣言的決定，其實包含一整套相當具體的安排：有人代表、有人協商，還有必須交代的決策理由。</p>
-<figure class="story-fig"><img alt="從杜里山俯瞰旺格努伊河，河流經市區、橋樑，向遠方海岸延伸" height="928" loading="lazy" src="../../assets/img/020-whanganui-river-durie-hill.jpg" style="width:100%;height:auto;display:block" width="1238"/>
+<figure class="story-fig"><img id="020-river-personhood-figure-1" alt="從杜里山俯瞰旺格努伊河，河流經市區、橋樑，向遠方海岸延伸" height="928" loading="lazy" src="../../assets/img/020-whanganui-river-durie-hill.jpg" style="width:100%;height:auto;display:block" width="1238"/><script>
+(function () {
+  var photo = document.getElementById('020-river-personhood-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>從杜里山望向海岸的旺格努伊河與市區，攝於2003年11月30日。這張照片呈現河流與城市相鄰的景觀，不作為法律實施後的生態成效證據。<span class="fig-credit">照片：Pseudopanax，公有領域，<a href="https://commons.wikimedia.org/wiki/File:Whanganui_River_towards_sea_from_Durie_Hill.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>（影像取自<a href="https://free-images.com/display/whanganui_river_towards_sea.html" rel="noopener noreferrer" target="_blank">Free-images鏡像</a>；未裁切）</span>
 </figcaption>
 </figure>

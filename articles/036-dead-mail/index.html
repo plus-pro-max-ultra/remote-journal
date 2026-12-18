@@ -45,8 +45,32 @@
 <p>失敗也不全是字跡潦草造成的。在投遞、運送過程中，封套可能破損、標籤可能脫落導致原本足夠投遞的資訊因而不見了；也可能從一開始就少了必要地址。十九世紀的職員因此得面對寫錯地名、缺少州名、無人認領等不同情況。每一種問題，需要補足的線索並不相同。若只是把它們一概歸為「寄丟」，便難以知道還能在哪個步驟補救。</p>
 <h2>二、地址不完整，怎麼再找一次？</h2>
 <p>歷史上的死信局，會先從封套上能看到的資訊著手。職員要辨認手寫字，也要查地名、語言與街道資料，把看來不合理的組合逐一核對。美國國家郵政博物館保存的《Blind Reading》剪貼簿，收了郵戳為 1883 至 1884 年的二十一件信封剪貼。它們的問題包括「沒有這個郵局」「未寫州名」與「地址難以辨認」等。簿裡另有補全地址的標記，以及寫在背面的正確地址，讓人看出職員曾在哪裡補上缺口。</p>
-<figure class="article-figure" style="max-width:560px;margin:2rem auto"><img alt="剪貼簿上的舊信封，手寫收件地址旁蓋有NO SUCH OFFICE IN STATE NAMED紅色章記" height="601" loading="lazy" src="../../assets/img/036-mail-envelope.jpg" style="display:block;width:100%;height:auto" width="1013"/>
-<img alt="同本剪貼簿的解答頁，寫著Healdsburg, Sonoma Co, California，對應前一張信封補正後的地名" height="452" loading="lazy" src="../../assets/img/036-mail-solution.jpg" style="display:block;width:100%;height:auto;margin-top:1rem" width="721"/>
+<figure class="article-figure" style="max-width:560px;margin:2rem auto"><img id="036-dead-mail-figure-1" alt="剪貼簿上的舊信封，手寫收件地址旁蓋有NO SUCH OFFICE IN STATE NAMED紅色章記" height="601" loading="lazy" src="../../assets/img/036-mail-envelope.jpg" style="display:block;width:100%;height:auto" width="1013"/><script>
+(function () {
+  var photo = document.getElementById('036-dead-mail-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
+<img id="036-dead-mail-figure-2" alt="同本剪貼簿的解答頁，寫著Healdsburg, Sonoma Co, California，對應前一張信封補正後的地名" height="452" loading="lazy" src="../../assets/img/036-mail-solution.jpg" style="display:block;width:100%;height:auto;margin-top:1rem" width="721"/><script>
+(function () {
+  var photo = document.getElementById('036-dead-mail-figure-2');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">《Blind Reading》中的信封與對應解答頁；這本簿子收錄郵戳為1883–84年的信封。原章記表示指定州內沒有這個郵局；背面記下補正後的Healdsburg, Sonoma Co, California。這是成功查找後留下的個案，不是今日郵務操作畫面。<a href="https://postalmuseum.si.edu/object/npm_1984.1128.333.1-21" rel="noopener noreferrer" target="_blank">Smithsonian National Postal Museum，1984.1128.333.1–21，CC0</a>；影像取自館方<a href="https://womenshistory.si.edu/sites/default/files/documents/dead_letter_office_album_conversations.pdf" rel="noopener noreferrer" target="_blank">教學資料第14、17頁</a>的原嵌入圖，未裁切。</figcaption>
 </figure>
 <p>這本簿子的形成，也和郵件後來的去向有關。碰上特別難解、又成功送達的例子，職員會請收件人把信封寄回，加入辦公室的收藏。因此，眼前看到的是挑選過的成功案例，不是當年所有失敗郵件的樣本。它能顯示職員做成了哪些查找，卻無法單靠這本簿子算出整體成功率。要知道一個服務做得如何，既要看解決得漂亮的個案，也要知道還有多少東西沒能回到失主手上。</p>

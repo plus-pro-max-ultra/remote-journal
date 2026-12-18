@@ -43,7 +43,19 @@
 <h2>一、為戰時省油而生的制度</h2>
 <p>最早嘗試推動夏令時間立法的是英國建築商威廉・威利特（William Willett）。他在 1907 年倡議把時鐘撥快，讓人們起床時能多利用早晨的日光，但提案在他生前始終沒有通過。真正把制度付諸實行的是戰爭：1916 年 4 月，正陷入第一次世界大戰的德國為了節省燃料，率先在全國實施夏令時間，其他交戰國陸續跟進。</p>
 <p>戰後，夏令時間幾度停用，又再次實施。美國直到 1966 年的《統一時間法》（Uniform Time Act）才統一全國的夏令時間規則；1970 年代石油危機期間，尼克森總統甚至簽署法案讓夏令時間全年實施，但法案生效不到一年就因為民眾不滿冬季早晨摸黑通勤而廢止。根據 2018 年一份綜合研究的統計，截至 2017 年全球共有 77 個國家或地區、超過 15 億人生活在夏令時間制度之下。</p>
-<figure class="story-fig fig-small"><img alt="黑白照片：一名女子對著收音機，校準家中的時鐘" loading="lazy" src="../../assets/img/010-radio-time-clock.jpg"/>
+<figure class="story-fig fig-small"><img id="010-daylight-saving-time-figure-1" alt="黑白照片：一名女子對著收音機，校準家中的時鐘" loading="lazy" src="../../assets/img/010-radio-time-clock.jpg"/><script>
+(function () {
+  var photo = document.getElementById('010-daylight-saving-time-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>廣播報時的年代：人們對著收音機的報時訊號校準時鐘。「全國同一個時間」是被一層層制度堆出來的；夏令時間是其中最晚近、也最具爭議的一層。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Woman_setting_clock_using_radio_time_signals.jpg" rel="noopener noreferrer" target="_blank">照片：佚名，公有領域，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

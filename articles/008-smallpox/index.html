@@ -55,7 +55,19 @@
 <p>冷戰中的美蘇，也在這場防疫行動中合作。蘇聯提供凍乾疫苗，僅 1967 一年就超過 7500 萬劑，主要送往阿富汗、印度與緬甸；美國提供了約 2500 萬劑用於非洲，兩國的流行病學家在疫區並肩工作。</p>
 <p>各洲陸續消除了本土病例：北美在 1952 年、歐洲在 1953 年達成，1971 年輪到南美洲，1975 年亞洲，最後是非洲。1977 年 10 月，索馬利亞港城梅爾卡（Merca）的醫院廚師阿里・毛・馬林（Ali Maow Maalin）與兩名天花病人同車之後發燒，先被誤診為瘧疾、再被誤診為水痘，10 月 30 日才確診為天花——他是全球最後一例自然感染（輕型天花），隔離後完全康復。一條至少延續了三千年的傳播鏈，就這樣斷在印度洋邊的這個小港。</p>
 <p>1979 年 12 月，由 19 國專家組成的獨立全球委員會在日內瓦簽署根除認證；1980 年 5 月 8 日，第三十三屆世界衛生大會正式宣布天花根除。<a href="https://iris.who.int/bitstream/handle/10665/39485/9241561106.pdf" target="_blank" rel="noopener noreferrer">整個強化計畫花費約三億美元</a>，其中三分之二由流行國自付；據估計，美國單是靠省下的疫苗接種與治療支出，每 26 天省下的金額，就相當於當年的投資。</p>
-<figure class="story-fig fig-medium"><img alt="一群穿西裝的男性合影，為全球天花根除計畫的主管群" loading="lazy" src="../../assets/img/008-eradication-directors.jpg"/>
+<figure class="story-fig fig-medium"><img id="008-smallpox-figure-1" alt="一群穿西裝的男性合影，為全球天花根除計畫的主管群" loading="lazy" src="../../assets/img/008-eradication-directors.jpg"/><script>
+(function () {
+  var photo = document.getElementById('008-smallpox-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>世界衛生組織全球天花根除計畫的主管群合影。1967 年強化計畫啟動時，天花仍在三十多個國家或地區流行；這些人參與部署了本文所述的根除行動。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Directors_of_Global_Smallpox_Eradication_Program.jpg" rel="noopener noreferrer" target="_blank">照片：CDC，公有領域，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

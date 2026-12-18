@@ -45,7 +45,19 @@
 <p>一百六十年後，跨海電纜已成為全球網路的骨架。根據長期追蹤此產業的研究機構 <a href="https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions" target="_blank" rel="noopener noreferrer">TeleGeography</a>，截至 2026 年，全球有超過 600 條使用中或規劃中的海底電纜，使用中的總長度超過 150 萬公里。海纜的設計壽命約 25 年，但多數並非「壞掉」而退役，而是容量比不上新電纜，繼續營運已不划算。</p>
 <p>退役的電纜去了哪裡？有些留在海床上，有些被企業買下打撈、回收原料，甚至有些被重新鋪設到需求較小的路線繼續使用。鋪設前，業者會先做完整的海洋調查，避開斷層帶、漁場與錨地——路線選擇本身，就是第一道防線。</p>
 <div class="callout">1858 年的第一條跨大西洋電纜只運作了幾週；可靠的版本要等到 1866 年。新基礎設施的第一版經常是昂貴的實驗品，海底電纜也是其中之一。</div>
-<figure class="story-fig"><img alt="1871 年達爾文港海灘上，眾人圍著剛拉上岸的海底電纜，海上有帆船" loading="lazy" src="../../assets/img/006-darwin-cable-landing-1871.jpg"/>
+<figure class="story-fig"><img id="006-submarine-cables-figure-1" alt="1871 年達爾文港海灘上，眾人圍著剛拉上岸的海底電纜，海上有帆船" loading="lazy" src="../../assets/img/006-darwin-cable-landing-1871.jpg"/><script>
+(function () {
+  var photo = document.getElementById('006-submarine-cables-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>1871 年 11 月 7 日，海底電纜在澳洲達爾文港上岸。這不是本文提到的大西洋電纜，而是同一波全球鋪纜潮的現場：電纜上岸的地方，就成了通訊地圖上的節點。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Landing_of_the_submarine_cable,_Port_Darwin,_7_November_1871(GN01968).jpg" rel="noopener noreferrer" target="_blank">照片：澳洲北領地政府攝影師，CC0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>
@@ -61,7 +73,19 @@
 <div class="flow-item">接入當地網路</div>
 </div>
 </div>
-<figure class="story-fig"><img alt="木架上排列的八段海底電纜截面，可見銅線、絕緣層與鋼絲鎧裝" loading="lazy" src="../../assets/img/006-submarine-cable-sections.jpg"/>
+<figure class="story-fig"><img id="006-submarine-cables-figure-2" alt="木架上排列的八段海底電纜截面，可見銅線、絕緣層與鋼絲鎧裝" loading="lazy" src="../../assets/img/006-submarine-cable-sections.jpg"/><script>
+(function () {
+  var photo = document.getElementById('006-submarine-cables-figure-2');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>巴黎工藝博物館收藏的十九世紀海底電報電纜截面：銅線、絕緣層與一圈圈鎧裝鋼絲。今日海纜的核心已換成頭髮般細的光纖，但鎧裝保護的思路延續至今。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_C%C3%A2bles_sous-marins_(37545950582).jpg" rel="noopener noreferrer" target="_blank">照片：Frédéric Bisson，CC BY 2.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>搭飛機時如果坐在靠窗的位置，起飛前常能看到跑道入口漆著巨大的白色數字：05、23、36。這些數字不是編號順序，也不是施工代號，而是取自指南針方向的數字：它告訴飛行員這條跑道指向哪裡。不過，同一條跑道的磁方位讀數會隨時間改變。過去二十年間，從阿拉斯加到英吉利海峽，好幾座機場陸續關閉跑道好幾個夜晚，只為把地上的數字改掉。這個變化的起因，得往地下將近三千公里深的地方找。</p>
-<figure class="story-fig"><img alt="跑道頭的柏油路面上漆著巨大的白色數字" loading="lazy" src="../../assets/img/013-runway-numbers.jpg"/>
+<figure class="story-fig"><img id="013-runway-numbers-figure-1" alt="跑道頭的柏油路面上漆著巨大的白色數字" loading="lazy" src="../../assets/img/013-runway-numbers.jpg"/><script>
+(function () {
+  var photo = document.getElementById('013-runway-numbers-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>跑道入口的巨大數字不是編號，而是一個磁方位讀數。磁方位變化可能讓跑道需要改名；機場須配合跑道配置，更新道面標線與導航資料。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Numbers_on_the_Runway_-_panoramio.jpg" rel="noopener noreferrer" target="_blank">照片：CWanamaker，CC BY 3.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

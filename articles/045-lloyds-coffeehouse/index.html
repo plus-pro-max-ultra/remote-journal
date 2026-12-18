@@ -52,7 +52,19 @@
 <h2>四、知道船怎樣，也要知道人怎樣</h2>
 <p>航運情報能幫忙判斷風險，卻無法讓每份契約都自動履行。貨主是否誠實描述貨物，承保人是否有能力賠付，出事後會不會拖延，都會影響保險能否發揮作用。經紀人長期與不同商人和承保人往來，便累積了對交易對象的認識。經濟史研究者<a href="https://www.economics.uci.edu/files/docs/colloqpapers/f05/Kingston.pdf" rel="noopener noreferrer" target="_blank">Christopher Kingston</a>把這些關係，視為私人承保市場能持續運作的重要條件。咖啡館聚集的，因此既是關於船的消息，也是關於人的評價。</p>
 <p>熟人交易的作用，並不只是令人感到安心。同一群人會再次碰面、再次尋找生意，今天怎樣處理爭議，可能影響明天有沒有人願意合作。Kingston的研究指出，商人、經紀人和承保人都有維持審慎、公平聲譽的動機；但信任也帶有選擇，並非對每個人一視同仁。這種市場靠長期關係補上遠距交易中難以立刻核實的部分。要理解它的便利，也就得同時看見，哪些人較容易進入這個合作圈。</p>
-<figure class="article-figure" style="max-width:480px;margin:2rem auto"><img alt="示意圖並列船舶消息、交易對象與履約關係，說明咖啡館能集中資訊和合作機會。" height="440" src="../../assets/img/045-coffeehouse-network.svg" style="display:block;width:100%;height:auto" width="1000"/>
+<figure class="article-figure" style="max-width:480px;margin:2rem auto"><img id="045-lloyds-coffeehouse-figure-1" alt="示意圖並列船舶消息、交易對象與履約關係，說明咖啡館能集中資訊和合作機會。" height="440" src="../../assets/img/045-coffeehouse-network.svg" style="display:block;width:100%;height:auto" width="1000"/><script>
+(function () {
+  var photo = document.getElementById('045-lloyds-coffeehouse-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>依本文來源整理的關係示意。咖啡館讓消息、交易對象與後續履約較容易連結；箭頭不是每筆交易必經的固定流程，也不是歷史室內配置圖。遠方誌製圖。</figcaption>
 </figure>
 <h2>五、咖啡館的名字，逐漸指向更有規則的市場</h2>

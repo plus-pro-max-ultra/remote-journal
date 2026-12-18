@@ -46,7 +46,19 @@
 <h2>二、圓點與直條，提供不同線索</h2>
 <p>在這份日本手冊所述的配置裡，線狀磚主要用來指示行進方向，凸條沿著預定路線排列。使用者可以藉由腳下接觸或白手杖確認路線的位置。點狀磚則用於提醒可能的危險，或標示需要留意的設施位置。它可能出現在樓梯、月台或行人穿越處附近，也可能位於路線轉折與分岔處。因此，圓點的意義需要連同周圍位置判斷，不是每次都表示前方有相同的環境。</p>
 <p>紋路之間的連續關係同樣重要。沿著直條前進後遇到點狀區域，使用者需要進一步確認路線、設施或環境的變化。若相鄰地面本來就十分凹凸，白手杖探到的差別便較難分辨。若路線在不合理的位置中斷，尋找下一段也會增加困難。規劃者要安排的，既有局部可辨識的表面，也要考量前後能夠連接的路徑。</p>
-<figure class="article-figure" style="max-width:640px;margin:2rem auto"><img alt="紅灰色地面上，黃色凸條路徑從幾個方向連到一片凸點鋪面。" height="960" loading="lazy" src="../../assets/img/042-tactile-paving.jpg" style="width:100%;height:auto;display:block" width="1280"/>
+<figure class="article-figure" style="max-width:640px;margin:2rem auto"><img id="042-tactile-paving-figure-1" alt="紅灰色地面上，黃色凸條路徑從幾個方向連到一片凸點鋪面。" height="960" loading="lazy" src="../../assets/img/042-tactile-paving.jpg" style="width:100%;height:auto;display:block" width="1280"/><script>
+(function () {
+  var photo = document.getElementById('042-tactile-paving-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>日本的一處黃色觸覺鋪面，可看見線狀路徑與點狀區域相接；此圖用來辨認形狀與連接關係，不作安裝合規判定。<a href="https://commons.wikimedia.org/wiki/File:Tactile_pavers_Japan_yellow.jpg" rel="noopener noreferrer" target="_blank">Midnightcomm，2016年1月31日，Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a>；僅縮小尺寸，未裁切。</figcaption>
 </figure>
 <h2>三、台灣路口，從警示找到等待的位置</h2>

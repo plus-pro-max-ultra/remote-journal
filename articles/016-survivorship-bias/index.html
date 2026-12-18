@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>1943 年，亞伯拉罕・瓦德（Abraham Wald）研究一個戰時難題：如何從返航飛機的損傷，估計中彈後無法返航的風險？看得見的是回來的飛機，最致命的損傷卻可能隨沒回來的飛機一起消失。</p>
-<figure class="story-fig fig-medium"><img alt="機庫中，幾名地勤人員檢視轟炸機機身上的彈孔" loading="lazy" src="../../assets/img/016-blenheim-bullet-holes.jpg"/>
+<figure class="story-fig fig-medium"><img id="016-survivorship-bias-figure-1" alt="機庫中，幾名地勤人員檢視轟炸機機身上的彈孔" loading="lazy" src="../../assets/img/016-blenheim-bullet-holes.jpg"/><script>
+(function () {
+  var photo = document.getElementById('016-survivorship-bias-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>示意照片：英國皇家空軍一架布倫亨四型轟炸機在機庫中維修，地勤人員正在檢視機身上的敵軍機槍彈孔（1939 至 1941 年間攝於薩福克郡瓦提瑟姆基地）。瓦德分析的是美軍飛機；這張照片呈現的是他當年面對的那類資料：只有回到基地的飛機，身上的彈痕才會被記錄下來。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Bomber_Command,_1939-1941._CH372.jpg" rel="noopener noreferrer" target="_blank">照片：B. J. Daventry（英國皇家空軍官方攝影師），Imperial War Museums 館藏 CH 372，公有領域，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

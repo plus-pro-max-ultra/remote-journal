@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>1954 年 1 月 10 日，英國海外航空 781 號班機從羅馬起飛二十分鐘、爬升接近 27,000 呎時，機組的無線電通話在半句話中中斷。這架德哈維蘭「彗星式」（de Havilland Comet）是世界上第一架噴射民航客機，卻在厄爾巴島外海空中解體，35 人全數罹難。這是不到一年內第二架在空中解體的彗星式；三個月後還有第三架。這款曾讓旅程時間減半、被視為英國工業驕傲的飛機就此停飛，而隨後的事故調查改寫了飛機設計：今天主流客機的窗戶普遍採圓角或橢圓設計，這個慣例正是從彗星式的教訓開始的。不過，「方形窗戶害死了飛機」這個流傳七十年的說法，其實只說對了一半。</p>
-<figure class="story-fig"><img alt="停在戶外展示的彗星式客機側面，可見一排方形窗戶" loading="lazy" src="../../assets/img/009-comet-1a.jpg"/>
+<figure class="story-fig"><img id="009-comet-windows-figure-1" alt="停在戶外展示的彗星式客機側面，可見一排方形窗戶" loading="lazy" src="../../assets/img/009-comet-1a.jpg"/><script>
+(function () {
+  var photo = document.getElementById('009-comet-windows-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>現存的彗星式 1A，機身仍可見方形客艙窗。厄爾巴事故的起裂位置在機頂的 ADF 天線窗。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Sole_surviving_Comet_1A_with_infamous_square_windows_(50813310857).jpg" rel="noopener noreferrer" target="_blank">照片：Mike McBey，CC BY 2.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

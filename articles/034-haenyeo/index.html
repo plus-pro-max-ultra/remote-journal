@@ -44,7 +44,19 @@
 <p>海女以閉氣潛水採集海產，不使用水下供氣設備。她們需要熟悉海況、海底地形與可採集的生物，也需要判斷自己的能力。浮具稱為 tewak，連著存放漁獲的網袋；海女可扶靠浮具移動或休息，採到的東西則放進袋裡。</p>
 <p>這些工具的使用技巧要實際動手掌握與傳授;知道哪裡有礁石、如何辨認海產，以及何時應該停下來，都得慢慢累積。濟州海女協會的介紹也把同伴互相留意危險、分享經驗，列為合作的重要理由。</p>
 <p>資歷相同，精熟的領域也未必相同。海女依經驗與技能分為不同層級，較熟練的上軍海女會指導其他人。分級讓人知道可以向誰請教，也承認每個人適合的工作有所差別。一次潛得深不深，並不足以說明她能否長期從事這份工作。</p>
-<figure class="article-figure" style="max-width:680px;margin:2rem auto"><img alt="穿黑色潛水衣的海女在岸邊整理浮具旁的網袋，身旁可見另一人" height="956" loading="lazy" src="../../assets/img/034-haenyeo-shore.jpg" style="display:block;width:100%;height:auto" width="1440"/>
+<figure class="article-figure" style="max-width:680px;margin:2rem auto"><img id="034-haenyeo-figure-1" alt="穿黑色潛水衣的海女在岸邊整理浮具旁的網袋，身旁可見另一人" height="956" loading="lazy" src="../../assets/img/034-haenyeo-shore.jpg" style="display:block;width:100%;height:auto" width="1440"/><script>
+(function () {
+  var photo = document.getElementById('034-haenyeo-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">岸邊的海女、浮具與網袋，可對照採集工作所用的裝備。此為裝備的實景參照，非文中受訪者的現場照片。攝影：karendotcom127／<a href="https://commons.wikimedia.org/wiki/File:Korea-Jeju-Haenyeo-02.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener noreferrer" target="_blank">CC BY 2.0</a>；僅縮小尺寸與JPEG壓縮，未裁切。</figcaption>
 </figure>
 <h2>二、共用一片漁場，需要哪些約定？</h2>

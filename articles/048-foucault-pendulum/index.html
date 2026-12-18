@@ -43,7 +43,19 @@
 <h2>一、一個大家相信，卻沒人親眼看過的事實</h2>
 <p>一八五一年之前，天文學家早就從星光的偏移和地球形狀的測量確認地球自轉。一六七二年，一位天文學家發現同樣的擺在赤道附近的法屬圭亞那，比在法國擺得慢；一七三八年，一支遠征隊在拉普蘭量出地球兩極略扁，也和自轉的預測相符。但這些證據都要透過望遠鏡、長途旅行或精密儀器才能取得。拉普拉斯在一八〇五年的天體力學著作裡特別寫道：地球自轉雖然已經確立，一個直接的證明仍受到幾何學家和天文學家關注。</p>
 <p>也有人試過更直接的方法：從高處放下重物，預測落點會稍微偏東。十九世紀初，費迪南德・賴希（Ferdinand Reich）做了<a href="https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.11.003.pdf" rel="noopener noreferrer" target="_blank">106 次投放</a>，平均偏移的確和理論相符，但每一次的結果都分散得厲害，單看幾次什麼也說明不了。更早之前，十七世紀佛羅倫斯的實驗團體已經注意到擺面會緩慢偏轉，卻把它當成干擾，改用兩條繩子固定擺面。線索一直都在，缺的是一個顯而易見的具體現象。</p>
-<figure class="article-figure" style="max-width:640px;margin:2rem auto"><img alt="先賢祠內部，傅科擺的金屬球懸在圓形刻度環上方，周圍是石柱與拼花地面。" height="768" loading="lazy" src="../../assets/img/048-foucault-pendulum.jpg" style="width:100%;height:auto;display:block" width="1024"/>
+<figure class="article-figure" style="max-width:640px;margin:2rem auto"><img id="048-foucault-pendulum-figure-1" alt="先賢祠內部，傅科擺的金屬球懸在圓形刻度環上方，周圍是石柱與拼花地面。" height="768" loading="lazy" src="../../assets/img/048-foucault-pendulum.jpg" style="width:100%;height:auto;display:block" width="1024"/><script>
+(function () {
+  var photo = document.getElementById('048-foucault-pendulum-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption><a href="https://commons.wikimedia.org/wiki/File:Foucault_pendulum_pantheon_paris_2006.jpg" rel="noopener noreferrer" target="_blank">先賢祠內的傅科擺</a>。Rsk6400 攝於二〇〇六年，Wikimedia Commons，<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 3.0</a>；本刊未裁切或調色。照片中的擺為一九九五年重新設置的裝置，不是一八五一年的原物。</figcaption>
 </figure>
 <h2>二、讓擺保持方向，讓地板露出馬腳</h2>

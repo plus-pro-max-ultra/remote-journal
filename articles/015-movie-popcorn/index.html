@@ -40,7 +40,19 @@
 </div></header>
     <div class="reader-body">
 <p>電影開演前十分鐘，賣品部的隊伍總是比售票口長。一大桶爆米花加兩杯飲料，價格常常逼近半張電影票；同樣的爆米花，在超市用零頭的價格就能買到。直覺的解釋是「電影院在坑你」，不過，還有一個問題：既然觀眾已經進場，電影院為什麼不乾脆把票價抬高，而要繞到爆米花身上賺錢？要理解這種定價，得先看票房怎麼分帳，再看賣品部如何讓不同觀眾付出不同的總價，也就是經濟學家所說的「計量式差別定價」。</p>
-<figure class="story-fig fig-small"><img alt="紅色背景前，一桶印有戲院標誌、裝滿爆米花的紙桶" loading="lazy" src="../../assets/img/015-cinema-popcorn.jpg"/>
+<figure class="story-fig fig-small"><img id="015-movie-popcorn-figure-1" alt="紅色背景前，一桶印有戲院標誌、裝滿爆米花的紙桶" loading="lazy" src="../../assets/img/015-cinema-popcorn.jpg"/><script>
+(function () {
+  var photo = document.getElementById('015-movie-popcorn-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>電影院賣的爆米花：餐飲收入扣除直接成本後，留下的比例較高，還需支付其他營業費用。（示意照片，非特定影廳）<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Cinema_popcorn_bucket.jpg" rel="noopener noreferrer" target="_blank">照片：مانفی，CC BY-SA 4.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

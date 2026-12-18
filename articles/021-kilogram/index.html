@@ -53,7 +53,19 @@
 <p>其中一條實現路線是基布爾天平（Kibble balance）。依 <a href="https://www.nist.gov/si-redefinition/kilogram/kilogram-kibble-balance" rel="noopener noreferrer" target="_blank">NIST 的原理說明</a>，先把待測物的重力，和通電線圈在磁場中受到的向上作用力平衡。調整電流，直到兩邊抵消，再記下讀數。這看起來像電磁鐵托住砝碼，卻還不能直接算出質量，因為線圈與磁場共同決定的作用強度，很難精確量到需要的程度。</p>
 <p>第二步改讓線圈在磁場中移動，量它的速度與感應電壓。移動多快、產生多少電壓，也受到前面那組線圈與磁場的影響。把兩種模式的關係式合在一起，難以直接測量的共同因子就能消去，留下電流、電壓、速度、當地重力加速度與質量的關係。</p>
 <p>電壓與電阻再透過約瑟夫森效應、量子霍爾效應所建立的電學標準，連到 h。如此一來，質量可以由電學、時間與長度的量測求出，不必先拿另一顆一公斤砝碼當最後裁判。當地重力仍得實測，線圈的移動也得控制好；換成常數作定義，雖然時時一致，但透過實驗轉換出實際重量的過程依然必須精準。</p>
-<figure class="story-fig"><img alt="NIST-4基布爾天平的金屬支架、上方輪盤與下方量測裝置" height="1264" loading="lazy" src="../../assets/img/021-nist-kibble.jpg" style="width:100%;height:auto;max-height:640px;object-fit:contain;display:block" width="909"/>
+<figure class="story-fig"><img id="021-kilogram-figure-1" alt="NIST-4基布爾天平的金屬支架、上方輪盤與下方量測裝置" height="1264" loading="lazy" src="../../assets/img/021-nist-kibble.jpg" style="width:100%;height:auto;max-height:640px;object-fit:contain;display:block" width="909"/><script>
+(function () {
+  var photo = document.getElementById('021-kilogram-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>NIST-4基布爾天平。它用可量測的力、運動與電學關係實現質量單位，不是把常數直接放上秤盤。<span class="fig-credit">照片：J. L. Lee／NIST，<a href="https://www.nist.gov/si-redefinition/kilogram/kilogram-kibble-balance" rel="noopener noreferrer" target="_blank">原始說明</a>，依<a href="https://www.nist.gov/copyrights-disclaimers" rel="noopener noreferrer" target="_blank">NIST公開資訊使用規則</a>使用；未裁切。</span>
 </figcaption>
 </figure>

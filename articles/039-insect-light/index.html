@@ -43,7 +43,19 @@
 <h2>一、先看身體朝向，再看飛到哪裡</h2>
 <p>飛行中的昆蟲，必須持續調整身體相對於地面的姿態。對許多昆蟲而言，讓背部朝向視野裡較亮的區域，是維持姿態的一種方式，稱為背光反應（dorsal light response）。在自然夜空下，上方天空通常比下方地面明亮，這個反應有助於讓背部朝上。附近若多了一個比夜空更顯著的光源，牠傾斜身體的方向便可能改變。原本有助於穩定飛行的反應，在這種照明條件下，反而會使飛行失去平衡。</p>
 <p><a href="https://www.nature.com/articles/s41467-024-44785-3" rel="noopener noreferrer" target="_blank">2024年，Samuel Fabian等人發表在《自然通訊》的研究</a>，用野外高速攝影與實驗室動作捕捉，重建昆蟲在燈旁的三維飛行。利用兩部同步相機，能把單一畫面裡難分前後的動作，還原成立體路徑。實驗室裡，研究者同時在昆蟲胸部裝上輕量標記來追蹤身體的位置與旋轉。藉此，可以更精準地比較飛行姿態、檢驗牠們究竟如何轉向。</p>
-<figure class="article-figure" style="max-width:600px;margin:2rem auto"><a href="https://commons.wikimedia.org/wiki/File:Moth_attracted_by_light.jpg" rel="noopener noreferrer" target="_blank"><img alt="一隻飛蛾在門廊燈下飛行，翅膀因動作略為模糊，右上方為亮著的燈管" height="621" loading="lazy" src="../../assets/img/039-moth-light.jpg" style="display:block;width:100%;height:auto;object-fit:contain" width="800"/></a>
+<figure class="article-figure" style="max-width:600px;margin:2rem auto"><a href="https://commons.wikimedia.org/wiki/File:Moth_attracted_by_light.jpg" rel="noopener noreferrer" target="_blank"><img id="039-insect-light-figure-1" alt="一隻飛蛾在門廊燈下飛行，翅膀因動作略為模糊，右上方為亮著的燈管" height="621" loading="lazy" src="../../assets/img/039-moth-light.jpg" style="display:block;width:100%;height:auto;object-fit:contain" width="800"/><script>
+(function () {
+  var photo = document.getElementById('039-insect-light-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script></a>
 <figcaption>門廊燈旁飛行的蛾，並非本文研究的實驗個體；單張照片只能呈現相對位置，飛行姿態與路徑仍需連續影像判讀。〈Moth attracted by light〉，Fir0002，<a href="https://commons.wikimedia.org/wiki/File:Moth_attracted_by_light.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en" rel="noopener noreferrer" target="_blank">CC BY-SA 3.0</a>；原圖比例，未裁切。</figcaption>
 </figure>
 <h2>二、繞圈、向上失速，與翻轉下墜</h2>

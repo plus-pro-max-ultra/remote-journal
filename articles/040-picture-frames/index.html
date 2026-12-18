@@ -52,7 +52,19 @@
 <h2>四、同時同地，是線索而非硬規則</h2>
 <p>替畫找框時，同一時期、同一地區，是常用的比較起點。框的線腳、裝飾與表面處理，能協助工作人員判斷它是否適合某幅作品。實際選擇還受制於古框是否存世、能否取得，以及尺寸是否合適。Schade在2014年的訪談裡，就說明尋找古框的工作必須在這些條件之間進行。這種做法重視歷史上的相容性，也面對博物館無法替每幅畫完整恢復原來的房間與陳列方式的現實。</p>
 <p>梵谷1889年的《鳶尾花》，則是另一種選擇取捨。Getty的修復人員在<a href="https://www.getty.edu/news/whats-in-a-frame/" rel="noopener noreferrer" target="_blank">2021年的介紹</a>中說明，作品先前的框配合了收藏者家中厚重胡桃木牆板的環境，進入美術館後卻不再合適。館方選用的替代框，來自十七世紀義大利，年代與地點都和畫作不同。策展人仍認為，這個框能與作品形成合適的視覺關係。這個例子讓我們看見，配框準則是協助比較的工具，最後仍須交代，這著選擇的衡量因子是什麼。</p>
-<figure class="article-figure" style="max-width:640px;margin:2rem auto"><a href="https://commons.wikimedia.org/wiki/File:Irises%2C_Vincent_Van_Gogh%2C_Getty_Center%2C_Los_Angeles%2C_California_(3124965361).jpg" rel="noopener noreferrer" target="_blank"><img alt="Getty展場內的梵谷鳶尾花，整幅畫外圍有寬金色畫框，右側可見牆上標籤" height="960" loading="lazy" src="../../assets/img/040-irises-frame.jpg" style="display:block;width:100%;height:auto;object-fit:contain" width="1280"/></a>
+<figure class="article-figure" style="max-width:640px;margin:2rem auto"><a href="https://commons.wikimedia.org/wiki/File:Irises%2C_Vincent_Van_Gogh%2C_Getty_Center%2C_Los_Angeles%2C_California_(3124965361).jpg" rel="noopener noreferrer" target="_blank"><img id="040-picture-frames-figure-1" alt="Getty展場內的梵谷鳶尾花，整幅畫外圍有寬金色畫框，右側可見牆上標籤" height="960" loading="lazy" src="../../assets/img/040-irises-frame.jpg" style="display:block;width:100%;height:auto;object-fit:contain" width="1280"/><script>
+(function () {
+  var photo = document.getElementById('040-picture-frames-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script></a>
 <figcaption>梵谷《鳶尾花》在Getty的展示，Ken Lund攝於2008年。照片保留畫、框與部分牆面，供觀察邊界關係；此框不是梵谷原配。<a href="https://commons.wikimedia.org/wiki/File:Irises%2C_Vincent_Van_Gogh%2C_Getty_Center%2C_Los_Angeles%2C_California_(3124965361).jpg" rel="noopener noreferrer" target="_blank">照片經Wikimedia Commons取用</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en" rel="noopener noreferrer" target="_blank">CC BY-SA 2.0</a>，原比例、未裁切。</figcaption>
 </figure>
 <h2>五、後來加上的框，也可能值得保留</h2>

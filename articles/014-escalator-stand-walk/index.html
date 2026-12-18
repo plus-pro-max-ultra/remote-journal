@@ -50,7 +50,19 @@
 <p>霍本（Holborn）站是倫敦地鐵最繁忙的車站之一，每年超過 5,600 萬人次進出；站內通往大廳的電扶梯垂直高度 23.4 公尺，早已超過 18.5 公尺的門檻，因此絕大多數乘客寧可站著，左側長期閒置。2015 年 11 到 12 月，TfL 做了三週試驗，加派人力請乘客在兩側都站立。</p>
 <p>試驗後，運量提高了。TfL 的計算原本估計，平常每台電扶梯每分鐘約運送 80 人，理論上兩側站滿可提高到 110 人以上；實測紀錄是運量提升約 30%：同一台電扶梯在平日早上 8 點半到 9 點半平均載 2,500 人，改為兩側站立後同時段載了約 3,250 人。附帶效果是<a href="https://tfl.gov.uk/info-for/media/press-releases/2016/april/six-month-escalator-trial-at-holborn-starts-today" target="_blank" rel="noopener noreferrer">月台擁擠改善</a>：試驗前車站一週要數度啟動「車站管制」（暫時阻止乘客進站），試驗三週裡只啟動過一次。</p>
 <p>2016 年 4 月起，TfL 把試驗延長為六個月，並保留第三條上行電扶梯給仍想步行的人。為了讓乘客配合，倫敦政經學院的行為科學團隊設計了各種訊息，從直白的「請勿在此電扶梯行走」到玩文字遊戲的「Standing? Outstanding!」，測試哪種說法最能改變習慣。</p>
-<figure class="story-fig"><img alt="地鐵站內的電扶梯，乘客站在階梯上向上移動" loading="lazy" src="../../assets/img/014-holborn-escalator.jpg"/>
+<figure class="story-fig"><img id="014-escalator-stand-walk-figure-1" alt="地鐵站內的電扶梯，乘客站在階梯上向上移動" loading="lazy" src="../../assets/img/014-holborn-escalator.jpg"/><script>
+(function () {
+  var photo = document.getElementById('014-escalator-stand-walk-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>倫敦地鐵霍本站內的電扶梯。本文介紹的兩側站立試驗就在這座車站進行；照片並非試驗當時拍攝，圖中的扶梯也不必然是當年的試驗機組。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Escalator,_Holborn_Underground_Station_-_geograph.org.uk_-_5903043.jpg" rel="noopener noreferrer" target="_blank">照片：N Chadwick，CC BY-SA 2.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>
@@ -60,7 +72,19 @@
 <h2>五、台北如何宣導兩側站立？</h2>
 <p>台北捷運近年的路線介於倫敦的實驗與埼玉的禁令之間。<a href="https://www.metro.taipei/News_Content.aspx?n=30CCEFD2A45592BF&amp;s=720C3381BDB1FE7E&amp;sms=72544237BBE4C5F6" target="_blank" rel="noopener noreferrer">北捷 2024 年 10 月的新聞稿</a>宣布加強宣導「緊握扶手、站穩踏階」八字訣，明確表示電扶梯兩側皆可站立；在台北大巨蛋球賽、跨年散場等大型輸運場合，工作人員直接在電扶梯旁舉牌，引導旅客兩側站立、依序搭乘，北捷稱現場秩序良好。</p>
 <p>同一篇新聞稿還提出後續構想：研議在尖峰時段於台北車站等重要轉乘站，以標示與廣播加強宣導兩側均可站立，加速紓解人潮。搭乘提醒也強調相互禮讓。</p>
-<figure class="story-fig"><img alt="台北車站地下層通往板南線的電扶梯，上方有指標燈箱" loading="lazy" src="../../assets/img/014-mrt-bannan-escalator.jpg"/>
+<figure class="story-fig"><img id="014-escalator-stand-walk-figure-2" alt="台北車站地下層通往板南線的電扶梯，上方有指標燈箱" loading="lazy" src="../../assets/img/014-mrt-bannan-escalator.jpg"/><script>
+(function () {
+  var photo = document.getElementById('014-escalator-stand-walk-figure-2');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption>台北車站 B3 層通往板南線的電扶梯（2019 年 8 月 11 日攝）。台北捷運宣導兩側皆可站立，並提醒乘客緊握扶手、站穩踏階。<span class="fig-credit"><a href="https://commons.wikimedia.org/wiki/File:Escalator_to_Bannan_Line_on_MRT_Taipei_Main_Station_B3_20190811.jpg" rel="noopener noreferrer" target="_blank">照片：Hisaou 28lFIGEU，CC BY-SA 4.0，Wikimedia Commons</a></span>
 </figcaption>
 </figure>

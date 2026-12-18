@@ -38,7 +38,19 @@
 <div class="reader-actions"><button class="ghost bookmark js-only" id="bookmarkBtn">＋ 收藏這篇</button><button class="ghost js-only" id="printBtn">列印 / 存成 PDF</button><button class="ghost js-only" id="copyLinkBtn">複製文章連結</button>
 </div></header>
 <div class="reader-body"><p>外套都穿好了，窗外卻還罩著雲。極光圖上那一片紅，到底值不值得你再等半小時？圖上的顏色是極光可能出現的位置和強度，不是你家窗外的天空。要讓那張圖比天空先一步，預報員得在吹向地球的風抵達前，先量到它。</p>
-<figure class="article-figure" style="max-width:720px;margin:2rem auto"><img alt="綠色極光在雪山與水面上方的夜空旋轉" height="541" loading="lazy" src="../../assets/img/056-aurora-ny-alesund.jpg" style="display:block;width:100%;height:auto" width="812"/>
+<figure class="article-figure" style="max-width:720px;margin:2rem auto"><img id="056-aurora-forecast-figure-1" alt="綠色極光在雪山與水面上方的夜空旋轉" height="541" loading="lazy" src="../../assets/img/056-aurora-ny-alesund.jpg" style="display:block;width:100%;height:auto" width="812"/><script>
+(function () {
+  var photo = document.getElementById('056-aurora-forecast-figure-1');
+  function retryPhoto() {
+    photo.removeEventListener('error', retryPhoto);
+    var retry = new URL(photo.src);
+    retry.searchParams.set('retry', '1');
+    photo.src = retry.href;
+  }
+  photo.addEventListener('error', retryPhoto);
+  if (photo.complete && photo.naturalWidth === 0) retryPhoto();
+}());
+</script>
 <figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">挪威斯瓦巴 Ny-Ålesund 上空的極光。影像：NASA／Bin Li（<a href="https://science.nasa.gov/sun/auroras/" rel="noopener noreferrer" target="_blank">NASA 極光專頁</a>）；縮小並裁切自原始全景照片。</figcaption>
 </figure>
 <h2>一、太陽上先有動靜</h2>
