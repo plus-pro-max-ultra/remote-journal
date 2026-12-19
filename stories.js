@@ -6053,5 +6053,71 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-19"
+  },
+  {
+    "id": "063-braille-six-dots",
+    "num": "063",
+    "date": "2026-12-20",
+    "title": "從十二點到六點，點字改變了什麼？",
+    "subtitle": "在巴黎盲校，凸點先讓學生能重讀自己的筆記。布萊葉把原本要數的兩排點，改成指尖下辨認得出的字形。",
+    "category": "語言與科技",
+    "tags": [
+      "點字",
+      "觸覺",
+      "布萊葉",
+      "讀寫"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "1833 年 3 月，查爾斯・巴比耶寫信給巴黎盲校校長，請他寄一本路易・布萊葉已經出版的方法給自己。拿到書後，他又寫信向布萊葉道賀。兩封信和流傳已久的故事對不上：如果這位退役軍官早在十多年前就當面把夜間軍用密碼教給了布萊葉，他怎麼到了這時才知道那套六點寫法？信件留下的線索，讓人看見一段更長的變化：巴黎盲校的學生先有了能自己寫下又讀回的凸點，再把原本要數的兩排點，改成指尖下能辨認的字形。",
+    "body": "\n<p>1833 年 3 月，查爾斯・巴比耶寫信給巴黎盲校校長，請他寄一本路易・布萊葉已經出版的方法給自己。拿到書後，他<a href=\"https://dsq-sds.org/article/id/790/\" rel=\"noopener noreferrer\" target=\"_blank\">又寫信向布萊葉道賀</a>。兩封信和流傳已久的故事對不上：如果這位退役軍官早在十多年前就當面把夜間軍用密碼教給了布萊葉，他怎麼到了這時才知道那套六點寫法？信件留下的線索，讓人看見一段更長的變化：巴黎盲校的學生先有了能自己寫下又讀回的凸點，再把原本要數的兩排點，改成指尖下能辨認的字形。</p>\n<figure class=\"article-figure\" style=\"max-width:580px;margin:2rem auto\"><img alt=\"桌上攤開數片點字板，旁邊放著兩支壓點用的點字筆\" height=\"789\" id=\"braille-slate-photo\" loading=\"lazy\" src=\"../../assets/img/063-braille-slate.jpg\" style=\"display:block;width:100%;height:auto\" width=\"960\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">點字板固定紙張和落筆位置，點字筆從紙背壓出凸點。圖為近代器具，非布萊葉的原物。攝影：Jeepday，2008 年，<a href=\"https://commons.wikimedia.org/wiki/File:Slate_and_Stylus_1.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，公有領域；等比例縮放。</figcaption>\n</figure>\n<script>\n(function () {\n  var photo = document.getElementById('braille-slate-photo');\n  function retryPhoto() {\n    photo.removeEventListener('error', retryPhoto);\n    var retry = new URL(photo.src);\n    retry.searchParams.set('retry', '1');\n    photo.src = retry.href;\n  }\n  photo.addEventListener('error', retryPhoto);\n  if (photo.complete && photo.naturalWidth === 0) retryPhoto();\n}());\n</script>\n<h2>一、能寄一封信，卻沒法自己重讀</h2>\n<p>布萊葉就讀的學校曾用<a href=\"https://www.perkins.org/history-of-braille/\" rel=\"noopener noreferrer\" target=\"_blank\">浮凸的普通字母</a>教閱讀。學生把指尖沿著凸起的筆畫移動，就能辨認字母。這讓學生讀得到書，卻難以在上課時記一行筆記：書頁能用機具壓出凸字，學生手邊沒有同樣的設備。布萊葉也學過寫普通字母，能寄信給看得見的父母，卻無法用手讀回自己寫的字。</p>\n<p>巴比耶帶來的改變有一半在工具上。用鈍頭筆從紙背壓下去，翻到正面就摸得到凸點。帶槽的尺和定位工具讓每一排點落在相對固定的位置，寫字的人不必靠眼睛校準。1821 年，巴黎盲校請人先學會這個方法，<a href=\"https://dsq-sds.org/article/id/790/\" rel=\"noopener noreferrer\" target=\"_blank\">再示範給學生</a>；等巴比耶親自見到校長時，學生已經在用了。寫下一段話、再用手讀回來，也成了學生在課堂上就能做的事。</p>\n<h2>二、十二點記下的是表格裡的位置</h2>\n<p>巴比耶把字母或語音排在表格裡。假設某個音在第五橫列、第三直欄，就<a href=\"https://dsq-sds.org/article/id/790/\" rel=\"noopener noreferrer\" target=\"_blank\">先壓出一排五個點，再並排壓三個點</a>。讀的人摸到五和三，再想起表格中的對應位置。兩排點是那個音的地址；知道點數怎麼表示位置，就能開始學，不必先背一套新的字形。</p>\n<p>這也有代價。第一排若排了五、六個點，指尖很難一下子摸完；點多的字容易拖慢閱讀。同一種記法可以配不同的表格。巴比耶原本偏好按聲音寫，想讓還沒學會繁複拼字的人也能記下自己的話；校內學生已學過法文字母，看來更常用字母表。從他 1822 年寫給校長的信，可以看出他對這個選擇並不滿意。爭的是要先讓人容易下筆，還是讓寫下來的文字遵循學生已學會的拼法。</p>\n<h2>三、六點格把點的位置變成字形</h2>\n<p>布萊葉把一格縮成兩欄，每欄三個位置。讀者辨認的是哪幾個位置凸起，而不是先數每一欄有幾個點。比如同樣是兩個凸點，一上一下和一左一右，在格子裡就是不同的圖形。六個位置各自可凸可空，共有 64 種組合，包含全空白那一格。較短的格子，也讓讀者比較容易在一個指尖下察覺點的相對位置。</p>\n<p>布萊葉在 <a href=\"https://nfb.org/sites/default/files/images/nfb/publications/braille/thefirstpublicationofthebraillecodeenglishtranslation.html\" rel=\"noopener noreferrer\" target=\"_blank\">1829 年出版的方法前言</a>裡，肯定巴比耶提供的工具，並說明自己想讓符號少占一點空間，也能寫出普通文字和音樂用到的符號。六點格的用處不只在縮短每個字；同一把筆也能記下不同類型的文字和樂譜，讓讀者重新摸讀自己留下來的內容。</p>\n<p>64 種排列也不等於所有文字都得塞進 64 個字元。點字的規則會隨語言改變；<a href=\"https://www.cambridge.org/core/journals/applied-psycholinguistics/article/position-paper-on-researching-braille-in-the-cognitive-sciences-decentering-the-sighted-norm/64946B5F1007FE52140E1C4C5AFB356E\" rel=\"noopener noreferrer\" target=\"_blank\">有些英語點字使用縮寫</a>，讓一格或幾格代表常見的字母串或整個詞。熟練讀者遇到的不是一連串待破解的六點密碼，而是這套寫法中反覆出現、已經認得的字和組合。</p>\n<h2>四、軍用密碼的說法從哪裡來？</h2>\n<p>美國盲人基金會的線上博物館仍保留一種常見版本：巴比耶<a href=\"https://www.afb.org/about-afb/history/online-museums/life-and-legacy-louis-braille/braille-nvents-his-code\" rel=\"noopener noreferrer\" target=\"_blank\">為士兵設計夜間通訊法</a>，1821 年進盲校向學生介紹。夜寫這個名字，加上他曾任砲兵軍官，很容易讓人把兩件事連成一段起源故事。這個故事裡，布萊葉見了巴比耶一面便得到靈感，學生早已使用這套工具的經過反而不見了。</p>\n<p>巴比耶在 1815 年的出版物已說明，金屬筆壓出凸點的辦法能用於盲人讀寫。他也曾設想不用筆墨的寫法對士兵有用，但那不足以證明十二點法原為軍隊而作。至於兩人是否當面討論過，<a href=\"https://blogs.loc.gov/nls-music-notes/2022/04/new-lessons-in-braille-history/\" rel=\"noopener noreferrer\" target=\"_blank\">校方 1821 年的通信和巴比耶 1833 年索書的信</a>，至少把故事裡的那場相遇變得很難成立。這些檔案也把學生放回歷史裡：巴比耶還沒見到校長，他們已拿凸點來記筆記。</p>\n<h2>五、格子改小了，書還得印成同一套</h2>\n<p>即使一所學校的學生用得順，別校的書也不一定讀得了。十九世紀的美國曾並行多套觸讀系統，<a href=\"https://www.perkins.org/history-of-braille/\" rel=\"noopener noreferrer\" target=\"_blank\">一些讀者得認得五、六套</a>，才能讀不同出版社做的書。對已買好印書設備的學校而言，換碼還意味著重新訓練人員和添置教材；對讀者而言，同一個字在兩所學校的書裡有不同的寫法，才是每天遇到的麻煩。</p>\n<p>密蘇里盲校在 1854 年已開始使用布萊葉系統，美國到 1917 年才就點字標準達成協議，<a href=\"https://www.afb.org/about-afb/history/online-museums/life-and-legacy-louis-braille/braille-recognized/dissemination\" rel=\"noopener noreferrer\" target=\"_blank\">英語系國家又等到 1932 年才接受一套統一的碼</a>。單靠指尖下更好辨認的形狀，無法讓各地已印好的書自動相容；統一寫法的價值，是讓一所學校印出的教材也能交到另一地的讀者手裡。</p>\n<h2>六、一套寫法好不好用，要問誰？</h2>\n<p>如果請一個不會點字的人摸幾個凸點，他可能會告訴你哪一格最容易分辨；他無法告訴你，常用縮寫如何影響讀一本書的速度。研究者提醒，要評估點字的讀寫，就得<a href=\"https://www.cambridge.org/core/journals/applied-psycholinguistics/article/position-paper-on-researching-braille-in-the-cognitive-sciences-decentering-the-sighted-norm/64946B5F1007FE52140E1C4C5AFB356E\" rel=\"noopener noreferrer\" target=\"_blank\">看熟練的人怎麼用這套語言規則</a>，不能只拿明眼人的印刷閱讀當尺。</p>\n<p>回到巴黎盲校的課堂，學生需要的不只是能摸讀一本已經印好的書。他們還得在課堂上寫下自己的話，下課後讀一遍，或交給同學看。巴比耶讓紙、尺和筆就能做到這件事；布萊葉把一個原本要數兩遍、再想表格的符號縮到指尖下，又把寫法用到音樂。六點格改變了閱讀的速度和用途，而共同採用一套寫法，才讓這些文字能走出原來那間教室。</p>\n",
+    "sections": [
+      "一、能寄一封信，卻沒法自己重讀",
+      "二、十二點記下的是表格裡的位置",
+      "三、六點格把點的位置變成字形",
+      "四、軍用密碼的說法從哪裡來？",
+      "五、格子改小了，書還得印成同一套",
+      "六、一套寫法好不好用，要問誰？"
+    ],
+    "reflection": "想想你用語音留下的備忘錄。如果一段錄音只能從頭播放，沒辦法重聽某一句、修正或分享，你會在哪些時候改用別的方法？如果這是你唯一能用的記錄工具，你會先要求加上哪一項功能？",
+    "sources": [
+      {
+        "title": "Charles Barbier: A hidden story，Philippa Campsie（2021）",
+        "url": "https://dsq-sds.org/article/id/790/",
+        "note": "據信件及出版物重建巴比耶的工具、兩種表格、1821 年校內使用、1822 年通信與 1833 年索書。"
+      },
+      {
+        "title": "The history of braille，Perkins School for the Blind",
+        "url": "https://www.perkins.org/history-of-braille/",
+        "note": "浮凸字母印刷、觸讀教材，以及美國不同系統並行下的讀寫和出版成本。布萊葉能寫信卻無法讀回亦見 [1]。"
+      },
+      {
+        "title": "Louis Braille, Charles Barbier, and the making of a myth，Perkins School for the Blind",
+        "url": "https://www.perkins.org/braille-barbier/",
+        "note": "轉引布萊葉 1829 年方法的前言，記錄他為何縮小字形並納入文字與音樂。"
+      },
+      {
+        "title": "A position paper on researching braille in the cognitive sciences，Applied Psycholinguistics（2023）",
+        "url": "https://www.cambridge.org/core/journals/applied-psycholinguistics/article/position-paper-on-researching-braille-in-the-cognitive-sciences-decentering-the-sighted-norm/64946B5F1007FE52140E1C4C5AFB356E",
+        "note": "六點格、語言別的拼寫和縮寫規則，以及研究不能以明眼人的閱讀為唯一標準。"
+      },
+      {
+        "title": "Braille Invents His Code，American Foundation for the Blind",
+        "url": "https://www.afb.org/about-afb/history/online-museums/life-and-legacy-louis-braille/braille-nvents-his-code",
+        "note": "軍用起源與 1821 年當面介紹的流傳版本；非本文用於證實史實的依據。"
+      },
+      {
+        "title": "New Lessons in Braille History，美國國會圖書館（2022）",
+        "url": "https://blogs.loc.gov/nls-music-notes/2022/04/new-lessons-in-braille-history/",
+        "note": "整理 [1] 的檔案發現，包括 1821 年採用和 1833 年通信；與 [1] 不是兩份獨立研究。"
+      },
+      {
+        "title": "Dissemination of Braille，American Foundation for the Blind",
+        "url": "https://www.afb.org/about-afb/history/online-museums/life-and-legacy-louis-braille/braille-recognized/dissemination",
+        "note": "1854 年密蘇里盲校採用、1917 年美國同意點字標準、1932 年英語點字統一。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-20"
   }
 ];
