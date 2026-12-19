@@ -6300,5 +6300,64 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "066-halftone-printing",
+    "num": "066",
+    "date": "2026-12-23",
+    "title": "只有黑墨，報紙上的照片怎麼印出灰色？",
+    "subtitle": "放大一張一八九二年的報刊照片，臉上的灰色會分成一顆顆黑點。點的間距相同，靠大小改變墨覆蓋紙面的比例。",
+    "category": "文化與藝術",
+    "tags": [
+      "印刷",
+      "攝影",
+      "報刊"
+    ],
+    "minutes": 6,
+    "related": [],
+    "intro": "一八九二年十一月五日的《科學美國人》刊了一張照片：貝爾站在桌邊，身旁的人圍著一具電話。他正在紐約打電話到芝加哥。照片擠在幾欄小字之間，遠看，臉、衣領和深色外套都分得清楚。把貝爾的臉放大，皮膚卻成了一排排的黑點，連鼻樑亮起來的地方也有。這張印刷品上，灰色是怎麼出現的？",
+    "body": "<p>一八九二年十一月五日的《科學美國人》刊了一張照片：貝爾站在桌邊，身旁的人圍著一具電話。他正在紐約打電話到芝加哥<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup>。照片擠在幾欄小字之間，遠看，臉、衣領和深色外套都分得清楚。把貝爾的臉放大，皮膚卻成了一排排的黑點，連鼻樑亮起來的地方也有。這張印刷品上，灰色是怎麼出現的？</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<div style=\"display:grid;grid-template-columns:1fr 1fr;gap:.6rem;align-items:start\"><img src=\"../../assets/img/066-bell-scientific-american.jpg\" width=\"406\" height=\"571\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"一八九二年《科學美國人》第二九五頁，幾欄文字之間印著貝爾通話的照片\"/><img src=\"../../assets/img/066-bell-halftone-detail.jpg\" width=\"406\" height=\"544\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"貝爾臉部放大圖，淺色的皮膚由細小黑點組成，暗部的黑點連成一片\"/></div>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">左：一八九二年十一月五日《科學美國人》第二九五頁。右：貝爾臉部的網點。攝影者不詳；康乃爾大學圖書館館藏<a href=\"https://exhibits.library.cornell.edu/DawnsEarlyLight/catalog/170-11627\" rel=\"noopener noreferrer\" target=\"_blank\">原刊掃描</a>及<a href=\"https://exhibits.library.cornell.edu/DawnsEarlyLight/catalog/170-11528\" rel=\"noopener noreferrer\" target=\"_blank\">放大圖</a>，原刊為公有領域。</figcaption>\n</figure>\n<h2>一、同一種黑墨，印出深淺</h2>\n<p>拿一塊白紙來想。用同一支黑筆，在兩塊一樣大的方格裡各畫十六個點。一邊的點畫小些，另一邊畫大些，點的位置不變。把紙拿遠，逐漸看不清每顆點，卻還看得出第二塊比較暗。差別在於黑點蓋住多少紙面<sup class=\"cite\"><a href=\"#src-2\">[2]</a></sup>。第一塊留了較多白紙，反射回來的光比較多；第二塊則相反。</p>\n<p>印刷上的調幅網點用的就是這個辦法：點按固定間距排列，靠改變點的大小來表現明暗。亮部印小點，露出大半紙面；中間調的點比較大；到了暗部，黑點連在一起，只剩一些沒有上墨的小孔。貝爾臉頰上的點可以一顆一顆數，旁邊深色的區塊卻得反過來找哪裡留了白。</p>\n<p>這裡的灰也帶著紙的顏色。報紙底色如果偏黃，同樣一片網點印上去，留白多的地方就會帶一點黃。紙面並沒有一層獨立的灰墨，灰階是人在一定距離下，把附近一小片的墨色和紙色一起看見的結果。</p>\n<h2>二、照片要先變成能上墨的凸面</h2>\n<p>在照相凸版的一種做法裡，製版人員重拍照片時，會在感光材料前放一片帶細密交叉線的玻璃網屏<sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup>。光穿過格子時，一格裡中央的光較強，往外逐漸變弱。原照上亮一點的地方，能讓同一格中較寬的範圍得到足夠曝光。用高反差的方式顯影，原照片的明暗便能轉成底片上大小不同的點。</p>\n<p>接下來把底片貼在塗有感光層的銅板上曝光。該保留的部分有硬化的薄層保護，其他部位沖洗後露出金屬，能被蝕刻液咬低。滾筒上墨時，留下來的凸點接得到墨，凹下去的地方接不到。照片的明暗於是有了另一種形態：一片銅板上，能沾墨的凸面有大有小。</p>\n<p>最後印到紙上時，亮處靠小點露出更多紙面，暗處則靠大的凸面讓墨蓋得更滿。這才讓外套印出來比臉頰更深。從底片到印版，中間還要轉印和蝕刻，因此底片上一顆點的尺寸，不能直接拿來當作紙上同一位置的墨點尺寸。</p>\n<h2>三、照片為什麼能擠在字欄中間</h2>\n<p>在相片進入凸版印刷以前，報刊可以讓雕版師依照片在木頭上刻圖<sup class=\"cite\"><a href=\"#src-4\">[4]</a></sup>。原照的陰影要刻成多密的線條，臉在小版面上還認不認得出來，都要有人在製版時作判斷。現存的《哈潑週刊》封面還看得出，雕版師參考照片之餘，能替人物添上背景物件。</p>\n<p>換成網點凸版，圖可以從照片製成，印字的鉛字卻不用跟著換掉。把薄金屬板裝在木座上，墊到跟鉛字的字面同高<sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup>，兩者就能鎖進同一個版框，接同一輪油墨，再壓到同一張紙上。貝爾照片周圍那些窄窄的字欄，正是這種印法實用的地方：圖可以跟說明它的文字待在同一頁，不另占一張插頁。</p>\n<p>照片能這樣大量印送，也不等於版面上的照片沒有取捨。哪一張入選、裁到哪裡、是否放大到看得清電話，仍是編輯要決定的事。變的是製版時表現深淺的方法；從一場通話挑出一個場面，交代畫框以外還發生了什麼，仍是圖和文字各自要做的工作。</p>\n<h2>四、把網點排細，未必能印得清楚</h2>\n<p>點排得密，本來有利於表現較細的輪廓；但同一片亮部切成更多格，每格能印的小點也更小。蝕刻液除了往下咬，也可能從側面咬進凸點<sup class=\"cite\"><a href=\"#src-3\">[3]</a></sup>。小到一定程度，亮部的細點就很難保住。深色區域則有另一種麻煩：點之間留白的縫太窄，一有多餘的墨就容易填起來。</p>\n<p>這個差別到了紙上還會再變。墨點印得比原先設定的大，印刷上稱為網點擴大<sup class=\"cite\"><a href=\"#src-2\">[2]</a></sup>。粗糙、吸墨的新聞紙比平滑的紙更難維持細點的邊緣。對印場來說，重點不是把製版時能排進去的點塞到最多，而是印完之後，那幾個原本深淺接近的地方還能不能分辨。</p>\n<p>一項一九八七年的研究在報紙輪轉平版印刷機的一次印程中，用測試條追蹤印刷變化<sup class=\"cite\"><a href=\"#src-5\">[5]</a></sup>。測試還同時印了偏亮、偏暗和明暗適中的照片，方便操作人員直接看成品，再拿測試條量變化。這是後來的印刷機，不是貝爾那頁用的凸版機；它卻留下了一個具體的對照：製版時先定下的明暗，到了紙上還要重新量過。</p>\n<h2>五、掃描要留下的是人臉，還是網點？</h2>\n<p>一份美國國會圖書館的印刷插圖保存研究，用一幅每英吋一百六十六線的網點圖做比較<sup class=\"cite\"><a href=\"#src-6\">[6]</a></sup>。以每英吋三百個像素的影像來看，已能認出它用了網點；若要如實保留點的輪廓和排列，就得提高到六百，甚至可能要九百。這些數字來自那件樣本，不是掃描所有舊刊的通則。</p>\n<p>平常讀報時，點分不開沒關係，還能看出誰站在桌邊就夠了。研究老印刷品時，每顆點怎麼變形、墨往哪一側擠，反而可能是想找的線索。前一種用途希望掃描後的圖接近人在閱讀時看到的樣子；後一種用途則需要留住平常讀報時看不見的細節。</p>\n<p>先看一眼那頁《科學美國人》，再回去看放大的臉。第一眼看到的是電話旁的人，第二眼看到的是紙上哪些地方有墨、哪些地方沒有。以前得讓報刊印得快，讀者一眼看得出照片在拍什麼；今天把它掃進電腦，才又要決定，那些曾經刻意做得看不見的小點，要不要一起留下。</p>",
+    "sections": [
+      "一、同一種黑墨，印出深淺",
+      "二、照片要先變成能上墨的凸面",
+      "三、照片為什麼能擠在字欄中間",
+      "四、把網點排細，未必能印得清楚",
+      "五、掃描要留下的是人臉，還是網點？"
+    ],
+    "reflection": "如果家裡有一份只剩一張的舊報紙，你想留一份方便家人閱讀的電子檔，還是一份連紙紋、墨點都看得見的影像？如果只能先做一份，你會怎麼決定？",
+    "sources": [
+      {
+        "title": "Alexander Graham Bell Inaugurating the New York to Chicago Telephone Line，康乃爾大學圖書館",
+        "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/catalog/170-11627",
+        "note": "原刊《科學美國人》一八九二年十一月五日頁面，可核對版面、文字及照片。"
+      },
+      {
+        "title": "Halftones, Photos and Grayscale Printing，John P. Boyd，密西根大學教學資料",
+        "url": "https://websites.umich.edu/jpboyd/eng403_chap10_halftones.pdf",
+        "note": "網點面積與明暗的關係、新聞紙特性、網點擴大，以及掃描既有網點圖時的取捨。"
+      },
+      {
+        "title": "Photography in Ink: Relief and Intaglio Printing，Richard Benson，耶魯大學美術館",
+        "url": "https://printedpicture.artgallery.yale.edu/the-book/photography-in-ink-relief-and-intaglio-printing",
+        "note": "玻璃網屏、高反差底片、銅板蝕刻與印製；同版印圖片和鉛字，以及亮部小點在蝕刻時容易消失的限制。"
+      },
+      {
+        "title": "The Rise of Mass Media，康乃爾大學圖書館館藏展",
+        "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/the-rise-of-mass-media",
+        "note": "《哈潑週刊》的攝影與木刻對照、雕版師加入的背景，以及貝爾網版印刷品及其放大圖。"
+      },
+      {
+        "title": "The Variability of a Web Offset Newspaper Press Run，John C. Meyer，羅徹斯特理工學院（1987）",
+        "url": "https://repository.rit.edu/cgi/viewcontent.cgi?article=8395&context=theses",
+        "note": "一次報紙輪轉平版印程的實測方法：印樣、測試條、網點擴大與明暗變化；不能回推一八九二年的凸版印刷條件。"
+      },
+      {
+        "title": "Illustrated Book Study: Digital Conversion Requirements Printed Illustrations，美國國會圖書館保存研究",
+        "url": "https://www.loc.gov/preservation/resources/rt/illbk/index.html",
+        "note": "保存研究區分印刷技法的辨識與網點形狀的忠實重現；收錄每英吋一百六十六線樣本的比較。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
