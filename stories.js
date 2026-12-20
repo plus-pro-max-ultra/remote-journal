@@ -6139,5 +6139,66 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-20"
+  },
+  {
+    "id": "064-greenwich-meridian",
+    "num": "064",
+    "date": "2026-12-21",
+    "title": "站在格林威治的零度線上，GPS 為什麼不顯示零度？",
+    "subtitle": "天文台的金屬線從望遠鏡起算，衛星定位從地球的質量中心出發。兩種測量在格林威治留下了約 102 公尺的差距。",
+    "category": "工程與基礎設施",
+    "tags": [
+      "經度",
+      "格林威治",
+      "衛星定位",
+      "測繪"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "站在倫敦格林威治皇家天文台的金屬線上，兩腳一邊是東、一邊是西，正好可以拍一張跨過本初子午線的照片。要是打開手機看座標，腳下卻是西經約 5.3 角秒。按 GPS 採用的座標，還得往東走約 102 公尺，才會到經度零度。同一個地方，為什麼會有兩個經度起點？",
+    "body": "<p>站在倫敦格林威治皇家天文台的金屬線上，兩腳一邊是東、一邊是西，正好可以拍一張跨過本初子午線的照片。要是打開手機看座標，腳下卻是西經約 5.3 角秒。按 GPS 採用的座標，還得<a href=\"https://link.springer.com/article/10.1007/s00190-015-0844-y\" target=\"_blank\" rel=\"noopener noreferrer\">往東走約 102 公尺</a>，才會到經度零度。同一個地方，為什麼會有兩個經度起點？</p>\n<figure class=\"article-figure\" style=\"max-width:420px;margin:2rem auto\"><img id=\"greenwich-line-photo\" src=\"../../assets/img/064-greenwich-line.jpg\" width=\"420\" height=\"620\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"格林威治皇家天文台院子裡，一道金屬線鑲在石板中，延伸到銀色雕塑底座\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">格林威治皇家天文台院子裡的金屬線，標出歷史上的本初子午線。攝影：Lisarlena，2004 年，<a href=\"https://commons.wikimedia.org/wiki/File:LondonGreenwichPrimeMeridian.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 3.0</a>，原圖未裁。</figcaption>\n</figure>\n<script>\n(function () {\n  var photo = document.getElementById('greenwich-line-photo');\n  function retryPhoto() {\n    photo.removeEventListener('error', retryPhoto);\n    var retry = new URL(photo.src);\n    retry.searchParams.set('retry', '1');\n    photo.src = retry.href;\n  }\n  photo.addEventListener('error', retryPhoto);\n  if (photo.complete && photo.naturalWidth === 0) retryPhoto();\n}());\n</script>\n<h2>一、腳下那條線，原本在望遠鏡裡</h2>\n<p>院子裡的線從<a href=\"https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich\" target=\"_blank\" rel=\"noopener noreferrer\">艾里中星儀所在的位置</a>向外延伸。這具望遠鏡從 1851 年起留下觀測紀錄。它能調整仰角，卻只沿著南北方向的截面轉動。觀測人員挑一顆星，將鏡筒調到它會經過的高度，接著等它橫過目鏡裡的十字線，記下那一刻。</p>\n<p>同一顆星會依序通過不同地方的子午面，過得早或晚，與觀測地點的東西位置有關。經度原本便可以用時間差來想：如果地球轉過一整圈約需一天，平均一小時就約是 15 度。於是，一處觀測站定出的經度零點，也是比較各地時刻的起點。</p>\n<p><a href=\"https://www.gutenberg.org/cache/epub/17759/pg17759.txt\" target=\"_blank\" rel=\"noopener noreferrer\">1884 年，國際子午線會議</a>在華盛頓開會，建議把穿過格林威治天文台中星儀中心的子午線定為共同起點。這比在地圖上指著倫敦畫一條線具體得多：另一位觀測者知道要和哪一具儀器的觀測相比。院子裡的金屬線紀念的是這個約定。</p>\n<h2>二、朝正上方看，正上方是哪裡？</h2>\n<p>要把星星過線的時刻拿來算經度，先得把用來觀測的平面定好。想像在天文台垂下一根鉛錘。靜止後，細繩順著當地重力的方向，往上延伸便指向當地的天頂。過去校準這類儀器時，也能讓望遠鏡看水銀表面反射的影像；水銀靜止時表面的法線，就是當地的鉛直方向。</p>\n<p>衛星定位用的方向則從一個參考橢球出發。這個橢球把地球近似成稍扁、表面平滑的球體；某地橢球面上的垂直方向，要看那裡的表面朝向。鉛錘跟著實際的重力場，橢球面的垂線則跟著模型的形狀。地球內外的質量分布不均勻，兩個方向因此可以有細微的夾角，稱為垂線偏差。</p>\n<p>這個角度可分成南北、東西兩部分。南北部分關係到兩種方法算出的緯度；東西部分會影響經度。站在格林威治的人不容易察覺頭頂的兩個方向差在哪裡，但經度線一旦畫到地面上，從其中一條走到另一條，差距就可以用步行的距離來量。</p>\n<h2>三、把原點放在地球的質量中心</h2>\n<p>GPS 的 <a href=\"https://earth-info.nga.mil/index.php?action=wgs84&amp;dir=wgs84\" target=\"_blank\" rel=\"noopener noreferrer\">WGS 84 以地球的質量中心為座標原點</a>。可以想像有一張平面穿過這個中心和參考自轉軸，再把地球從零度經線那一側切開。沿著參考橢球表面看這一側的交線，就是新座標裡的零度經線。GPS 給同一地方的經度，取決於它在這套座標裡相對於零度面的方向。</p>\n<p>但穿過地球中心的平面多得是，選哪一張當零度面仍要靠約定。二十世紀後期，國際時間局改以多站的空間測地觀測估算地球的轉動。1984 年建立新框架時，它把方向接到前幾年用來推算世界時的觀測成果上，讓時刻的判定延續下來。後來 WGS 84 所用的方向沿用了這項成果。</p>\n<p>因此，改用地心當原點時，並沒有把零度面重新對準天文台的院子。在格林威治，舊觀測面與地心框架的零度面方向近乎平行；後者必須經過地球中心，到了當地地表，便落在舊線的東邊。保留兩者的方向，和要求兩條線仍落在同一塊石板上，是兩個不同的條件。</p>\n<h2>四、為什麼偏偏相隔 102 公尺？</h2>\n<p>測地學者在 2015 年用全球重力場模型估算中星儀所在地的垂線偏差，把東西分量換算成經度差，得到約 5.5 角秒。這和中星儀的 WGS 84 經度距零約 5.3 角秒相符，差距在模型估計的誤差內。研究團隊也對照其他曾參與測定世界時的天文台；按各地的垂線偏差修正後，兩套觀測結果支持相同的零度面方向。</p>\n<p>角秒是角度單位，一度等於 3,600 角秒。格林威治這一帶約在北緯 51.5 度，從地圖上沿著緯線向東走，一度經差相當於約 69 公里，把它分成 3,600 份，每一份約 19 公尺。5.3 角秒便相當於約 102 公尺。換到別的緯度，經差相同，走的路也會不同：愈靠近極地，兩條經線就愈近。</p>\n<p>板塊活動確實會改變地面點的座標，但研究估算，英國所在板塊的移動速度和方向都不足以解釋格林威治的經差。手機的定位點偶爾飄動，也只會使人更難找準零度。就算把手機換成更精密的儀器，站在那條金屬線上讀到的仍然會是西經。</p>\n<h2>五、同一個點有兩組座標，怎麼接上地圖？</h2>\n<p>臺灣的地圖也遇到過不同測量成果要接在一起的問題。<a href=\"https://www.nlsc.gov.tw/cp.aspx?n=1482\" target=\"_blank\" rel=\"noopener noreferrer\">TWD67 從南投埔里虎子山的一等三角點起算</a>；後來建立的 TWD97 用衛星追蹤站和衛星控制點定出整套座標。兩套座標採用的參考橢球也不同。打開舊測量圖時，即使看見同一座山，圖上的位置數字也得按當時採用的基準來讀。</p>\n<p>地面點也會隨時間移動。國土測繪中心因此重新測定部分控制點，公布 TWD97 的不同年代成果。要把舊成果和新成果疊在一起，可以用同一批控制點在兩套成果中的座標，先算出各處差多少，再估計待轉換點附近的差值。國土測繪中心供應的轉換工具便是<a href=\"https://www.nlsc.gov.tw/cp.aspx?n=14018\" target=\"_blank\" rel=\"noopener noreferrer\">依這種差值網格計算</a>。</p>\n<p>拿到一串經緯度，不妨先看看它來自哪套基準；若是測繪資料，還得確認是哪一版成果。小數多一位，的確能把位置寫得更細；但如果拿錯座標基準去找，再精細的數字也會標在別的地方。</p>\n<h2>六、該把哪一條線留在地上？</h2>\n<p>對想和百年前海圖對話的人，天文台那一條線指出當時觀測從哪裡起算。對想把位置傳給另一支手機的人，兩支手機若採用同一套座標，即使都站在舊線上，也能用相同的數字標記照片。要是把金屬線搬到手機顯示零度的位置，遊客會更容易拍到一張數字對得上的照片，卻再也不能沿著原來的線回望中星儀。</p>\n<p>這也是格林威治值得走一趟的地方：在舊線上可以看見一套世界標準曾經依靠一具望遠鏡，走到新線，便走過了從那套標準換到地心座標後留下的距離。把手機收起來，回頭看看走過的那段路。從陰影裡的金屬線走出去，有了這段路，手機上的西經也就不再像一個測量錯誤。</p>",
+    "sections": [
+      "一、腳下那條線，原本在望遠鏡裡",
+      "二、朝正上方看，正上方是哪裡？",
+      "三、把原點放在地球的質量中心",
+      "四、為什麼偏偏相隔 102 公尺？",
+      "五、同一個點有兩組座標，怎麼接上地圖？",
+      "六、該把哪一條線留在地上？"
+    ],
+    "reflection": "如果要把家中長輩記得的一條山路標到手機地圖上，而舊紙圖、路口照片和 GPS 紀錄各有出入，你會先留下哪些線索？對下一個要找路的人來說，哪一筆資料最值得跟座標一起傳過去？",
+    "sources": [
+      {
+        "title": "Why the Greenwich meridian moved，Stephen Malys 等（2015）",
+        "url": "https://link.springer.com/article/10.1007/s00190-015-0844-y",
+        "note": "約 102 公尺的實測差異、地心框架與世界時的延續、垂線偏差模型、其他天文台的比對及板塊移動的量級。"
+      },
+      {
+        "title": "What is the Prime Meridian, and why is it in Greenwich?，格林威治皇家博物館",
+        "url": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
+        "note": "院子裡的金屬線、艾里中星儀從 1851 年起的觀測，以及記錄星體通過子午線的時刻。"
+      },
+      {
+        "title": "International Meridian Conference，1884 年會議紀錄",
+        "url": "https://www.gutenberg.org/cache/epub/17759/pg17759.txt",
+        "note": "會議建議以通過格林威治天文台中星儀中心的子午線作為共同的經度起點。"
+      },
+      {
+        "title": "World Geodetic System 1984，美國國家地理空間情報局",
+        "url": "https://earth-info.nga.mil/index.php?action=wgs84&dir=wgs84",
+        "note": "WGS 84 的地心原點、座標軸、參考橢球及其與國際地球參考框架的關係。"
+      },
+      {
+        "title": "平面控制，內政部國土測繪中心",
+        "url": "https://www.nlsc.gov.tw/cp.aspx?n=1482",
+        "note": "TWD67 的起算三角點、TWD97 的衛星測量、不同參考橢球及後續控制點更新。"
+      },
+      {
+        "title": "坐標系統轉換計算程式供應，內政部國土測繪中心",
+        "url": "https://www.nlsc.gov.tw/cp.aspx?n=14018",
+        "note": "以控制點座標差建立網格，再估計待轉換點的差值，可用於 TWD97 不同年代成果之間的轉換。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-21"
   }
 ];
