@@ -6234,7 +6234,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-21"
   },
   {
     "id": "065-tempered-glass",
