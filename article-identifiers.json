@@ -1,5 +1,5 @@
 {
-  "description": "001–064official;fifteenlegacyreviewdraftsunscheduled.",
+  "description": "001–065official;fifteenlegacyreviewdraftsunscheduled.",
   "aliases": {
     "roads": "001-roads",
     "median": "002-median",
@@ -65,6 +65,7 @@
     "compulsory-voting": "061-compulsory-voting",
     "v-formation-birds": "062-v-formation-birds",
     "braille-six-dots": "063-braille-six-dots",
-    "greenwich-meridian": "064-greenwich-meridian"
+    "greenwich-meridian": "064-greenwich-meridian",
+    "tempered-glass": "065-tempered-glass"
   }
 }

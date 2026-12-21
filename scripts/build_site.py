@@ -13,8 +13,8 @@ def main():
         assert (ROOT/'articles'/old/'index.html').is_file(),old
     stories_text=(ROOT/'stories.js').read_text()
     stories=json.loads(stories_text[stories_text.index('['):].strip().rstrip(';'))
-    assert len(stories)==64
-    assert len({story['id'] for story in stories})==64
+    assert len(stories)==65
+    assert len({story['id'] for story in stories})==65
     for story in stories:
         page=(ROOT/'articles'/story['id']/'index.html').read_text()
         assert 'reader-body' in page and 'class="sources"' in page,story['id']
@@ -39,6 +39,6 @@ def main():
     assert count == 1
     home.write_text(updated)
     (out/'.nojekyll').write_text('')
-    print('Direct-edit official001–064 validated and packaged.')
+    print('Direct-edit official001–065 validated and packaged.')
     return 0
 if __name__=='__main__':raise SystemExit(main())
