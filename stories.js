@@ -6558,5 +6558,65 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "070-piano-octave-stretch",
+    "num": "070",
+    "date": "2026-12-27",
+    "title": "鋼琴八度為何要調寬？",
+    "subtitle": "兩個琴鍵的基頻照比例調好，餘音卻可能一強一弱。鋼琴調音得同時考慮一根弦能發出哪些頻率，以及兩個音疊在一起時耳朵聽到什麼。",
+    "category": "文化與藝術",
+    "tags": [
+      "鋼琴",
+      "調音",
+      "聲學"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "調音師同時按住相隔八度的兩個琴鍵，等敲擊聲過去，聽餘音裡有沒有規律的起伏。餘音若一會兒強、一會兒弱，未必是哪個音已經明顯走音；兩個聲音裡可能有一對頻率很接近，卻沒有重合的成分。這也解釋了一件看似矛盾的事：鋼琴的八度若要聽起來合拍，兩端的基頻往往得比二比一再拉開一點。",
+    "body": "<p>調音師同時按住相隔八度的兩個琴鍵，等敲擊聲過去，聽餘音裡有沒有規律的起伏。餘音若一會兒強、一會兒弱，未必是哪個音已經明顯走音；兩個聲音裡可能有一對頻率很接近，卻沒有重合的成分。這也解釋了一件看似矛盾的事：鋼琴的八度若要聽起來合拍，兩端的基頻往往得比二比一再拉開一點。</p>\n<figure class=\"article-figure\" style=\"max-width:630px;margin:2rem auto\">\n<img src=\"../../assets/img/070-piano-strings-and-pins.jpg\" width=\"960\" height=\"637\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"平台鋼琴打開的內部，琴鍵後方可見成排的調音釘和延伸向琴身的琴弦\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">琴鍵後方一排排金屬釘是調音釘。轉動調音釘會改變琴弦的張力，琴弦敲響時的音高也會跟著改變。Wingchi Poon 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Steinway_grand_piano_strings_and_keys.JPG\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 3.0</a>，使用縮小圖，未裁切。</figcaption>\n</figure>\n<h2>一、一個琴鍵有幾個頻率？</h2>\n<p>琴槌敲下去，弦不只以整段一起擺動的方式振動，也可以分成兩段、三段振動。這些振動同時存在，混成一個琴音。音裡最低的振動頻率叫基頻，其餘頻率成分和基頻合稱分音。兩架鋼琴彈同一個音，即使基頻相同，各個分音的強弱和消退速度也能不同，聽起來就有不同的音色。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<p>假如弦可以毫不費力地彎曲，基頻是 440 赫茲，第二、第三分音就會落在 880、1,320 赫茲。這時再彈高一個八度，若高音的基頻是 880 赫茲，它就會跟低音的第二分音疊在一起。高音的第二分音也會跟低音的第四分音重合。二比一的八度之所以好用，在這個模型裡不只因為兩個數字簡單，而是它讓兩個音有一串共同的頻率。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<h2>二、鋼絲彎起來有阻力</h2>\n<p>實際的鋼絲有抗彎剛性，彎一下需要力。同一根弦若分成較多段振動，每一段都得在更短的距離內彎過來，抗彎剛性的影響也較大。於是較高的分音往往比基頻的相應整數倍略高，而且在同一根弦上，往高階分音看，這種偏離通常更顯著。聲學上稱這種現象為非諧性。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>這個偏差小到怎麼量？羅伯特・揚在 1952 年量了六架不同款式的鋼琴，發現中央 C 的裸鋼弦第二分音，通常比基頻兩倍高約 1.2 音分。每一音分是半音的百分之一。這不是中央 C 本身調高了 1.2 音分，而是同一根弦上的兩個分音之間，已經偏離理想弦的比例。那個數字也只說明這批琴的這個位置，不能拿去替每個琴鍵設定偏移量。<sup><a href=\"#src-3\">[3]</a></sup></p>\n<p>家裡擺得下多大的琴，跟這件事也有關。降低弦音的一個辦法是把弦做長，另一個辦法是增加每一公尺弦的質量。低音弦常在鋼芯外繞銅線，藉此增加質量，不必只靠加粗整根鋼芯來降低音高。這種設計讓低音弦放得進琴身；每架琴可容納的弦長、低音弦怎麼做，仍會影響它的分音。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<h2>三、用拍頻找出分音的差距</h2>\n<p>兩個接近的頻率同時響起時，兩道聲波有時疊在一起變強，一會兒又互相抵銷而變弱，耳朵就聽見音量一鼓一落。這叫拍頻。用兩個單一頻率做例子，440 和 442 赫茲同時響，音量每秒起伏兩次。起伏放慢，表示這兩個頻率正靠近；光憑起伏的快慢，卻不會知道哪個音原本較高。<sup><a href=\"#src-4\">[4]</a></sup></p>\n<p>調八度時，調音師可用同樣的辦法，聽低音的第二分音和高音的基頻之間的起伏。假設低音基頻是 440 赫茲，第二分音實際落在 881 赫茲；高音若照公式調在 880 赫茲，這一對分音就仍相差一赫茲。把高音往上挪到 881 赫茲，這一對才不再產生拍頻，而兩個基頻的比例也成了 881 比 440，比二比一略寬。這是為了算得清楚而設的例子，並非某架鋼琴的實測值。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>此時對準的是特定的一對分音，並不表示這個八度所有可聽見的起伏都會消失。再往上一層聽，低音的第四分音和高音的第二分音也相當接近，但它們自己又各有偏差。移動一個琴鍵的音高會同時移動它的多個分音，調音師無法把每一對分音拆開來分別校準。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<h2>四、低音該聽哪一對分音？</h2>\n<p>調音裡說的 2:1 八度，指的是拿低音的第二分音去對高音的第一分音；4:2 八度則改聽第四和第二分音。這裡的數字是分音的順位，不是兩個琴鍵基頻的實測比例。換了要對準的那一對，同樣兩個鍵所需的距離也可能跟著變。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>一項 2015 年的研究錄下一架由專業調音師調過的 Steinway M 型鋼琴，再比較實際音高和不同對準方法。只比低音的第二分音和高音的基頻，在高音區大致可以解釋實際用了多少伸展；到了低音區，這個方法卻低估了伸展量。研究者檢視錄音的頻譜，看見低音有好幾個強度不可忽略的分音。若只讓其中一對重合，其他分音聽起來如何，還沒有算進去。<sup><a href=\"#src-5\">[5]</a></sup></p>\n<p>同一項研究把多個分音的強弱與頻率差一起納入，再算一條預測的調音曲線，結果更接近這架琴的實測走向。它解釋了為什麼低音區只盯著一對分音會不夠，並未規定每架琴的低音都該多調多少。有時一對分音稍有拍頻，反倒能避免其他較醒耳的成分起伏太快。<sup><a href=\"#src-5\">[5]</a></sup></p>\n<h2>五、從一個八度走到整排琴鍵</h2>\n<p>把中間的一個音當作參考，逐步向上安排略寬的八度，高音就會比按理想十二平均律算出的值高；往下安排，低音就會比理想值低。把各鍵的基頻與理想值的差距換算成音分，就能畫出偏差曲線。常見的兩端向外張開的走向，叫做雷爾斯貝克曲線（Railsback curve）。曲線兩端的偏移，是一路調完整排鍵後的結果，不能當成單一八度的伸展量。<sup><a href=\"#src-5\">[5]</a></sup></p>\n<p>平均曲線看起來平滑，實際的一架琴卻可能有起伏。打開琴蓋便能看到，某些音由幾根弦一起響，到了低音區可能改成兩根或一根，弦的長度、繞線也會換。量測單架琴，可以知道它在哪些音偏離得多；連同構造一起看，才知道為什麼一張從別架琴抄來的調音表不見得適用。<sup><a href=\"#src-6\">[6]</a></sup></p>\n<p>有了頻譜，也能讓調音設備記下這架琴的分音，而不只跟一張通用的基頻表比對。研究者曾用錄下的單音或已知有哪些音的和弦，估計鋼琴的非諧性和調音曲線。這類方法和靠耳朵數拍的方法，取用的是同一件東西：這架琴真正發出來的聲音。差別在於一個把它拆成可量的頻率，另一個從聲音強弱的起伏推回頻率的距離。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<h2>六、量基頻，也聽餘音</h2>\n<p>回到開頭那兩個琴鍵。若量的是高低兩鍵的基頻，確實可能看到它們沒落在二比一；若聽的是兩個聲音疊在一起有沒有明顯起伏，這一點偏離卻可能讓某對分音靠得更近。讀數和耳朵並沒有互相否定，它們各自回答了一個不同的問題。</p>\n<p>下次有機會坐到一架鋼琴前，可以先後彈中高音的一組八度和低音的一組八度，留意琴槌的敲擊聲消失後，哪些起伏還聽得見。單憑這個比較不能判定鋼琴調得好不好；它能提醒人，同樣是八度，在兩段鍵盤上，耳朵實際拿來比較的線索未必一樣。如果還要與另一件樂器合奏，還可以把彼此的同一個音拉長來聽。即使譜上寫的是同一個音，演奏時還是要聽兩件樂器重疊起來的聲音。</p>",
+    "sections": [
+      "一、一個琴鍵有幾個頻率？",
+      "二、鋼絲彎起來有阻力",
+      "三、用拍頻找出分音的差距",
+      "四、低音該聽哪一對分音？",
+      "五、從一個八度走到整排琴鍵",
+      "六、量基頻，也聽餘音"
+    ],
+    "reflection": "練習合奏時，你的樂器和鋼琴各自對著調音器都沒問題，合起來的長音卻聽得出起伏。你會先看讀數、聽彼此的聲音，還是改變誰跟誰對音？怎樣的差異值得留下，什麼情況下你會想調整？",
+    "sources": [
+      {
+        "title": "Observations on the Vibrations of Piano Strings，O. H. Schuck、R. W. Young（1943）",
+        "url": "https://pubs.aip.org/asa/jasa/article-abstract/15/1/1/717297/Observations-on-the-Vibrations-of-Piano-Strings",
+        "note": "單弦敲擊實驗記錄各分音的頻率、振幅與隨時間的變化，並指出高階分音偏高的現象。"
+      },
+      {
+        "title": "A parametric model and estimation techniques for the inharmonicity and tuning of the piano，F. Rigaud 等（2013）",
+        "url": "https://www.institut-langevin.espci.fr/biblio/2020/3/5/916/files/2013_a_parametric_model_and_estimation_techniques_for_the_inharmonicity_and_tuning_of_the_piano.pdf",
+        "note": "第 II 節：理想弦與有剛性琴弦的分音、兩種八度聽法、低音弦繞銅線與琴體設計差異。文中也用單音及和弦錄音估計整架琴的調音曲線。"
+      },
+      {
+        "title": "Inharmonicity of Plain Wire Piano Strings，Robert W. Young（1952）",
+        "url": "https://pubs.aip.org/asa/jasa/article-abstract/24/3/267/660100/Inharmonicity-of-Plain-Wire-Piano-Strings?redirectedFrom=fulltext",
+        "note": "六架鋼琴的裸鋼弦量測；中央 C 的第二分音偏離約 1.2 音分，這是分音的偏離，不是琴鍵基頻的調整量。"
+      },
+      {
+        "title": "Beats，OpenStax《University Physics Volume 1》",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-6-beats",
+        "note": "解釋兩個近似頻率疊加產生音量起伏，拍頻為頻率差的絕對值。文中的 440 與 442 赫茲是依這條關係算出的示例。"
+      },
+      {
+        "title": "Explaining the Railsback stretch in terms of the inharmonicity of piano tones and sensory dissonance，N. Giordano（2015）",
+        "url": "https://pubs.aip.org/asa/jasa/article/138/4/2359/900231/Explaining-the-Railsback-stretch-in-terms-of-the",
+        "note": "第 II、VI 節及圖 4–6：一架 Steinway M 的錄音、調音實測曲線、單一分音對在低音區低估伸展量，以及計入多個分音的模型。"
+      },
+      {
+        "title": "Design of the Strings Enriches the Sound，Yamaha 鋼琴構造指南",
+        "url": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism004.html",
+        "note": "從中高音每鍵常見三根弦，到低音減為兩根或一根；不同琴型的弦數與各音區的弦長。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
