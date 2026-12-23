@@ -6329,5 +6329,69 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-23"
+  },
+  {
+    "id": "067-fish-ladders",
+    "num": "067",
+    "date": "2026-12-24",
+    "title": "鮭魚怎麼游過一座水壩？",
+    "subtitle": "博納維爾水壩旁，一串水池把落差拆成小階。鮭魚還沒游上第一階，就得在壩下幾股水流中找到入口。",
+    "category": "自然與生命",
+    "tags": [
+      "魚道",
+      "鮭魚",
+      "河流"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "站在博納維爾（Bonneville）水壩旁的欄杆前，腳下的水一道一道往低處翻。從岸上看，那像是一道被切成許多截的小瀑布。對從海裡回到哥倫比亞河的成年鮭魚來說，得反著走：先在壩下找到流水的出口，再從那裡往上游。",
+    "body": "<p>站在博納維爾（Bonneville）水壩旁的欄杆前，腳下的水一道一道往低處翻。從岸上看，那像是一道被切成許多截的小瀑布。對從海裡回到哥倫比亞河的成年鮭魚來說，得反著走：先在壩下找到流水的出口，再從那裡往上游。</p>\n<figure class=\"article-figure\" style=\"max-width:530px;margin:2rem auto\">\n<img alt=\"博納維爾水壩旁一列階梯狀水池，白色水花標出每一道堰，沿岸有人在欄杆邊觀看\" height=\"1086\" id=\"photo-bonneville-fish-ladder\" loading=\"lazy\" src=\"../../assets/img/067-bonneville-fish-ladder.jpg\" style=\"display:block;width:100%;height:auto\" width=\"1156\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">博納維爾水壩的池堰式魚梯，攝於二〇〇六年。Don Graham 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Bonneville_Dam_fish_ladder_2006.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons 原圖</a>，<a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 2.0</a>，未修改。</figcaption>\n</figure>\n<h2>一、把一道高落差分給一池一池</h2>\n<p>水壩上游蓄著水，下游水位較低。魚道在壩旁把兩個高度接起來；池堰式魚梯的做法，是在斜坡上的水槽裡隔出一連串水池。每道堰隔開兩池，讓水面一階比一階高，水則從高池往低池流。照片裡一道道發白的水線，就是水越過堰、跌進下一池的位置。</p>\n<p>哥倫比亞河和蛇河下游受研究的八座壩，<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8412358/\" rel=\"noopener noreferrer\" target=\"_blank\">魚梯的相鄰池面大約相差三十公分</a>。魚要抵抗較急的水流，但每次只要通過一道堰，就能進入下一池。池子得留出足夠空間，<a href=\"https://www.fisheries.noaa.gov/resource/document/anadromous-salmonid-passage-facility-design-manual\" rel=\"noopener noreferrer\" target=\"_blank\">讓射入池內的水把能量散掉</a>；如果整池都像堰口一樣急，拆成許多階也難讓魚停留。</p>\n<p>有些堰除了讓水從頂端溢下，底下也設有淹在水裡的孔。能從孔口逆流通過時，魚不必躍出水面。鮭魚游的是一條有快有慢的水路：急游一小段，進池後能調整位置，再往上穿過下一處急流。水一直往下，魚才能依著同一股流水找到向上的路。</p>\n<h2>二、還沒爬梯，先找到入口</h2>\n<p>岸上的人俯看魚梯，能一眼看出整條水路。魚從壩下接近，迎面遇到的卻可能是發電機組下游的出流和溢洪道的放水。順著最明顯的一股水往前，未必就能進魚道；魚可能游到出流口前，還得退回來另找入口。</p>\n<p>魚道的入口會向壩下送出一股<a href=\"https://www.fisheries.noaa.gov/resource/document/anadromous-salmonid-passage-facility-design-manual\" rel=\"noopener noreferrer\" target=\"_blank\">導引水流</a>。選位置要看魚從哪裡接近，還要看這股水流能不能在附近的出流中被辨認。流量太小，入口難找；流速太高，魚即使找到也難進去。必要時可在入口一帶另外補水，讓出流足以引魚，又不必讓整條梯道跟著加大流量。</p>\n<p>這就有了兩種很不一樣的施工問題。若魚常聚在壩下、很少游進入口，先要看的是壩下水流怎麼匯在一起；若魚已經進去，卻常在同一階折返，就得查池裡的流速、亂流或水溫。只在魚梯頂端數魚，這兩種問題看起來都只是少了幾尾。</p>\n<h2>三、過壩率高，也可能等上一天</h2>\n<p>一項長達十五年的研究，用無線電標記追蹤兩萬六千多尾成年鮭魚和洄游型虹鱒，記錄牠們何時抵達壩下、何時接近魚道，又何時游到壩上。這樣能把從下游找路的時間也算進去，而不只計算魚已經進了梯道之後游得多快。</p>\n<p>在這八座壩，以洄游群、年度與壩址分組後，從壩下游到壩上的<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8412358/\" rel=\"noopener noreferrer\" target=\"_blank\">通過率平均為百分之九十六點六</a>。各組所需時間的中位數則從五小時到六十五小時不等。前者回答多少魚最後到了上面，後者讓人看見同樣記為通過，有的魚當天就到了，有的隔了兩天還在這一帶。</p>\n<p>光看水流還會漏掉水溫。另一項研究沿蛇河下游四座壩的魚梯量測，發現魚梯上端比下端暖時，<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3877386/\" rel=\"noopener noreferrer\" target=\"_blank\">一些魚會往下退，通過時間也常因此拉長</a>。過壩記錄能把這種折返留下來；至於多等的時間會不會影響最後繁殖，還得一路追到產卵地才知道。</p>\n<h2>四、鮭魚能游過，七鰓鰻未必跟得上</h2>\n<p>回到照片裡的博納維爾水壩。研究人員追蹤了十年間兩千多尾標記的成年太平洋七鰓鰻；已經進入魚道的個體中，<a href=\"https://cdnsciencepub.com/doi/10.1139/cjfas-2013-0164\" rel=\"noopener noreferrer\" target=\"_blank\">百分之四十九最後沒能過壩</a>。多次嘗試仍失敗的路徑能和成功的路徑對照，讓人看出牠們在哪些地方折返，以及阻礙會不會隨季節轉移。</p>\n<p>七鰓鰻平時也會游泳；遇到急流時，牠還能短距離往前衝，<a href=\"https://www.pacificlamprey.org/wp-content/uploads/2022/08/2022.06.06-Lamprey-Psg-White-Paper.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">用圓形的口盤吸住表面</a>，停一下再往前。眼前同樣是一道堰，對靠游速穿過急流的鮭魚來說，關鍵是這一段有多急、有多長；對反覆靠吸附前進的七鰓鰻來說，還要看下一處能不能牢牢貼住。</p>\n<p>孔口的尖角或突起的門檻，會把可連續貼附的表面截斷。把轉角修圓，或用斜坡接起高低不同的底面，有時就能保留一條從急流底下通過的路。這些改動未必要重做整座魚梯；先知道是哪一種魚在哪個位置停下來，才知道值得從哪裡動手。</p>\n<h2>五、成年魚往上，幼魚還要往下</h2>\n<p>成年鮭魚越壩之後，還要抵達有條件產卵的河段。下一代在淡水孵化後，幼魚又得朝海的方向走。牠們在河裡可順著流水往下游，但進了庫區，水流變慢，到了壩前還得找出口。從上游看，取水發電的入口、溢洪道和專設的通道，會把魚帶往不同的地方。</p>\n<p>哥倫比亞河和蛇河的一些水壩在溢洪道增設了可調整的堰，<a href=\"https://www.fisheries.noaa.gov/west-coast/endangered-species-conservation/juvenile-downstream-passage-west-coast\" rel=\"noopener noreferrer\" target=\"_blank\">讓靠近水面的幼魚比較容易找到下行通路</a>。有的壩也會在發電機組的取水口前把幼魚導入旁通管，送往壩下。成魚要在壩下找到哪一股水能帶牠往上，幼魚則要在壩上找到哪一股水能安全往下；兩個入口分別在壩的上下游。</p>\n<p>魚梯解決的是一段落差。即使成魚能跨過這一段，<a href=\"https://www.fisheries.noaa.gov/west-coast/endangered-species-conservation/dams-west-coast\" rel=\"noopener noreferrer\" target=\"_blank\">水壩改變的水溫、流量和棲地</a>，還是會影響牠往哪裡去、幼魚能不能回到海裡。要知道工程接回了多少河流，除了看出口游出多少魚，還要往上找牠們能不能抵達產卵河段，再往下看下一代走的是哪條路。</p>",
+    "sections": [
+      "一、把一道高落差分給一池一池",
+      "二、還沒爬梯，先找到入口",
+      "三、過壩率高，也可能等上一天",
+      "四、鮭魚能游過，七鰓鰻未必跟得上",
+      "五、成年魚往上，幼魚還要往下"
+    ],
+    "reflection": "如果家附近的溪流要整治，完工圖上畫了一條魚道，你會想在哪個季節回到溪邊看看？除了水裡有沒有魚，還可以從哪裡觀察這條溪在工程前後的變化？",
+    "sources": [
+      {
+        "title": "Technical fishway passage structures provide high passage efficiency and effective passage for adult Pacific salmonids at eight large dams，Keefer 等（2021）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8412358/",
+        "note": "研究中的八座水壩、相鄰池面的高差和堰下孔口；十五年成魚追蹤、各組過壩率和時間，以及缺乏繁殖資料的限制。"
+      },
+      {
+        "title": "Anadromous Salmonid Passage Facility Design Manual，美國國家海洋暨大氣總署漁業署（2023）",
+        "url": "https://www.fisheries.noaa.gov/resource/document/anadromous-salmonid-passage-facility-design-manual",
+        "note": "正文的入口水流定義、附錄 G 的哥倫比亞河及蛇河設施與入口補水，以及附錄 H 的魚池消能設計。"
+      },
+      {
+        "title": "Indirect Effects of Impoundment on Migrating Fish，Caudill 等（2013）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3877386/",
+        "note": "蛇河下游四座壩的魚梯溫差、標記魚折返和延遲；研究未追蹤繁殖結果。"
+      },
+      {
+        "title": "Fishway passage bottleneck identification and prioritization，Keefer 等（2013）",
+        "url": "https://cdnsciencepub.com/doi/10.1139/cjfas-2013-0164",
+        "note": "博納維爾水壩十年標記追蹤，辨識已進入魚道、仍未過壩的太平洋七鰓鰻及魚道各段的瓶頸。"
+      },
+      {
+        "title": "Practical Guidelines for Incorporating Adult Pacific Lamprey Passage at Fishways，Pacific Lamprey Conservation Initiative（2022）",
+        "url": "https://www.pacificlamprey.org/wp-content/uploads/2022/08/2022.06.06-Lamprey-Psg-White-Paper.pdf",
+        "note": "第 3.3 節說明短距離衝刺與吸附交替的游法，第 5 節說明入口、孔口圓角和斜坡的設計。"
+      },
+      {
+        "title": "Juvenile Downstream Passage on the West Coast，美國國家海洋暨大氣總署漁業署",
+        "url": "https://www.fisheries.noaa.gov/west-coast/endangered-species-conservation/juvenile-downstream-passage-west-coast",
+        "note": "幼魚在庫區及壩前的行為、可調式溢洪堰以及避開發電機組的旁通路徑。"
+      },
+      {
+        "title": "Dams on the West Coast，美國國家海洋暨大氣總署漁業署",
+        "url": "https://www.fisheries.noaa.gov/west-coast/endangered-species-conservation/dams-west-coast",
+        "note": "水壩改變流量、水溫和棲地，及成魚上行與幼魚下行各自面對的障礙。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-24"
   }
 ];
