@@ -6422,7 +6422,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-24"
   },
   {
     "id": "068-finnish-maternity-package",
