@@ -6623,7 +6623,7 @@ window.FARAWAY_STORIES = [
     "id": "071-benthemplein-water-square",
     "num": "071",
     "date": "2026-12-28",
-    "title": "籃球場為什麼要積水？",
+    "title": "鹿特丹用廣場暫存雨水",
     "subtitle": "鹿特丹把廣場最低的地方留給籃球，也留給大雨。看得見的水路把附近屋頂和三個蓄水區接起來，也讓一座平日能打球的廣場成為排水設施。",
     "category": "工程與基礎設施",
     "tags": [
