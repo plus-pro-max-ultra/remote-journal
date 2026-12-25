@@ -6706,7 +6706,7 @@ window.FARAWAY_STORIES = [
     "reflection": "如果要在戶外做一次公平比較，驗證哪種形狀的糞塊比較容易留在石頭上，你會怎麼配對材料、重量和落點？如果結果是方塊留得更久，還得看到哪一種袋熊行為，才能說這個差異可能有用？",
     "sources": [
       {
-        "title": "McMahon 等，Evidence for the use of odour in conspecific communication in the bare-nosed wombat，Journal of Zoology（2025）",
+        "title": "McMahon 等，Deriving the functional significance of olfaction in a solitary non-territorial herbivore: The bare-nosed wombat Vombatus ursinus，Journal of Zoology（2025）",
         "url": "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.70068",
         "note": "瑪麗亞島的糞堆位置、揮發性物質和兩次外來糞便實驗。增加的是首次調查中的嗅聞時間，並非嗅聞的發生機率；第二次未重現。"
       },
