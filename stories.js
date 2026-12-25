@@ -6393,5 +6393,70 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2026-12-24"
+  },
+  {
+    "id": "068-finnish-maternity-package",
+    "num": "068",
+    "date": "2026-12-25",
+    "title": "在芬蘭有什麼生育補助",
+    "subtitle": "符合資格的家庭向芬蘭社會保險機構申請生育補助時，可以選一箱嬰兒用品，也可以領現金。兩種選擇背後，是一套走過近九十年的申請制度。",
+    "category": "社會與城市",
+    "tags": [
+      "芬蘭",
+      "社會福利",
+      "產前照護"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "一張 1957 年的黑白照片裡，一名女子盤腿坐著，手邊是折好的布，地上還排著盆子、小刷子和幾件小衣服。敞開的箱子反而被擺在身後。照片拍下的是芬蘭生育補助的一種形式。今天，符合資格的家庭可以申請，並在一箱用品和一筆現金之間選擇。想知道這筆補助怎麼給，得從誰能申請、誰決定給什麼說起。",
+    "body": "<p>一張 1957 年的黑白照片裡，一名女子盤腿坐著，手邊是折好的布，地上還排著盆子、小刷子和幾件小衣服。敞開的箱子反而被擺在身後。照片拍下的是芬蘭生育補助的一種形式。今天，符合資格的家庭可以申請，並在一箱用品和一筆現金之間選擇。想知道這筆補助怎麼給，得從誰能申請、誰決定給什麼說起。</p>\n<figure class=\"article-figure\" style=\"max-width:570px;margin:2rem auto\">\n<img id=\"photo-finnish-maternity-package-1957\" src=\"../../assets/img/068-finnish-package-1957.jpg\" width=\"960\" height=\"694\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"黑白照片中，一名女子坐在地上，身旁有敞開的箱子、折好的布、衣物和一只盆子\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">1957 年的芬蘭生育用品。UA Saarinen 攝，芬蘭文化資產局（Museovirasto）JOKA 新聞攝影檔案、UA Saarinen 收藏，<a href=\"https://finna.fi/Record/museovirasto.C7AF1B70E7FCF12D4C7CFE6CB342CDD8\" rel=\"noopener noreferrer\" target=\"_blank\">Finna 館藏</a>，<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 4.0</a>，縮小，未裁切。</figcaption>\n</figure>\n<h2>一、先有一筆補助，才有這只箱子</h2>\n<p>芬蘭在 <a href=\"https://www.kela.fi/maternity-grant-history\" target=\"_blank\" rel=\"noopener noreferrer\">1937 年通過生育補助法</a>，次年開始發放，最初只提供給低收入的孕婦。當時的補助額是每名新生兒 450 芬蘭馬克，略高於工業工人平均月薪的三分之一。首年大約有三分之二的新生兒母親獲得補助。補助可以是現金、用品，也可以兩種搭配；這不是每戶都收到同一個包裹的制度。</p>\n<p>早期用品也有不同組合。歷史學者 Minna Harjula 查到，1938 年有三種實物包：一種同時照顧母親與孩子，另外兩種分別給其中一方。當時的建議是實物最多佔三分之二、現金至少三分之一，實際給多少由<a href=\"https://link.springer.com/chapter/10.1007/978-3-031-38956-6_6\" target=\"_blank\" rel=\"noopener noreferrer\">地方福利委員會決定</a>，助產士和產科診所則主導建議；委員會的理由是母親無法判斷自己需要哪些衣物。戰時紡織品短缺，部分用品改用紙製材料，床單和衣物用不久，有些母親便不願用。東西送到了，未必就合用。</p>\n<p>1945 年，芬蘭先<a href=\"https://link.springer.com/chapter/10.1007/978-3-031-38956-6_6\" target=\"_blank\" rel=\"noopener noreferrer\">取消以納稅資料判定的門檻</a>，但地方機關仍會審查申請者是不是真的需要補助。到了 <a href=\"https://www.kela.fi/maternity-grant-history\" target=\"_blank\" rel=\"noopener noreferrer\">1949 年</a>，才不再按家庭的經濟條件決定誰能申領。照片拍在這次擴大之後；同樣一箱用品，已不限於被認定有經濟需要的家庭。</p>\n<h2>二、領箱以前，先和誰見面？</h2>\n<p>早期申請補助，要提出懷孕時間的證明。能開證明的有醫師、助產士和產科診所；在不容易接觸醫療人員的地方，當時也能<a href=\"https://link.springer.com/chapter/10.1007/978-3-031-38956-6_6\" target=\"_blank\" rel=\"noopener noreferrer\">由兩名可信的人作證</a>。這項例外很能說明問題：如果服務本來就到不了每個地方，光把看診寫進規則，可能反而把最難到診所的人擋在外面。</p>\n<p>即使同在 1938 年，領取過程也不盡相同。赫爾辛基的公私立產科診所可以發申請表，<a href=\"https://link.springer.com/chapter/10.1007/978-3-031-38956-6_6\" target=\"_blank\" rel=\"noopener noreferrer\">甚至直接發實物</a>；要領現金的部分，則要到另一個機關。對申請者來說，補助是一趟趟要走的路，不只是法律上寫的一筆錢。</p>\n<p>現在由芬蘭社會保險機構 Kela 受理。能不能領，先看居留：以永久居留或在芬蘭工作為原則，尋求庇護者和來芬蘭讀書的人不符合。懷孕的申請者要在第四個月結束前接受檢查，孕期滿 154 天並取得證明後才能提出申請，<a href=\"https://www.kela.fi/maternity-grant\" target=\"_blank\" rel=\"noopener noreferrer\">最晚在預產期前兩個月</a>提出。選用品箱的家庭，核准後約兩週出貨，再依通知到取貨點領取；收養家庭也可申請，期限是孩子交付監護後兩個月內。這段時間裡，先發生的是產檢，收到用品是後面的事。</p>\n<h2>三、箱子裡裝哪一種日子？</h2>\n<p>早期的實物包除了成衣，<a href=\"https://www.kela.fi/maternitypackage-faq\" target=\"_blank\" rel=\"noopener noreferrer\">也放布料和紙樣</a>。布是一塊還沒成形的用品，等於把縫紉的時間和手藝留給家裡。歷年的清單並沒有把那一代的做法維持原樣：用品的種類大致延續，<a href=\"https://www.kela.fi/maternity-package-previous-versions\" target=\"_blank\" rel=\"noopener noreferrer\">顏色、圖案和部分物件則會換</a>。把兩年的內容排在一起看，更像兩份不同年代的家務清單。</p>\n<p>現在箱裡放什麼，由 Kela 每年辦理招標，並由<a href=\"https://www.kela.fi/maternitypackage-faq\" target=\"_blank\" rel=\"noopener noreferrer\">跨機關的顧問委員會協助選品</a>。委員會會參考使用者的意見，但家庭選的是領整箱還是領現金，不是逐件挑選。Kela 也不按出生月份分成夏天版和冬天版：出生和選箱的人數都難以精確預估，做成多種組合得花更多資源訂貨和配送。新一版要等舊庫存用完才開始寄。</p>\n<p>同一套用品好採購，但不一定適合每個家庭。家裡若已有一疊能接著穿的衣服，拿現金可能比再收一箱有用；第一次準備新生兒用品的人，則可能更想直接拿到一份備好的清單。以前是地方機關決定怎麼給；如今，即使箱內物品已經配好，<a href=\"https://www.kela.fi/maternity-grant\" target=\"_blank\" rel=\"noopener noreferrer\">家庭仍能決定要不要選這箱</a>。</p>\n<h2>四、為什麼不能把死亡率全算給紙箱？</h2>\n<p>研究者用芬蘭全國逐年的出生和一歲前死亡資料，比較 1938 年首度發放、1949 年擴大適用前後的變化。模型估計，在這兩個時間點，嬰兒死亡率分別向上跳了約 14.6 人、向下跳了約 14.4 人，都<a href=\"https://jech.bmj.com/content/77/1/34\" target=\"_blank\" rel=\"noopener noreferrer\">以每千名活產計算</a>；1937 年和 1948 年的實際數字則是 68.6 與 51.9。這是全國曲線的估計變化，不是量到領箱家庭有多少孩子因此存活。</p>\n<p>兩次變動前後有戰爭，產前照護和其他家庭補助也在改變。研究使用的全國資料沒有記錄哪一家領的是用品、哪一家領的是現金，更看不出誰用了其中哪件物品。何況補助剛開始發放時，<a href=\"https://jech.bmj.com/content/77/1/34\" target=\"_blank\" rel=\"noopener noreferrer\">用品還沒裝在後來熟悉的紙箱裡</a>。即使知道全國曲線何時折轉，也不能把折點單獨記在箱子名下。</p>\n<h2>五、同樣叫嬰兒箱，量到的未必是同一件事</h2>\n<p>蘇格蘭在 2017 年推出自己的嬰兒箱。研究者把出生、住院和訪視等紀錄連在一起，按出生時間比較政策前後約十八萬組母嬰，沒有逐戶確認誰領到、誰用了箱子。嬰兒死亡的案例太少，研究因此<a href=\"https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(23)00121-4/fulltext\" target=\"_blank\" rel=\"noopener noreferrer\">沒有把嬰兒死亡率列為結果</a>；它量的是住院、接觸菸煙、純母乳哺育和嬰兒睡姿等項目。</p>\n<p>方案實施滿一個月時，模型估計，出生後第十天訪視時由家庭回報有接觸菸煙的嬰兒比例，比按原有趨勢推算的數字<a href=\"https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(23)00121-4/fulltext\" target=\"_blank\" rel=\"noopener noreferrer\">低約 1.6 個百分點</a>。六到八週的訪視沒看到同樣的差異，研究也沒有發現母嬰住院率有變化。這些是整套方案推出前後的比較，分不出結果來自箱裡的物品、附上的資訊，還是其他因素。</p>\n<h2>六、把所有東西再放回箱子裡</h2>\n<p>回頭看照片，衣服、盆子和小刷子都放得進紙箱。一次產檢、一張證明和申請的過程，卻沒有哪一件拍得到。寄出的箱數能告訴人有多少箱用品出貨，卻看不出有多少符合資格的人選了現金、沒有申請，或還沒拿到需要的照護。</p>\n<p>如果另一個地方也想設計生育補助，或許該先沿著一個家庭走一遍：離診所有多遠，手邊已經有什麼，缺的是用品還是能自己決定怎麼花的一筆錢。照片最引人注意的是地上這些東西；看完這段路，才看得出有些事必須在箱子寄出以前做好。</p>",
+    "sections": [
+      "一、先有一筆補助，才有這只箱子",
+      "二、領箱以前，先和誰見面？",
+      "三、箱子裡裝哪一種日子？",
+      "四、為什麼不能把死亡率全算給紙箱？",
+      "五、同樣叫嬰兒箱，量到的未必是同一件事",
+      "六、把所有東西再放回箱子裡"
+    ],
+    "reflection": "假如你要替一個社區設計迎接新生兒的方案，你會準備一箱用品、給家庭一筆錢，還是先解決到診所的交通？半年後，你會用什麼分辨哪個做法有用？沒領到用品的人，可能是選了現金、沒有申請，或是到不了診所；你會怎麼問，才不把這些情況混在一起？",
+    "sources": [
+      {
+        "title": "History of the maternity grant，芬蘭社會保險機構 Kela",
+        "url": "https://www.kela.fi/maternity-grant-history",
+        "note": "1937 年立法、次年首發、早期金額、地方核發、1949 年擴大適用。"
+      },
+      {
+        "title": "Encountering Benefits for Families，Minna Harjula（2023）",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-38956-6_6",
+        "note": "支持內容：根據芬蘭報刊及行政資料重建早期申領、實物與現金的建議比例、地方委員會與助產士的決定角色、1945 年取消稅務標準，以及證明替代途徑和戰時物資品質。"
+      },
+      {
+        "title": "Maternity grant，芬蘭社會保險機構 Kela",
+        "url": "https://www.kela.fi/maternity-grant",
+        "note": "支持內容：現行居留資格、早期產檢、孕期證明、申請截止與核准後運送；實物或現金二選一，收養另有規則。"
+      },
+      {
+        "title": "Frequently asked questions about the maternity package，芬蘭社會保險機構 Kela",
+        "url": "https://www.kela.fi/maternitypackage-faq",
+        "note": "支持內容：早期的布料與紙樣、年度招標與顧問委員會、共同版本的採購原因，以及先發完舊庫存才換版。"
+      },
+      {
+        "title": "Previous versions of the maternity package，芬蘭社會保險機構 Kela",
+        "url": "https://www.kela.fi/maternity-package-previous-versions",
+        "note": "歷年物件、顏色與圖案可對照，家庭接到的並非一份幾十年不變的清單。"
+      },
+      {
+        "title": "Impact of the Finnish Maternity Grant on infant mortality rates in the 20th century，McCabe 等（2023）",
+        "url": "https://jech.bmj.com/content/77/1/34",
+        "note": "支持內容：1938、1949 年前後的全國嬰兒死亡率模型估計與前一年數字、早期尚未以紙箱包裝，以及資料的因果限制。"
+      },
+      {
+        "title": "The health impact of Scotland’s Baby Box Scheme，McCabe 等（2023）",
+        "url": "https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(23)00121-4/fulltext",
+        "note": "支持內容：以連結資料比較方案前後約十八萬組母嬰，依出生時間分組；嬰兒死亡率因案例太少未納入，菸煙接觸為訪視自陳。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2026-12-25"
   }
 ];
