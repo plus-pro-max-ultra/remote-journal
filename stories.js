@@ -6617,7 +6617,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-27"
   },
   {
     "id": "071-benthemplein-water-square",
