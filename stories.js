@@ -6557,7 +6557,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-26"
   },
   {
     "id": "070-piano-octave-stretch",
