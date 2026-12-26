@@ -6728,5 +6728,70 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "073-paris-street-numbers",
+    "num": "073",
+    "date": "2026-12-30",
+    "title": "巴黎的街道從哪頭開始編門牌？先看塞納河",
+    "subtitle": "一般來說，沿河的街順流編號，朝河伸去的街從近河一頭起算。知道數字往哪邊變大，才知道奇數和偶數分在哪一側。",
+    "category": "社會與城市",
+    "tags": [
+      "巴黎",
+      "城市地址",
+      "塞納河"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "在巴黎約人在某條街的 32 號，站到街口卻看見 76 和 78 號。你已經知道要找偶數那一側，但要朝哪一頭走？巴黎的編號規則有個不在地址上的參照物：塞納河。沿河的街和朝河伸去的街，讀法不太一樣。",
+    "body": "<p>在巴黎約人在某條街的 32 號，站到街口卻看見 76 和 78 號。你已經知道要找偶數那一側，但要朝哪一頭走？巴黎的編號規則有個不在地址上的參照物：塞納河。<sup><a href=\"#src-1\">[1]</a></sup>沿河的街和朝河伸去的街，讀法不太一樣。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/073-rue-de-rivoli.jpg\" width=\"960\" height=\"578\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"從巴黎里沃利街 47 號附近向西眺望，路旁成排的石造立面沿著街道伸遠\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">從里沃利街 47 號附近向西望去。Jorge Láscar 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Paris_75001_Rue_de_Rivoli_no_47_towards_west_2141209.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Paris 75001 Rue de Rivoli no 47 towards west</a>，<a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<h2>一、先找哪一頭，再找哪一邊</h2>\n<p>街道大致和塞納河平行時，門牌從上游往下游變大。街道大致垂直於河流時，靠河那一頭的號碼較小，往離河較遠的一頭走，號碼就變大。不論你站在河的哪一岸，第二條規則都是「離河」，並不是朝同一個羅盤方向。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<p>把兩條街想成紙上兩支箭：一支跟著水往下游，另一支從岸邊指向街區裡面。兩支箭指的方向不一樣，卻都代表同一件事：號碼往哪裡增加。河流給的是街道的方向，不是替整座城市劃出一條共同的起跑線。</p>\n<p>等到面朝號碼增大的方向，才輪到分左右：左邊是奇數，右邊是偶數。從同一條街的另一頭走回來，偶數就會在你左手邊。開頭要找 32 號的人若已在 76 和 78 號旁邊，下一步是沿同一側往數字變小的方向走，而不是過馬路。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<h2>二、同一條街曾經要數兩遍</h2>\n<p>奇偶分邊看起來理所當然，但舊巴黎用過一種不同的數法。十八世紀末，獲王室認可的一套編號先沿街的一側逐門往前數，到街尾再從對面數回來。只隔著一條馬路的兩扇門，在這套數法裡可以相隔許多號。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>革命時期又出現另一種出發點：以區段清查房產，方便造冊和分配土地稅。執行時，各區段可以採用不同的編排辦法。房產落在哪個行政區段，和走路的人認得哪一條街，是兩種不同的線索。找舊地址，不能把當時的號碼直接套到今天的地圖上。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>1805 年 2 月 4 日頒布的法令改以街道為單位：同一條街就算跨越行政區，仍用同一套編號。原來逐門編的方式，也改成以房屋為單位，號碼標在主要入口。這樣一來，沿同一條街找門牌，不必先弄清楚自己走進了哪個行政區段。<sup><a href=\"#src-3\">[3]</a></sup></p>\n<h2>三、河水方向，曾經寫成兩種顏色</h2>\n<p>1805 年法令第七條已寫下兩種起點：和塞納河垂直或斜交的街，從靠河的一端起算；和河平行的街，從上游一端起算。「順流」和「離河」回答的是編號起點及增大的方向。至於今天如何判斷街道兩側，依現在市府寫明的「面向號碼增大方向」來看。<sup><a href=\"#src-4\">[4]</a></sup></p>\n<p>當時的法令還把兩種街道畫成不同顏色：底色都是赭色，垂直或斜交河流的街用黑字，平行的街用紅字。它規定第一次用油彩畫，由巴黎市負擔；後續維護則由屋主負責，也准許在符合規定下改用較耐久的材料。這是當年的辨認方式，不是今天靠顏色認路的通則。<sup><a href=\"#src-4\">[4]</a></sup></p>\n<p>如果看的是舊文件，把「1805 年以後」直接當成「今天的門牌」也太快了。巴黎檔案館有些房產卡片用兼併前後的地理位置雙重編目。要把一個舊地址落到地圖上，街名和號碼之外，文件的年代和當時的行政邊界也有用。<sup><a href=\"#src-5\">[5]</a></sup></p>\n<h2>四、走到路口，規則也會拐彎</h2>\n<p>河流本身會轉彎，街道也不全是長直線。法國國家地理與林業資訊研究院（IGN）列出伏爾泰大道和沙朗通街，作為大致沿河、卻不照一般順流規則編號的例子。把塞納河當參照，可以先猜哪邊是起點；走到現場還是要讀門牌。<sup><a href=\"#src-6\">[6]</a></sup></p>\n<p>廣場沒有普通街道那樣明顯的兩側。巴黎市府說，廣場的號碼要把街道原則作調整；IGN 舉浮日廣場和旺多姆廣場為例，仍可看到奇數和偶數分在不同側。站在廣場中央，不能理所當然沿著同一方向繞一圈找完全部號碼。<sup><a href=\"#src-6\">[6]</a></sup></p>\n<p>兩側也不用同步數到終點。IGN 在聖奧諾雷街看到，奇數側最後是 283 號，對面卻是 422 號。只要各側的次序能用，對街的兩塊門牌就不必是一對相鄰的數字。這也解釋了為什麼看到 76 號，不能先假定對面那棟就是 75 號。<sup><a href=\"#src-6\">[6]</a></sup></p>\n<h2>五、兩個號碼之間，多出一個地址</h2>\n<p>門牌編好後，街上的地塊還會變。如果某處需要多給一個地址，為了插入一個號碼，難道要讓整條街後半段一起換門牌？巴黎的地址資料把 <i>bis</i>、<i>ter</i> 等後綴列成獨立欄位，可在既有號碼之間加地址，不必重編整條街。填地址時，這幾個字不是可以省略的註記。<sup><a href=\"#src-7\">[7]</a></sup></p>\n<p>數位地圖把地址畫成點，卻未必是你該停下來的那扇門。巴黎市的地籍地址資料特別說明，點位不代表門牌的實際位置，也不代表建物入口；資料會盡量讓點稍微退到沿街立面後方。地圖上的點可以指出所屬地塊，門口仍要看現場。<sup><a href=\"#src-7\">[7]</a></sup></p>\n<p>所以門牌差了二十，說的是編號的差，不是還有二十公尺。遇到一整排店面共用一個入口，或者圖上的點落在建物裡，先找街名、門牌和後綴，比拿手機上的直線距離在門口來回走更有用。</p>\n<h2>六、關掉導航，還讀得懂多少？</h2>\n<p>初到一條街，不妨先挑同側兩塊看得清楚的門牌。若先看到 76，再看到 78，你就已經量出眼前哪個方向數字在變大。這個小方法不必知道河在哪裡，也能在街道偏離通則時繼續找路。</p>\n<p>等走到河邊，再倒過來檢查一次：這條街的低號端，是否真的在上游或靠河的一頭？如果沒有對上，先別急著判定走錯街。看相鄰門牌比套通則可靠；通則的好處，是在還沒看到門牌時給你一個起點。</p>\n<p>門牌因此有兩種讀法。寫在信封上，它把某個地點和其他地點分開；看在路人眼裡，它還能告訴人下一步往哪走。塞納河不必出現在信封上，卻能留在街道的編號裡。</p>",
+    "sections": [
+      "一、先找哪一頭，再找哪一邊",
+      "二、同一條街曾經要數兩遍",
+      "三、河水方向，曾經寫成兩種顏色",
+      "四、走到路口，規則也會拐彎",
+      "五、兩個號碼之間，多出一個地址",
+      "六、關掉導航，還讀得懂多少？"
+    ],
+    "reflection": "挑一條你常走的街，只看沿路門牌：從哪頭開始編號？同側的號碼如何增加？如果遇到同號多一個字、或者兩側數字差得很遠，你會先用什麼方法找到門口？",
+    "sources": [
+      {
+        "title": "巴黎市政府，Les voies de Paris : dénominations et numéros",
+        "url": "https://www.paris.fr/pages/les-voies-de-paris-denominations-et-numeros-d-immeubles-7550",
+        "note": "現行指引：順流、離河、廣場調整，以及面向數字增大方向時，左奇右偶。"
+      },
+      {
+        "title": "GeoHistoricalData，Numérotation des maisons à Paris 1788-1810",
+        "url": "https://wiki.geohistoricaldata.org/Num%C3%A9rotation_des_maisons_%C3%A0_Paris_1788-1810",
+        "note": "王室認可制、革命時期區段制和帝國制；以聖奧諾雷街等案例說明舊地址為何不能直接換算。"
+      },
+      {
+        "title": "法國檔案入口 FranceArchives，Décret relatif au numérotage des immeubles à Paris",
+        "url": "https://francearchives.gouv.fr/fr/pages_histoire/292072249",
+        "note": "1805 年 2 月 4 日法令的日期與街道、房屋編號原則。區段制的實施程度參見第 2 項的個案，本文未採國家檔案摘要對實施的概括。"
+      },
+      {
+        "title": "Décret du 15 pluviôse an XIII (4 février 1805)，法令轉錄",
+        "url": "https://napoleon-histoire.com/decret-du-15-pluviose-an-xiii-4-fevrier-1805/",
+        "note": "第 2、7 至 11 條：主入口、起點、油彩與配色、初次施工與維護。第 5 條對垂直街道左右的文字和市府現行指引不同；現行規則以市府頁為準，不混用兩者。"
+      },
+      {
+        "title": "巴黎檔案館，Recherche topographique",
+        "url": "https://archives.paris.fr/recherches/recherches-topographiques/faire-une-recherche-topographique-1",
+        "note": "部分房產卡片依 1860 年兼併前後地理位置雙重編目。"
+      },
+      {
+        "title": "法國國家地理與林業資訊研究院（IGN），Numérotation des rues de Paris : la Seine comme boussole",
+        "url": "https://www.ign.fr/mag/numerotation-des-rues-de-paris-la-seine-comme-boussole",
+        "note": "平行街道的例外、奇偶分側的廣場，以及聖奧諾雷街兩側門牌對不齊的實例。"
+      },
+      {
+        "title": "巴黎市開放資料，ADRESSE 地址資料說明",
+        "url": "https://opendata.paris.fr/api/explore/v2.0/catalog/datasets/adresse_paris/attachments/parisdata_adresse_pdf",
+        "note": "後綴欄位與地籍地址點的用途及位置限制。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
