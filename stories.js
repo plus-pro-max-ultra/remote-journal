@@ -6793,5 +6793,85 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "074-canned-food-sterility",
+    "num": "074",
+    "date": "2026-12-31",
+    "title": "罐頭為什麼不必加防腐劑也能放好幾年？",
+    "subtitle": "商業殺菌不是把食物變成無菌，而是殺到剩下的微生物在室溫下長不起來，再靠密封把外面的擋住。要多熱、多久，取決於食物有多酸。",
+    "category": "科學",
+    "tags": [
+      "罐頭",
+      "食品安全",
+      "肉毒桿菌"
+    ],
+    "minutes": 8,
+    "related": [],
+    "intro": "年末整理儲藏櫃，翻出一罐印著兩年前日期的玉米罐頭。多數人順手丟掉，理由只有一個：過期了。不過罐底那排日期說的是品質，不是安全；真正決定這罐玉米還能不能吃的是更早的一步，它在工廠裡被加熱到什麼程度、封口有沒有守住。",
+    "body": "<p>年末整理儲藏櫃，翻出一罐印著兩年前日期的玉米罐頭。多數人順手丟掉，理由只有一個：過期了。不過罐底那排日期說的是品質，不是安全；真正決定這罐玉米還能不能吃的是更早的一步，它在工廠裡被加熱到什麼程度、封口有沒有守住。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/074-canned-food-shelf.jpg\" width=\"960\" height=\"720\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"超市貨架上整排同款罐頭分成數層陳列，層架前緣夾著標價牌\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">超市貨架上同款罐頭排成一列列。同一批產品共用一套殺菌排程，罐身的批號讓廠商能追回其中任何一罐。ProjectManhattan 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Canned_food.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Canned food</a>，<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 3.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<h2>一、罐頭裡的環境，剛好適合某一種細菌</h2>\n<p>微生物要生長，需要水、養分和合適的溫度，多數還需要氧氣。罐頭把水和養分留在容器裡，卻在排氣與殺菌的過程把氧氣趕走，再把罐口封死。對一般腐敗菌來說，這個環境並不理想；對肉毒桿菌（Clostridium botulinum）來說，卻是它等待的條件。這種菌的孢子本來就普遍存在於土壤和新鮮食物表面，在有空氣時不長，進了無氧的罐子才會萌發。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>麻煩的是孢子。肉毒桿菌產生的毒素不難破壞，孢子卻能撐過沸水；只要罐內還有少數孢子存活，常溫下就可能萌發並產生毒素。罐頭製程的起點因此不是把食物煮熟，而是把最難殺、後果最嚴重的那一種微生物當成假想敵，設計一套足以對付它的加熱程序。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>換句話說，罐頭能久放，靠的不是添加物把細菌壓住，而是加熱把菌數降到極低，再靠密封不讓外面的菌進來。市售罐頭裡當然還有糖、鹽或品質改良劑，但它們管的是味道、色澤與口感，不是那條安全線。</p>\n<h2>二、殺到長不起來，而不是殺到零</h2>\n<p>加熱殺菌有一組固定的語言。D 值指在同一個溫度下，把菌數降到原本十分之一所需的時間；z 值指讓 D 值變化十倍的溫度差。以肉毒桿菌為例，在 121.1 度時 D 值約 0.21 分鐘，z 值約 10 度。溫度每降 10 度，同樣的殺菌效果就要花上十倍時間。<sup><a href=\"#src-4\">[4]</a></sup></p>\n<p>實務上不會等到菌數歸零，因為在對數關係下那需要無限久。業界改用一個門檻：把菌數降到原來的兆分之一，也就是十二個數量級的減少，稱為 12D。以肉毒桿菌的 D 值計算，12D 約 2.5 分鐘；美國 FDA 要求低酸罐頭的最低殺菌值為 3 分鐘，比 12D 再嚴一點。<sup><a href=\"#src-4\">[4]</a></sup></p>\n<p>這個門檻有個名字，叫商業無菌。它的定義不是容器裡真的沒有微生物，而是沒有能在常溫運送與儲存條件下生長的微生物。定義跟著條件走：同一句「無菌」，換到必須冷藏的食品上就不成立。<sup><a href=\"#src-3\">[3]</a></sup></p>\n<h2>三、酸度把食物分成兩條製程</h2>\n<p>肉毒桿菌在酸中長不起來，所以酸度本身就是一道屏障。國際食品法典把 pH 4.6 當成分界：pH 高於 4.6、水活性高於 0.85 的食物算低酸，包括所有新鮮蔬菜、肉、魚與乳品；低於 4.6 的算酸性食物，水果與醃漬物多數落在這一邊。<sup><a href=\"#src-3\">[3]</a></sup></p>\n<p>分界決定製程。低酸食物必須在加壓設備裡殺菌，讓溫度達到 240 到 250 華氏度，大約 116 到 121 度，時間依食物種類、裝填方式與罐型，從 20 到 100 分鐘不等。同樣的低酸食物若只用沸水，要達到同等效果得煮上 7 到 11 小時，實務上不可行。<sup><a href=\"#src-2\">[2]</a></sup></p>\n<p>酸性食物就輕鬆得多，沸水 5 到 85 分鐘即可。但邊界上的食物要小心：番茄和無花果的 pH 有時略高於 4.6，罐裝時得加檸檬汁或檸檬酸，壓到 4.6 以下才算酸性食物。CDC 對家庭罐裝的建議很直接，低酸食物只能用壓力鍋。<sup><a href=\"#src-2\">[2]</a></sup><sup><a href=\"#src-7\">[7]</a></sup></p>\n<h2>四、殺完之後，靠罐子守住</h2>\n<p>加熱結束、開始冷卻時，罐內的蒸氣凝結，壓力下降，罐蓋被吸住，形成真空。這層密封是殺菌之後唯一的屏障：裡面的菌已被壓到長不起來，外面的菌被擋在罐外。真空一旦失效，前面那套加熱就白費了。<sup><a href=\"#src-5\">[5]</a></sup></p>\n<p>所以判斷一罐食物還能不能吃，罐身比日期更值得看。膨脹、凹陷、生鏽都是密封或罐體出過問題的訊號，官方建議直接丟棄。罐身側面那串字母和數字是生產批號，用來追蹤與回收，不是給消費者解讀的有效日期。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<p>即使密封完好，內容物還是會慢慢變。高酸罐頭的最佳品質大約維持 12 到 18 個月，低酸罐頭 2 到 5 年；維生素會流失，顏色和口感會變。這些變化影響的是風味與營養，不是安全。</p>\n<h2>五、日期寫的是品質，不是安全</h2>\n<p>在美國，聯邦法規只強制嬰兒配方奶粉標示使用期限，其餘食品的日期都由廠商自願標示。「Best if Used By」指的是風味與品質最佳的時間，不是安全線；過了日期、外觀正常、保存得當的食物，官方立場仍然可以吃。<sup><a href=\"#src-1\">[1]</a></sup></p>\n<p>真正的判斷靠感官與罐身。開罐後出現不正常的氣味、氣泡、混濁或黏膜，就不該吃。這裡有個陷阱：肉毒桿菌的毒素看不到、聞不到、也嚐不到，只要一小口就可能致命。看起來正常，不能當成安全的證據。<sup><a href=\"#src-7\">[7]</a></sup></p>\n<p>這條界線也用在食物捐贈上。超過日期但外觀完好的乾貨與罐頭可以捐、可以賣，罐身變形、滲漏或開罐異常的不行。日期管的是週轉與品質，不是替每一罐食物做安全檢查。</p>\n<h2>六、同一套算法，靠假設撐著</h2>\n<p>用減少幾個數量級的方式定義安全，不是食品業獨有。醫療器材的滅菌標準也用同一種語言：FDA 對標示無菌的器材建議無菌保證水準為百萬分之一，也就是滅菌後仍有一支活菌的機率不超過 10 的負六次方；只接觸完好皮膚的器材則放寬到千分之一。<sup><a href=\"#src-9\">[9]</a></sup></p>\n<p>兩邊的門檻不能互換，因為假設不同。罐頭的計算是以罐中心那個升溫最慢的冷點為準：食物越稠、塊越大、罐越大，熱就越慢到，所以同一份配方換了罐型，殺菌排程要重新建立，還要留下完整紀錄。器材的滅菌看的是表面與包裝，不是熱穿透。<sup><a href=\"#src-6\">[6]</a></sup></p>\n<p>這套規則也有失效的時候，而且多半發生在工廠之外。1990 到 2000 年間，美國共通報 160 起食因性肉毒桿菌事件、263 人發病；在阿拉斯加以外的各州，非商業食品佔了九成以上的事件，其中最常見的是家庭罐裝蔬菜。工廠有紀錄、有溫度計、有排程驗證，家裡的鍋子通常只有食譜。規則還比解釋早了一步：1810 年阿佩爾（Nicolas Appert）因加熱密封的保存法獲獎時，還沒有人知道微生物的存在。<sup><a href=\"#src-8\">[8]</a></sup><sup><a href=\"#src-10\">[10]</a></sup></p>",
+    "sections": [
+      "一、罐頭裡的環境，剛好適合某一種細菌",
+      "二、殺到長不起來，而不是殺到零",
+      "三、酸度把食物分成兩條製程",
+      "四、殺完之後，靠罐子守住",
+      "五、日期寫的是品質，不是安全",
+      "六、同一套算法，靠假設撐著"
+    ],
+    "reflection": "家裡的櫃子如果也有一罐放了很久的罐頭，你會先看哪一件事：印在上面的日期、罐身有沒有變形，還是它當初是怎麼被殺菌的？如果一個食物銀行要訂一條規則，決定哪些罐頭可以收，這三件事你會怎麼排序，理由是什麼？",
+    "sources": [
+      {
+        "title": "Food Product Dating，美國農業部食品安全檢驗局（FSIS）",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+        "note": "除嬰兒配方外，聯邦法規不要求標日期；日期指品質而非安全；罐碼為批號；高酸罐頭最佳品質 12–18 個月、低酸 2–5 年；變形、生鏽、膨脹的罐頭應丟棄。"
+      },
+      {
+        "title": "Principles of Home Canning，美國國家家庭食品保存中心（USDA Complete Guide to Home Canning 2015 第一章）",
+        "url": "https://nchfp.uga.edu/papers/guide/GUIDE01%5FHomeCan%5Frev0715.pdf",
+        "note": "肉毒桿菌孢子普遍存在於新鮮食物表面、只在無氧環境生長；pH 4.6 分界；低酸食物需 240–250°F 加壓 20–100 分鐘，沸水需 7–11 小時；酸性食物沸水 5–85 分鐘；番茄與無花果需酸化。"
+      },
+      {
+        "title": "Code of Hygienic Practice for Low and Acidified Low Acid Canned Foods（CAC/RCP 23-1979），國際食品法典",
+        "url": "https://www.fao.org/input/download/standards/24/CXP_023e.pdf",
+        "note": "2.9 商業無菌的定義（在常溫運送與儲存條件下無可生長的微生物）、2.19 低酸食物（pH 大於 4.6 且水活性大於 0.85）、2.23 殺菌排程。"
+      },
+      {
+        "title": "Principles of Thermal Processing of Packaged Foods，Virginia Tech（開放教科書）",
+        "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/096c9095-c68f-4d99-89d6-69bb4ab932fe/content",
+        "note": "D 值與 z 值的定義；肉毒桿菌於 121.1°C 的 D 值 0.21 分鐘、z 值 10°C；12D 為 2.52 分鐘；FDA 要求最低 F0 3 分鐘；冷點與 F0 的積分算法。"
+      },
+      {
+        "title": "Canning Clarified，Institute of Food Technologists",
+        "url": "https://www.ift.org/food-technology-magazine/canning-clarified",
+        "note": "商業殺菌的流程：裝填、密封、殺菌釜加熱、冷卻；蒸氣凝結造成真空；pH 4.6 與水活性 0.85 對肉毒桿菌的意義；低酸食物需加壓殺菌。"
+      },
+      {
+        "title": "21 CFR 113.83，Establishing scheduled processes，美國聯邦法規",
+        "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-113/subpart-E/section-113.83",
+        "note": "殺菌排程須由合格人員依熱致死時間資料與熱穿透計算建立；季節、品種、罐型等變異與關鍵因子須納入；紀錄須永久保存。"
+      },
+      {
+        "title": "Botulism Prevention，美國疾病管制與預防中心（CDC，2026-12-18 審閱）",
+        "url": "https://www.cdc.gov/botulism/prevention/",
+        "note": "低酸食物只能用壓力罐裝；毒素看不到、聞不到、嚐不到；開罐後需冷藏；不確定是否安全就丟棄。"
+      },
+      {
+        "title": "Foodborne Botulism in the United States, 1990–2000，Emerging Infectious Diseases（CDC）",
+        "url": "https://wwwnc.cdc.gov/eid/article/10/9/03-0745_article",
+        "note": "160 起事件、263 例；阿拉斯加以外各州非商業食品佔 91% 事件，家庭罐裝蔬菜佔 44%；餐廳馬鈴薯錫箔與商業起司醬案例。"
+      },
+      {
+        "title": "Submission and Review of Sterility Information in Premarket Notification (510(k)) Submissions for Devices Labeled as Sterile，美國 FDA 指引",
+        "url": "https://www.fda.gov/media/95770/download",
+        "note": "標示無菌的器材建議無菌保證水準（SAL）10^-6；僅接觸完好皮膚者建議 10^-3。"
+      },
+      {
+        "title": "The Father of Canning Knew His Process Worked, But Not Why It Worked，Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/",
+        "note": "阿佩爾經 14 年試驗發展加熱密封保存法，1810 年獲獎並出版；當時尚無微生物與腐敗關係的解釋；Durand 於 1810 年取得錫罐專利。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
