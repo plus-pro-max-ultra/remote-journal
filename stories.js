@@ -6727,7 +6727,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-29"
   },
   {
     "id": "073-paris-street-numbers",
