@@ -6873,5 +6873,50 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "075-marathon-course-measurement",
+    "num": "075",
+    "date": "2027-01-01",
+    "title": "為什麼馬拉松的 42.195 公里，要用腳踏車量？",
+    "subtitle": "賽道不能用 GPS 或汽車里程表認定。量測員先量一條校準路線，再用裝了計數器的腳踏車騎過賽道，最後還要多留千分之一。",
+    "category": "科學",
+    "tags": [
+      "馬拉松",
+      "量測",
+      "賽道認證"
+    ],
+    "minutes": 8,
+    "related": [],
+    "intro": "跑完一場馬拉松，手錶常顯示四十二公里半，官方距離卻是四十二點一九五公里。多出來的幾百公尺不是幻覺，也不是賽道偷工減料：手錶記的是你實際跑過的每一段曲折，賽道量的是另一條線。兩個數字不同，因為它們回答的問題不同。",
+    "body": "<p>跑完一場馬拉松，手錶常顯示四十二公里半，官方距離卻是四十二點一九五公里。多出來的幾百公尺不是幻覺，也不是賽道偷工減料：<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">手錶記的是你實際跑過的每一段曲折</a>，賽道量的是另一條線。兩個數字不同，因為它們回答的問題不同。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/075-nyc-marathon.jpg\" width=\"960\" height=\"540\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"馬拉松選手在紐約布魯克林第四大道上成群奔跑，路旁有觀眾與護欄\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">紐約馬拉松的選手跑在布魯克林第四大道上。選手實際跑的路線與量測員量出的最短線不完全相同，兩者的差距就是手錶與官方距離的來源。Steven Pisano 攝，<a href=\"https://commons.wikimedia.org/wiki/File:NYC_Marathon_2019_(49010934092).jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：NYC Marathon 2019</a>，<a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<h2>一、先問要量哪一條線</h2>\n<p>規則寫得很清楚：賽道長度不得小於公布的距離，而且要<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">沿著選手可能走的最短路徑量</a>。整條馬路開放給選手時，量測員就沿著轉角切線騎；如果某個彎只准跑某一側，那條界線必須在量測前就定好，比賽當天也要照同一種方式擺出來。</p>\n<p>這一步比後面的器材更關鍵。路線沒定義清楚，後面的精度再高也沒有意義：選手實際跑的路和量測員量的路不是同一條，數字就只是紙上的。<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">主辦單位、警方與道路主管機關先談定路線</a>，量測才開始。</p>\n<p>也因此，「最短路徑」不是抄近路的意思。它是把每一處轉彎都收緊到選手能走的最內側，<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">讓量出來的長度成為下限</a>。賽道只要不短於這個數，就算合格。</p>\n<h2>二、為什麼不用 GPS 或汽車里程表</h2>\n<p>手機和手錶的 GPS 是靠取樣定位再連成線。在城市裡，<a href=\"https://rrtc.net/procedures_manual/PDF_version/2026/RRTC_Procedures_Manual_Version-2026-1-1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">訊號會被建築反射</a>，轉彎處的取樣點稀疏，跑在高架或樹下又容易漂移。這些誤差可能互相抵消，也可能整場都往同一邊偏。對一場要拿來認證的比賽，問題不是「大概多遠」，而是「能不能重現」。</p>\n<p>汽車里程表和地圖上的曲線也一樣。地圖量的是平面投影，輪子量的是實際走過的距離；兩者在坡度與彎道上不會一致。美國的認證程序<a href=\"https://rrtc.net/procedures_manual/PDF_version/2026/RRTC_Procedures_Manual_Version-2026-1-1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">直接把 GPS 裝置、汽車里程表與空照圖排除在認證量測之外</a>。</p>\n<p>被接受的方法反而樸素：校準過的腳踏車，<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">前輪裝一個機械計數器</a>。它不是靠衛星，而是數輪子轉了幾圈。同一個人在同一條路上再騎一次，會得到幾乎相同的數字，這種可重複性才是認證要的東西。</p>\n<h2>三、先量一條三百公尺的基準線</h2>\n<p>腳踏車不能直接騎上賽道就開始數。量測員要先找一段筆直、平坦、舖面完好、少有車輛的路，用鋼尺量出一條校準路線，<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">長度至少三百公尺，五百公尺更好</a>。鋼尺本身會熱脹冷縮，所以量完還要依溫度修正。</p>\n<p>這條基準線通常要量兩次，<a href=\"https://rrtc.net/procedures_manual/PDF_version/2026/RRTC_Procedures_Manual_Version-2026-1-1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">兩次的差距必須落在容許範圍內才算數</a>。少了這一步，後面所有數字都失去意義：賽道長度是「賽道上的圈數」除以「基準線上的圈數」再乘上基準線長度算出來的。</p>\n<p>基準線量好，才輪到腳踏車上場。量測員<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">在基準線上來回騎</a>，記下圈數，得到「每公尺幾圈」的比例；然後騎到賽道起點，開始真正的量測。這一步叫校準，整趟量測的準確度都由它決定。</p>\n<h2>四、計數器數的是輪子，不是距離</h2>\n<p>裝在前輪的計數器叫瓊斯計數器，以發明者命名。它不直接顯示公尺，只記錄輪子轉了幾圈又幾分之幾圈；<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">常見型號每一轉會跳二十三點六三六三格</a>。換算成距離，全靠前面那條基準線給的比例。</p>\n<p>輪子轉一圈的長度會變。<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">胎壓高低、騎乘者的體重</a>、路面的粗糙程度，都會讓輪胎壓扁一點或圓一點。這就是為什麼量測員在賽道上騎完之後，還要回到基準線再校準一次：前後兩次的比例如果差太多，整趟量測就得重來。</p>\n<p>溫度也參與其中。同一條基準線在冷天與熱天量出來的長度略有不同，<a href=\"https://rrtc.net/procedures_manual/PDF_version/2026/RRTC_Procedures_Manual_Version-2026-1-1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">鋼尺的修正與輪胎的變化要一起考慮</a>。這些細節聽起來繁瑣，但它們是「四十二點一九五」能被重複驗證的原因。</p>\n<h2>五、多留千分之一，是為了不讓賽道變短</h2>\n<p>量到剛好之後，還要再加一點。規則建議在布置賽道時內建「短賽道預防係數」，比例是千分之一，也就是<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">每一公里在量測時當作一千零一公尺</a>。這樣即使日後重測、路面改建或標線位移，賽道也不會被判定為短於標準。</p>\n<p>這個係數在國際規則裡是建議，在美國的規則裡則是硬性要求。美國田徑協會的規則<a href=\"https://www.usatf.org/resources/course-certification/certification-procedures/rules-and-regulations-relevant-to-the-rrtc\" target=\"_blank\" rel=\"noopener noreferrer\">把「最短路徑」與「千分之一的短賽道預防係數」列為絕對要求</a>，不論用哪一種方法量測都一樣；校準腳踏車法則是他們選出的最佳方法，而不是規則強制。</p>\n<p>馬拉松的<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">容許不確定度是百分之零點一</a>，換算下來約四十二公尺。這個數字同時是精度要求與安全邊際：量測誤差不得超過它，而預防係數讓賽道寧可長一點。兩個方向合起來，才保證選手不會在不知情的情況下少跑一段。</p>\n<h2>六、賽道在比賽當天仍可能變短</h2>\n<p>量測完成、發了認證，賽道還是會動。施工改道、路面重鋪、臨時護欄，都可能改變選手實際走的路線。<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">護欄往路中央擺</a>，通常只讓賽道稍微變長；但如果原本受限的彎道在比賽當天沒有照量測時的方式圍起來，選手就可能切過一個量測員沒有算進去的角。</p>\n<p>這也是為什麼破紀錄時，<a href=\"https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">裁判有權要求重新量測</a>。認證不是一次性的印章，而是一份可以重複檢查的紀錄：路線圖要畫到讓陌生人只靠地圖就能量出同一條線，校準數據與計算過程都要留著。</p>\n<p>換到別的領域，同樣的取捨也出現：有些量測標準把誤差平均分給兩側，有些只在會出事的那一側留餘裕。<a href=\"https://www.usatf.org/resources/course-certification/certification-procedures/rules-and-regulations-relevant-to-the-rrtc\" target=\"_blank\" rel=\"noopener noreferrer\">差別在於代價往哪一邊倒</a>。賽道短了，紀錄就作廢，主辦單位與量測員都很難解釋，所以規則選擇讓長度偏向「多一點」這一邊。</p>\n",
+    "sections": [
+      "一、先問要量哪一條線",
+      "二、為什麼不用 GPS 或汽車里程表",
+      "三、先量一條三百公尺的基準線",
+      "四、計數器數的是輪子，不是距離",
+      "五、多留千分之一，是為了不讓賽道變短",
+      "六、賽道在比賽當天仍可能變短"
+    ],
+    "reflection": "你跑過的路線，手錶顯示的距離和主辦單位公布的距離，哪一個比較接近賽道？如果你要替一場社區路跑量距離，你會先做哪一步，又會在哪裡留餘裕？",
+    "sources": [
+      {
+        "title": "The Measurement of Road Race Courses，AIMS／World Athletics（Dave Cundy、Hugh Jones）",
+        "url": "https://aims-worldrunning.org/measurement/MeasurementOfRoadRaceCourses.pdf",
+        "note": "賽道長度不得小於公布距離、沿最短路徑量、量測不確定度不超過 0.1%（馬拉松約 42 公尺）；短賽道預防係數 0.1%（每公里當 1001 公尺）；校準路線至少 300 公尺、鋼尺與溫度修正；瓊斯計數器每轉 260/11 格；前後兩次校準。"
+      },
+      {
+        "title": "Course Measurement and Certification Procedures Manual（2026 版），USA Track & Field 公路賽技術委員會（RRTC）",
+        "url": "https://rrtc.net/procedures_manual/PDF_version/2026/RRTC_Procedures_Manual_Version-2026-1-1.pdf",
+        "note": "校準路線的布置與鋼尺量測、溫度修正、兩次量測須在容許差內；校準腳踏車法為認證方法；GPS 裝置、汽車里程表、空照圖與電子測距不適合用於認證量測。"
+      },
+      {
+        "title": "Rules and Regulations Relevant to the RRTC，USA Track & Field",
+        "url": "https://www.usatf.org/resources/course-certification/certification-procedures/rules-and-regulations-relevant-to-the-rrtc",
+        "note": "最短路徑與千分之一短賽道預防係數寫入 USATF 規則，屬絕對要求；校準腳踏車法為 RRTC 選定的方法而非規則強制；紀錄查核可能要求重新量測。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
