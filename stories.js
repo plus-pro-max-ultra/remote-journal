@@ -6792,7 +6792,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2026-12-30"
   },
   {
     "id": "074-canned-food-sterility",
