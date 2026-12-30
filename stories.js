@@ -6833,12 +6833,12 @@ window.FARAWAY_STORIES = [
       {
         "title": "Code of Hygienic Practice for Low and Acidified Low Acid Canned Foods（CAC/RCP 23-1979），國際食品法典",
         "url": "https://www.fao.org/input/download/standards/24/CXP_023e.pdf",
-        "note": "2.9 商業無菌的定義（在常溫運送與儲存條件下無可生長的微生物）、2.19 低酸食物（pH 大於 4.6 且水活性大於 0.85）、2.23 殺菌排程。"
+        "note": "2.3 無菌充填與包裝的定義、2.5 罐頭食品的定義、2.9 商業無菌的定義（在常溫運送與儲存條件下無可生長的微生物）、2.19 低酸食物（pH 大於 4.6 且水活性大於 0.85）、2.23 殺菌排程。"
       },
       {
         "title": "Principles of Thermal Processing of Packaged Foods，Virginia Tech（開放教科書）",
         "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/096c9095-c68f-4d99-89d6-69bb4ab932fe/content",
-        "note": "D 值與 z 值的定義；肉毒桿菌於 121.1°C 的 D 值 0.21 分鐘、z 值 10°C；12D 為 2.52 分鐘；FDA 要求最低 F0 3 分鐘；冷點與 F0 的積分算法。"
+        "note": "D 值與 z 值的定義；肉毒桿菌於 121.1°C 的 D 值 0.21 分鐘、z 值 10°C；12D 為 2.52 分鐘；教材所稱的最低 F0 3 分鐘（法規本身要求逐項建立排程，見第 6 項）；冷點與 F0 的積分算法。"
       },
       {
         "title": "Canning Clarified，Institute of Food Technologists",
