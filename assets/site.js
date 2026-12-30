@@ -81,6 +81,35 @@
 
   // ---------------- home ----------------
   if (PAGE === "home") {
+    // Two random published issues on every load: never the same article twice,
+    // never the Today's Selection hero. Pool comes from the trimmed home-stories.js.
+    (function () {
+      var side = document.querySelector(".feature-side");
+      var pool = (window.FARAWAY_STORIES || []).filter(function (s) { return s && s.id && s.num; });
+      if (!side || pool.length < 3) return;
+      var heroLink = document.querySelector(".feature .card-link");
+      var heroId = heroLink ? (heroLink.getAttribute("href") || "").replace(/^\.\/articles\//, "").replace(/\/$/, "") : "";
+      var candidates = pool.filter(function (s) { return s.id !== heroId; });
+      if (candidates.length < 2) return;
+      for (var i = candidates.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = candidates[i]; candidates[i] = candidates[j]; candidates[j] = tmp;
+      }
+      var picks = candidates.slice(0, 2);
+      var slots = side.querySelectorAll(".mini-feature");
+      for (var k = 0; k < slots.length && k < picks.length; k++) {
+        var pick = picks[k];
+        var tag = (pick.tags && pick.tags[0]) || pick.category || "";
+        slots[k].innerHTML = '<div><div class="meta">' + pick.num + ' / ' + (pick.category || "") + '</div>' +
+          '<h3><a class="card-link" href="./articles/' + pick.id + '/">' + (pick.title || "") + '</a></h3>' +
+          '<p>' + (pick.minutes || "") + ' 分鐘 · ' + tag + '</p></div>' +
+          '<a class="text-btn" href="./articles/' + pick.id + '/" style="text-align:left;margin-top:14px">開始閱讀 ↗</a>';
+      }
+      side.setAttribute("data-random", picks.map(function (p) { return p.id; }).join(","));
+    })();
+  }
+
+  if (PAGE === "home") {
     var cards = $$(".article-card[data-id]");
     var grid = $("#articleGrid");
     var state = { filter: "all", q: "", savedOnly: false };

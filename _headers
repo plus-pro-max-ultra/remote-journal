@@ -13,6 +13,9 @@
 /stories.js
   Cache-Control: public, max-age=300
 
+/home-stories.js
+  Cache-Control: public, max-age=300
+
 /article-identifiers.json
   Cache-Control: public, max-age=300
 
