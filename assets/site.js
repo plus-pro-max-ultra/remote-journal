@@ -129,11 +129,14 @@
       var filtering = !isDefault();
       grid.classList.toggle("filtering", filtering);
       var shown = 0;
-      cards.forEach(function (c) {
+      cards.forEach(function (c, idx) {
         var ok = !filtering || matches(c);
         c.classList.toggle("filter-show", filtering && ok);
         if (!filtering) c.classList.remove("filter-show");
         if (filtering && ok) shown++;
+        // MM's 2026-12-31 pick: the default view stops at twelve cards and the
+        // 查看全部文章 button; searching or filtering still reaches the whole catalog.
+        c.style.display = (!filtering && idx >= 12) ? "none" : "";
       });
       var title = $("#archiveTitle");
       if (title) title.textContent = state.savedOnly ? "我的收藏" : (filtering ? "搜尋與篩選結果" : "最新文章");
@@ -176,6 +179,8 @@
       render();
       window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     });
+
+    render();
 
     // topic preview: recompute from today's date in the reader's timezone so a
     // stale build never shows yesterday's queue.
