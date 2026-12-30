@@ -7,8 +7,18 @@
 /
   Cache-Control: public, max-age=0, must-revalidate
 
-/assets/*
+# Images only. Cloudflare merges every matching rule instead of letting the last one win, so the
+# immutable rule must not cover a path that also needs revalidation.
+/assets/img/*
   Cache-Control: public, max-age=31536000, immutable
+
+# site.js and site.css are edited in place every release (alias map, layout rules), so they stay
+# on a short cache. They sit outside the /assets/img/* rule above.
+/assets/site.js
+  Cache-Control: public, max-age=300
+
+/assets/site.css
+  Cache-Control: public, max-age=300
 
 /stories.js
   Cache-Control: public, max-age=300
