@@ -6,7 +6,7 @@
   var ROOT = document.body.getAttribute("data-root") || "./";
 
   // Numbered identifiers retain existing bookmarks, favorites and notes.
-  var ARTICLE_ID_ALIASES = {"roads":"001-roads","median":"002-median","imperial":"003-imperial","stock":"004-stock","maps":"005-maps","submarine-cables":"006-submarine-cables","webb-l2":"007-webb-l2","smallpox":"008-smallpox","comet-windows":"009-comet-windows","daylight-saving-time":"010-daylight-saving-time","typhoon-names":"011-typhoon-names","power-frequency":"012-power-frequency","runway-numbers":"013-runway-numbers","escalator-stand-walk":"014-escalator-stand-walk","movie-popcorn":"015-movie-popcorn","survivorship-bias":"016-survivorship-bias","antibiotic-course":"017-antibiotic-course","seven-day-week":"018-seven-day-week","chauvet-dating":"019-chauvet-dating","river-personhood":"020-river-personhood","kilogram":"021-kilogram","check-digits":"022-check-digits","leap-seconds":"023-leap-seconds","humidity":"024-humidity","seed-banks":"025-seed-banks","grand-parc":"026-grand-parc","juror-research":"027-juror-research","boro":"028-boro","concert-applause":"029-concert-applause","chinampas":"030-chinampas","monobloc":"031-monobloc","silbo":"032-silbo","turf-houses":"033-turf-houses","haenyeo":"034-haenyeo","atkins":"035-atkins","dead-mail":"036-dead-mail","token-cost":"037-token-cost","strike-origins":"038-strike-origins","insect-light":"039-insect-light","picture-frames":"040-picture-frames","public-lending-right":"041-public-lending-right","tactile-paving":"042-tactile-paving","frigatebird-sleep":"043-frigatebird-sleep","community-cookbooks":"044-community-cookbooks","lloyds-coffeehouse":"045-lloyds-coffeehouse","vanilla":"046-vanilla","solar-sails":"047-solar-sails","foucault-pendulum":"048-foucault-pendulum","receipt-lottery":"049-receipt-lottery","rain-probability":"050-rain-probability","bridge-expansion-joint":"051-bridge-expansion-joint","body-temperature":"052-body-temperature","coin-edge":"053-coin-edge","granary-rat-guard":"054-granary-rat-guard","bubble-tea-emoji":"055-bubble-tea-emoji","double-line-notes":"058-double-line-notes","traffic-loop":"059-traffic-loop","aurora-forecast":"056-aurora-forecast","track-gauge":"057-track-gauge","banana-ripening":"060-banana-ripening","compulsory-voting":"061-compulsory-voting","v-formation-birds":"062-v-formation-birds","braille-six-dots":"063-braille-six-dots","greenwich-meridian":"064-greenwich-meridian","tempered-glass":"065-tempered-glass","halftone-printing":"066-halftone-printing","fish-ladders":"067-fish-ladders","finnish-maternity-package":"068-finnish-maternity-package","ship-load-lines":"069-ship-load-lines","piano-octave-stretch":"070-piano-octave-stretch","benthemplein-water-square":"071-benthemplein-water-square","wombat-cube-droppings":"072-wombat-cube-droppings","paris-street-numbers":"073-paris-street-numbers","canned-food-sterility":"074-canned-food-sterility","marathon-course-measurement":"075-marathon-course-measurement","hydrant-color-codes":"076-hydrant-color-codes"};
+  var ARTICLE_ID_ALIASES = {"roads":"001-roads","median":"002-median","imperial":"003-imperial","stock":"004-stock","maps":"005-maps","submarine-cables":"006-submarine-cables","webb-l2":"007-webb-l2","smallpox":"008-smallpox","comet-windows":"009-comet-windows","daylight-saving-time":"010-daylight-saving-time","typhoon-names":"011-typhoon-names","power-frequency":"012-power-frequency","runway-numbers":"013-runway-numbers","escalator-stand-walk":"014-escalator-stand-walk","movie-popcorn":"015-movie-popcorn","survivorship-bias":"016-survivorship-bias","antibiotic-course":"017-antibiotic-course","seven-day-week":"018-seven-day-week","chauvet-dating":"019-chauvet-dating","river-personhood":"020-river-personhood","kilogram":"021-kilogram","check-digits":"022-check-digits","leap-seconds":"023-leap-seconds","humidity":"024-humidity","seed-banks":"025-seed-banks","grand-parc":"026-grand-parc","juror-research":"027-juror-research","boro":"028-boro","concert-applause":"029-concert-applause","chinampas":"030-chinampas","monobloc":"031-monobloc","silbo":"032-silbo","turf-houses":"033-turf-houses","haenyeo":"034-haenyeo","atkins":"035-atkins","dead-mail":"036-dead-mail","token-cost":"037-token-cost","strike-origins":"038-strike-origins","insect-light":"039-insect-light","picture-frames":"040-picture-frames","public-lending-right":"041-public-lending-right","tactile-paving":"042-tactile-paving","frigatebird-sleep":"043-frigatebird-sleep","community-cookbooks":"044-community-cookbooks","lloyds-coffeehouse":"045-lloyds-coffeehouse","vanilla":"046-vanilla","solar-sails":"047-solar-sails","foucault-pendulum":"048-foucault-pendulum","receipt-lottery":"049-receipt-lottery","rain-probability":"050-rain-probability","bridge-expansion-joint":"051-bridge-expansion-joint","body-temperature":"052-body-temperature","coin-edge":"053-coin-edge","granary-rat-guard":"054-granary-rat-guard","bubble-tea-emoji":"055-bubble-tea-emoji","calcutta-icehouse":"050-calcutta-icehouse","aurora-forecast":"056-aurora-forecast","track-gauge":"057-track-gauge","double-line-notes":"058-double-line-notes","traffic-loop":"059-traffic-loop","banana-ripening":"060-banana-ripening","compulsory-voting":"061-compulsory-voting","v-formation-birds":"062-v-formation-birds","braille-six-dots":"063-braille-six-dots","greenwich-meridian":"064-greenwich-meridian","tempered-glass":"065-tempered-glass","halftone-printing":"066-halftone-printing","fish-ladders":"067-fish-ladders","finnish-maternity-package":"068-finnish-maternity-package","ship-load-lines":"069-ship-load-lines","piano-octave-stretch":"070-piano-octave-stretch","benthemplein-water-square":"071-benthemplein-water-square","wombat-cube-droppings":"072-wombat-cube-droppings","paris-street-numbers":"073-paris-street-numbers"};
   function currentId(id) { return ARTICLE_ID_ALIASES[id] || id; }
   try {
     var savedIds = JSON.parse(localStorage.getItem("faraway-saved") || "[]");
@@ -80,6 +80,35 @@
   setupSurprise();
 
   // ---------------- home ----------------
+  if (PAGE === "home") {
+    // Two random published issues on every load: never the same article twice,
+    // never the Today's Selection hero. Pool comes from the trimmed home-stories.js.
+    (function () {
+      var side = document.querySelector(".feature-side");
+      var pool = (window.FARAWAY_STORIES || []).filter(function (s) { return s && s.id && s.num; });
+      if (!side || pool.length < 3) return;
+      var heroLink = document.querySelector(".feature .card-link");
+      var heroId = heroLink ? (heroLink.getAttribute("href") || "").replace(/^\.\/articles\//, "").replace(/\/$/, "") : "";
+      var candidates = pool.filter(function (s) { return s.id !== heroId; });
+      if (candidates.length < 2) return;
+      for (var i = candidates.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = candidates[i]; candidates[i] = candidates[j]; candidates[j] = tmp;
+      }
+      var picks = candidates.slice(0, 2);
+      var slots = side.querySelectorAll(".mini-feature");
+      for (var k = 0; k < slots.length && k < picks.length; k++) {
+        var pick = picks[k];
+        var tag = (pick.tags && pick.tags[0]) || pick.category || "";
+        slots[k].innerHTML = '<div><div class="meta">' + pick.num + ' / ' + (pick.category || "") + '</div>' +
+          '<h3><a class="card-link" href="./articles/' + pick.id + '/">' + (pick.title || "") + '</a></h3>' +
+          '<p>' + (pick.minutes || "") + ' 分鐘 · ' + tag + '</p></div>' +
+          '<a class="text-btn" href="./articles/' + pick.id + '/" style="text-align:left;margin-top:14px">開始閱讀 ↗</a>';
+      }
+      side.setAttribute("data-random", picks.map(function (p) { return p.id; }).join(","));
+    })();
+  }
+
   if (PAGE === "home") {
     var cards = $$(".article-card[data-id]");
     var grid = $("#articleGrid");
@@ -158,6 +187,19 @@
       var box = $("#previewTopics");
       if (!box || !window.FARAWAY_TOPICS || !window.FARAWAY_STORIES) return;
       var today = taipeiTodayStr();
+      var schedule = box.closest("[data-confirmed-schedule]");
+      if (schedule) {
+        box.querySelectorAll("[data-scheduled-issue]").forEach(function(row) {
+          var issue = row.dataset.scheduledIssue;
+          var date = row.querySelector("time").dateTime;
+          if (date < today || window.FARAWAY_STORIES.some(function(story) { return story.num === issue; })) row.remove();
+        });
+        if (!box.children.length) {
+          box.closest(".topic-block").hidden = true;
+          schedule.querySelector(".section-head p").textContent = "目前沒有已排定、尚未刊出的期號。已刊出的文章請見文章索引。";
+        }
+        return;
+      }
       var dates = [];
       for (var i = 1; i <= 7; i++) dates.push(addDaysStr(today, i));
       var byDate = {};
@@ -165,7 +207,7 @@
       box.innerHTML = dates.map(function(d) {
         var t = byDate[d];
         var title = t ? esc(t.title) : "題目未選定";
-        if (t && t.href && /^\.\/articles\/[a-z0-9-]+\/$/.test(t.href)) title = '<a href="' + esc(t.href) + '">' + title + '</a>';
+        if (t && t.href && (/^\.\/articles\/[a-z0-9-]+\/$/.test(t.href) || /^https:\/\/plus-pro-max-ultra\.github\.io\/remote-journal\/articles\/[a-z0-9-]+\/$/.test(t.href))) title = '<a href="' + esc(t.href) + '">' + title + '</a>';
         var num = t && /^\d{3}-/.test(t.id) ? t.id.slice(0,3) : "待定";
         return '<div class="topic-row preview"><span class="topic-meta-line"><span class="topic-num">' + num + '</span><span class="topic-date">' + esc(d + "（" + weekdayZh(d) + "）") + '</span><span class="topic-cat">' + esc(t ? t.category : "待選題") + '</span></span><span class="topic-title">' + title + ' <span class="topic-badge">' + esc(t ? t.statusLabel : "尚未排定") + '</span></span></div>';
       }).join("");
