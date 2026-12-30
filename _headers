@@ -1,0 +1,26 @@
+# Cloudflare Pages headers. HTML and the small JSON/JS data files change often (MM edits articles
+# and every release rewrites stories.js), so they stay on revalidation. Versioned media under
+# /assets/ can be cached hard; image names carry the issue prefix and never change in place.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/stories.js
+  Cache-Control: public, max-age=300
+
+/article-identifiers.json
+  Cache-Control: public, max-age=300
+
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/feed.xml
+  Cache-Control: public, max-age=900
+
+/sitemap.xml
+  Cache-Control: public, max-age=900

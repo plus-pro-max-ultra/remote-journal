@@ -1,3 +1,5 @@
+> 歷史文件（2026-12-31 歸檔）：內容已過時，僅供追溯，不代表現行流程。現行流程見 /skills 與 zine RUNBOOK。
+
 #!/usr/bin/env python3
 """Validate published article JSON and build the static website output.
 

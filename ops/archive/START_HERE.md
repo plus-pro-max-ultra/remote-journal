@@ -1,3 +1,5 @@
+> 歷史文件（2026-12-31 歸檔）：內容已過時，僅供追溯，不代表現行流程。現行流程見 /skills 與 zine RUNBOOK。
+
 # 從這裡開始：讓遠方誌上線
 
 1. 在 GitHub 建立一個新的公開 repository（例如 `faraway-zine`），預設分支使用 `main`。
