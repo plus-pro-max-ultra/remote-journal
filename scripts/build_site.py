@@ -21,6 +21,7 @@ def main():
         assert 'reader-body' in page and 'class="sources"' in page,story['id']
         assert '品質控管' not in page,story['id']
         assert 'https://journal-for-far.pages.dev/articles/'+story['id']+'/' in page,story['id']
+        assert not re.search(r'</(?:p|h2|h3|figure|figcaption|li|ul|ol|div|section)><(?:p|h2|h3|figure|figcaption|li|ul|ol|div|section)\\b', page), 'one block per line: '+story['id']
     for filename in ['feed.xml','sitemap.xml']:
         assert '017-antibiotic-course' in (ROOT/filename).read_text()
         assert '018-seven-day-week' in (ROOT/filename).read_text()
