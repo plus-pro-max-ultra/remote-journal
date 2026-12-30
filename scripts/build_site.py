@@ -13,8 +13,9 @@ def main():
         assert (ROOT/'articles'/old/'index.html').is_file(),old
     stories_text=(ROOT/'stories.js').read_text()
     stories=json.loads(stories_text[stories_text.index('['):].strip().rstrip(';'))
-    assert len(stories)==73
-    assert len({story['id'] for story in stories})==73
+    nums=sorted(int(s['num']) for s in stories if s['num'].isdigit())
+    assert len({story['id'] for story in stories})==len(stories), 'duplicate story ids'
+    assert nums==list(range(1,len(nums)+1)), 'issue numbers must run 1..N without gaps'
     for story in stories:
         page=(ROOT/'articles'/story['id']/'index.html').read_text()
         assert 'reader-body' in page and 'class="sources"' in page,story['id']
@@ -39,6 +40,6 @@ def main():
     assert count == 1
     home.write_text(updated)
     (out/'.nojekyll').write_text('')
-    print('Direct-edit official001–073 validated and packaged.')
+    print(f'Direct-edit official001–{nums[-1]:03d} validated and packaged.')
     return 0
 if __name__=='__main__':raise SystemExit(main())
