@@ -45,6 +45,19 @@ def main():
         p=ROOT/name
         if p.is_dir():shutil.copytree(p,out/name)
         else:shutil.copy2(p,out/name)
+    # The browser uses only id (random reading fallback) and num (schedule).
+    # Keep the full editable catalog in source, not in the packaged asset.
+    browser_stories = []
+    for story in stories:
+        issue_id, issue_num = story['id'], story['num']
+        if not isinstance(issue_id, str) or not isinstance(issue_num, str):
+            raise ValueError('Expected string id and num in browser story index')
+        browser_stories.append({'id': issue_id, 'num': issue_num})
+    (out/'stories.js').write_text(
+        'window.FARAWAY_STORIES = '
+        + json.dumps(browser_stories, ensure_ascii=True, separators=(',', ':'))
+        + ';\n', encoding='utf-8'
+    )
     # Keep the displayed homepage total tied to the published catalog.
     # Derive this after copying, without changing article or layout files.
     archive = (out/'archive/index.html').read_text()

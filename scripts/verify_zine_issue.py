@@ -9,7 +9,9 @@ from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup as BS
 
-ap=argparse.ArgumentParser();ap.add_argument('root',type=Path);ap.add_argument('slug');ap.add_argument('edition',choices=['preview','official']);a=ap.parse_args();root=a.root.resolve();slug=a.slug
+ap=argparse.ArgumentParser();ap.add_argument('root',type=Path);ap.add_argument('slug');ap.add_argument('edition',choices=['preview','official'])
+ap.add_argument('--catalog-root',type=Path,help='Source checkout with the full story catalog, required for a compact official package')
+a=ap.parse_args();root=a.root.resolve();slug=a.slug
 
 def parse(p):return BS(p.read_text(),'html.parser')
 def read(css,doc):
@@ -19,7 +21,21 @@ def norm(text):return re.sub(r'\s+','',text)
 def plain(el):
  x=BS(str(el),'html.parser');[s.decompose() for s in x.select('sup')];return norm(x.get_text())
 
-page=root/'articles'/slug/'index.html';d=parse(page); sh=(root/'stories.js').read_text(); rows=json.loads(sh[sh.index('['):].strip().rstrip(';')); matches=[x for x in rows if x['id']==slug];assert len(matches)==1; e=matches[0]; num=e['num']; date=e['official_date'] if a.edition=='official' else e['date'];assert date
+def read_stories(directory):
+ sh=(directory/'stories.js').read_text(encoding='utf-8')
+ return json.loads(sh[sh.index('['):].strip().rstrip(';'))
+
+page=root/'articles'/slug/'index.html'; d=parse(page)
+rows=read_stories(root)
+if a.catalog_root:
+ if a.edition!='official': ap.error('--catalog-root is only for official packages')
+ catalog=read_stories(a.catalog_root)
+ if rows != [{'id':item['id'], 'num':item['num']} for item in catalog]:
+  raise SystemExit('Packaged story index differs from the source catalog projection')
+ rows=catalog
+elif rows and set(rows[0]) == {'id','num'}:
+ ap.error('Compact package requires --catalog-root with the matching source checkout')
+matches=[x for x in rows if x['id']==slug];assert len(matches)==1; e=matches[0]; num=e['num']; date=e['official_date'] if a.edition=='official' else e['date'];assert date
 assert d.html.get('lang')=='zh-Hant' and d.body.get('data-id')==slug
 assert read('.reader-head h1',d).get_text(strip=True)==e['title'];assert read('.reader-head .dek',d).get_text(strip=True)==e['subtitle'];assert str(e['minutes'])+' 分鐘閱讀' in read('.reader-head div.meta',d).get_text()
 assert read('.reader-head .eyebrow',d).get_text(strip=True)=='FIELD NOTES / '+num
