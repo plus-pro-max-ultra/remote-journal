@@ -6,10 +6,10 @@
 <meta name="robots" content="noindex,nofollow"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="#f4f0e8" name="theme-color"/>
 <title>為什麼光圈數字是 1.4、2、2.8，跳得這麼不整齊？ | 遠方誌</title>
-<meta content="那排數字量的不是洞有多大，而是洞佔焦距多少；每一格剛好差一倍，所以它們是根號二的連乘，取到小數第一位之後才顯得零亂。" name="description"/>
+<meta content="那排數字是焦距與開口的比值；光圈值每加一格，進光量剛好減半，所以它是根號二的連乘。鏡身上寫的是取短的慣用值，不是算出來的原數。" name="description"/>
 <meta content="遠方誌 | Journal for Far" property="og:site_name"/>
 <meta content="為什麼光圈數字是 1.4、2、2.8，跳得這麼不整齊？" property="og:title"/>
-<meta content="那排數字量的不是洞有多大，而是洞佔焦距多少；每一格剛好差一倍，所以它們是根號二的連乘，取到小數第一位之後才顯得零亂。" property="og:description"/>
+<meta content="那排數字是焦距與開口的比值；光圈值每加一格，進光量剛好減半，所以它是根號二的連乘。鏡身上寫的是取短的慣用值，不是算出來的原數。" property="og:description"/>
 <meta content="article" property="og:type"/>
 <meta content="https://journal-for-far.pages.dev/icon-512.png" property="og:image"/>
 <link href="../../manifest.webmanifest" rel="manifest"/>
@@ -32,7 +32,7 @@
 <div class="eyebrow">FIELD NOTES / 077</div>
 <div class="meta" style="margin-top:12px">數學與統計　·　2026-12-31 審閱預覽　·　8 分鐘閱讀</div>
 <h1>為什麼光圈數字是 1.4、2、2.8，跳得這麼不整齊？</h1>
-<p class="dek">那排數字量的不是洞有多大，而是洞佔焦距多少；每一格剛好差一倍，所以它們是根號二的連乘，取到小數第一位之後才顯得零亂。</p>
+<p class="dek">那排數字是焦距與開口的比值；光圈值每加一格，進光量剛好減半，所以它是根號二的連乘。鏡身上寫的是取短的慣用值，不是算出來的原數。</p>
 <div class="reader-meta"><span class="tag">光圈</span><span class="tag">鏡頭</span><span class="tag">標準化</span>
 <span class="meta">預定刊期 2027-01-03・發布前複核</span>
 </div>
@@ -48,9 +48,9 @@
 <p>用比值而不用直徑，是因為直徑沒辦法直接比較。200 毫米的鏡頭在 f/4 時，洞的直徑是 50 毫米；50 毫米的鏡頭在 f/4 時只有 12.5 毫米，兩者差四倍，<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">可是落在感光元件上的照度一樣</a>。把焦距除掉之後，剩下的就是「這個洞相對於焦距開多大」，所以同一個光圈值，換到任何焦距都指同一件事。</p>
 <p>這件事在換鏡頭時最有用。同一台相機、同一個場景，f/5.6 就是 f/5.6，不管裝的是廣角還是長焦。曝光表、閃光燈的出力、曝光補償都可以直接沿用，不必換一顆鏡頭就重算一次。</p>
 <h2>二、為什麼每一格剛好差一倍</h2>
-<p>洞的面積跟直徑的平方成正比。<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">直徑加倍，面積變四倍，進光量也變四倍</a>。攝影要的單位是「一格剛好一倍」，所以每一格的直徑不能加倍，只能乘上一個固定的數，讓面積剛好翻倍。</p>
-<p>那個數是根號二。<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">直徑乘上 1.414，就是往大光圈的方向走一格</a>。從 f/2 開始連乘：2 乘 1.414 是 2.83，所以下一格標 2.8；再乘一次是 4；再乘一次是 5.66，所以標 5.6。數字看起來跳得不整齊，因為它們是連乘的結果，不是等差數列。</p>
-<p>換個角度看就整齊了：把 1.4、2、2.8、4 依序平方，會得到 2、4、8、16，繼續往下是 32、64、128、256、512。光圈值的平方剛好是二的次方，而進光量跟光圈值的平方成反比，所以每一格的光量剛好差一倍。<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">同一張表上，f/2 的相對照度是 1，f/2.8 是二分之一，f/4 是四分之一</a>。1.4 不是四捨五入的意外，它是根號二寫到小數第一位。</p>
+<p>洞的面積跟直徑的平方成正比。<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">直徑加倍，面積變四倍，進光量也變四倍</a>，那是兩格，不是一格。攝影要的單位是「一格剛好一倍」，所以每一格的直徑不能加倍，只能乘上或除以根號二，讓面積剛好翻倍或減半。</p>
+<p>方向要分清楚：<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">往大光圈走一格，是把入口瞳孔的直徑乘上 1.414</a>，光圈值反而除以 1.414；往小光圈走一格，光圈值乘上 1.414，直徑除以 1.414，進光量少一半。鏡身上那排數字是光圈值，所以往右愈來愈大：f/2 乘 1.414 是 2.83，標成 2.8；再乘一次是 4；再乘一次是 5.66，標成 5.6。數字看起來跳得不整齊，因為它們是連乘的結果，不是等差數列。</p>
+<p>換個角度看就整齊了，只是要看計算值，不是鏡身上的標記：1.414、2、2.828、4 依序平方，會得到 2、4、8、16，繼續往下是 32、64、128、256、512。光圈值的平方剛好是二的次方，而進光量跟光圈值的平方成反比，所以每一格的光量剛好差一倍。<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">同一張表上，f/2 的相對照度是 1，f/2.8 是二分之一，f/4 是四分之一</a>。1.4 就是根號二寫到小數第一位；至於為什麼 5.657 標成 5.6、22.63 標成 22，那是取短的慣用寫法，下一節再說。</p>
 <h2>三、這串數字是標準化的結果</h2>
 <p>這串數字不是各家鏡頭廠自己發明的。<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">ISO 517 規定的標記序列</a>是 0.5、0.7、1、1.4、2、2.8、4、5.6、8、11、16、22、32、45、64、90、128。只要鏡頭上要標光圈，用的就是這串數字。</p>
 <p>標準也寫了算法：<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">整格的序列用二的 m/2 次方計算，m 是整數</a>。所以同一份標準的計算表上，精確值是 1.414、2.828、5.657、11.31、22.63、45.25；標在鏡身上的卻是 1.4、2.8、5.6、11、22、45。把兩張表並排看，會發現標記的數字一律比計算值小一點，沒有一個往上進位。</p>
