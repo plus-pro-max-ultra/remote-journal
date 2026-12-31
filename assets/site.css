@@ -123,3 +123,13 @@ figcaption,.story-fig figcaption{font-size:12px}
 }
 @media(min-width:761px){.filters{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}}
 @media(max-width:480px){body[data-page="home"] .brandeng{display:none}}
+
+/* Compact spacing only on the narrow homepage. Keep title and tap targets. */
+@media (max-width: 360px) {
+  body[data-page="home"] .topbar { padding-top: 10px; padding-bottom: 9px; row-gap: 5px; }
+  body[data-page="home"] .hero { padding-top: 15px; padding-bottom: 12px; }
+  body[data-page="home"] .hero + section > .section-head:first-child { margin-top: 20px; margin-bottom: 12px; gap: 12px; }
+  body[data-page="home"] #filters { margin-bottom: 14px; }
+  body[data-page="home"] .feature { padding: 21px; }
+  body[data-page="home"] .feature .read-link { margin-top: 15px; }
+}
