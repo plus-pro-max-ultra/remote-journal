@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head><meta content="ca-pub-8421067241348763" name="google-adsense-account"/>
+<meta charset="utf-8"/>
+<meta name="robots" content="noindex,nofollow"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#f4f0e8" name="theme-color"/>
+<title>為什麼光圈數字是 1.4、2、2.8，跳得這麼不整齊？ | 遠方誌</title>
+<meta content="那排數字量的不是洞有多大，而是洞佔焦距多少；每一格剛好差一倍，所以它們是根號二的連乘，取到小數第一位之後才顯得零亂。" name="description"/>
+<meta content="遠方誌 | Journal for Far" property="og:site_name"/>
+<meta content="為什麼光圈數字是 1.4、2、2.8，跳得這麼不整齊？" property="og:title"/>
+<meta content="那排數字量的不是洞有多大，而是洞佔焦距多少；每一格剛好差一倍，所以它們是根號二的連乘，取到小數第一位之後才顯得零亂。" property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://journal-for-far.pages.dev/icon-512.png" property="og:image"/>
+<link href="../../manifest.webmanifest" rel="manifest"/>
+<link href="../../favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../../favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../../icon-180.png" rel="apple-touch-icon"/>
+<link href="../../assets/site.css" rel="stylesheet"/>
+<link href="https://journal-for-far.pages.dev/feed.xml" rel="alternate" title="遠方誌 | Journal for Far RSS" type="application/rss+xml"/>
+<script>document.documentElement.classList.add('js')</script>
+<link href="https://plus-pro-max-ultra.github.io/remote-journal/articles/077-f-number-series/" rel="canonical"/><meta content="https://plus-pro-max-ultra.github.io/remote-journal/articles/077-f-number-series/" property="og:url"/></head>
+<body data-id="077-f-number-series" data-page="article" data-root="../../">
+<header class="topbar">
+<a aria-label="回到遠方誌首頁" class="brand" href="../../"><img alt="" class="brandmark" height="36" src="../../icon-192.png" width="36"/><span class="brandtext"><span class="brandname">遠方誌</span><span class="brandeng">Journal for Far</span></span></a>
+<nav class="top-actions"><a class="ghost" href="../../archive/"><span class="wide-only">文章</span>索引</a> <a class="ghost wide-only" href="../../about/">關於</a> <a class="solid" data-surprise="" href="../../archive/">帶我去遠方 ↗</a></nav>
+</header>
+<main class="reader visible" id="readerView">
+<a class="back" href="../../archive/">← 回到文章索引</a>
+<article id="readerArticle">
+<header class="reader-head">
+<div class="eyebrow">FIELD NOTES / 077</div>
+<div class="meta" style="margin-top:12px">數學與統計　·　2026-12-31 審閱預覽　·　8 分鐘閱讀</div>
+<h1>為什麼光圈數字是 1.4、2、2.8，跳得這麼不整齊？</h1>
+<p class="dek">那排數字量的不是洞有多大，而是洞佔焦距多少；每一格剛好差一倍，所以它們是根號二的連乘，取到小數第一位之後才顯得零亂。</p>
+<div class="reader-meta"><span class="tag">光圈</span><span class="tag">鏡頭</span><span class="tag">標準化</span>
+<span class="meta">預定刊期 2027-01-03・發布前複核</span>
+</div>
+<div class="reader-actions"><button class="ghost bookmark js-only" id="bookmarkBtn">＋ 收藏這篇</button><button class="ghost js-only" id="printBtn">列印 / 存成 PDF</button><button class="ghost js-only" id="copyLinkBtn">複製文章連結</button>
+</div></header>
+<div class="reader-body">
+<h2>一、數字說的不是開口多大，而是開口佔焦距多少</h2>
+<p>把鏡頭對著亮的地方看進去，會看到一個多邊形的洞。鏡身上那排數字說的就是這個洞有多大，但單位不是毫米，而是比值：<a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">光圈值等於焦距除以入口瞳孔的直徑</a>。一顆 50 毫米的鏡頭標 f/2，洞的直徑就是 25 毫米；同一個位置標 f/4，直徑剩 12.5 毫米。</p>
+<figure class="article-figure" style="max-width:660px;margin:2rem auto">
+<img src="../../assets/img/077-aperture.jpg" width="960" height="720" loading="lazy" style="display:block;width:100%;height:auto" alt="一顆 50 毫米 f/1.8 鏡頭的正面，鏡身刻著 1:1.8，六片光圈葉片圍出六邊形的開口"/>
+<figcaption style="font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem">一顆 50 毫米 f/1.8 的鏡頭。鏡身刻的 1:1.8 是標準寫法（1: 加上光圈值）；六片葉片在 f/2.8 時圍出的不是圓，而是六邊形。Petar Milošević 攝，<a href="https://commons.wikimedia.org/wiki/File:Olympus_Zuiko_OM_50_mm_lens.jpg" rel="noopener noreferrer" target="_blank">原照：Olympus Zuiko OM 50 mm lens</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>
+</figure>
+<p>用比值而不用直徑，是因為直徑沒辦法直接比較。200 毫米的鏡頭在 f/4 時，洞的直徑是 50 毫米；50 毫米的鏡頭在 f/4 時只有 12.5 毫米，兩者差四倍，<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">可是落在感光元件上的照度一樣</a>。把焦距除掉之後，剩下的就是「這個洞相對於焦距開多大」，所以同一個光圈值，換到任何焦距都指同一件事。</p>
+<p>這件事在換鏡頭時最有用。同一台相機、同一個場景，f/5.6 就是 f/5.6，不管裝的是廣角還是長焦。曝光表、閃光燈的出力、曝光補償都可以直接沿用，不必換一顆鏡頭就重算一次。</p>
+<h2>二、為什麼每一格剛好差一倍</h2>
+<p>洞的面積跟直徑的平方成正比。<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">直徑加倍，面積變四倍，進光量也變四倍</a>。攝影要的單位是「一格剛好一倍」，所以每一格的直徑不能加倍，只能乘上一個固定的數，讓面積剛好翻倍。</p>
+<p>那個數是根號二。<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">直徑乘上 1.414，就是往大光圈的方向走一格</a>。從 f/2 開始連乘：2 乘 1.414 是 2.83，所以下一格標 2.8；再乘一次是 4；再乘一次是 5.66，所以標 5.6。數字看起來跳得不整齊，因為它們是連乘的結果，不是等差數列。</p>
+<p>換個角度看就整齊了：把 1.4、2、2.8、4 依序平方，會得到 2、4、8、16，繼續往下是 32、64、128、256、512。光圈值的平方剛好是二的次方，而進光量跟光圈值的平方成反比，所以每一格的光量剛好差一倍。<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">同一張表上，f/2 的相對照度是 1，f/2.8 是二分之一，f/4 是四分之一</a>。1.4 不是四捨五入的意外，它是根號二寫到小數第一位。</p>
+<h2>三、這串數字是標準化的結果</h2>
+<p>這串數字不是各家鏡頭廠自己發明的。<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">ISO 517 規定的標記序列</a>是 0.5、0.7、1、1.4、2、2.8、4、5.6、8、11、16、22、32、45、64、90、128。只要鏡頭上要標光圈，用的就是這串數字。</p>
+<p>標準也寫了算法：<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">整格的序列用二的 m/2 次方計算，m 是整數</a>。所以同一份標準的計算表上，精確值是 1.414、2.828、5.657、11.31、22.63、45.25；標在鏡身上的卻是 1.4、2.8、5.6、11、22、45。把兩張表並排看，會發現標記的數字一律比計算值小一點，沒有一個往上進位。</p>
+<p>整格之間還能再切。<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">半格是乘上四次根號二，大約 1.19；三分之一格是乘上六次根號二，大約 1.12</a>。切了三分之一格之後，1.4 和 2 之間多出 1.6 和 1.8，2 和 2.8 之間多出 2.2 和 2.5，2.8 和 4 之間多出 3.2 和 3.5。鏡頭上那些看起來更奇怪的數字，大多是這樣切出來的。</p>
+<p>最大光圈是例外。<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">標準允許最大光圈不是標準數字，只要往後接回標準序列</a>，例如 1:1.9 的鏡頭可以標成 1.9、2.8、4、5.6；也有 1:0.95 這種完全在序列之外的鏡頭。它們不是亂標，是廠商把開口做到極限之後，從那個數字接回共通的尺。</p>
+<h2>四、標在鏡頭上的數字與實際的開口</h2>
+<p>標在鏡身上的數字是幾何的，而且量的位置不是那片葉子。<a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">入口瞳孔是光圈擋板從物方看過去的樣子</a>，由前方的鏡片形成，所以它的大小和位置都可能跟實際的開口不同。標準量的是這個像，而且只管對焦在無限遠的鏡頭；<a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">近距離對焦時，有效的光圈值會比刻在上面的更大</a>。</p>
+<p><a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">對著亮的地方看進鏡頭，看到的那個亮盤就是入口瞳孔</a>，直徑跟鏡身上刻的光圈值成反比。<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">把光圈一格格轉小，亮盤會愈來愈小，形狀也會跟著變</a>：葉片多的鏡頭，洞接近圓形；六片、七片的鏡頭，洞是多邊形。照片上那顆 50 毫米 f/1.8 的鏡頭有六片葉片，在 f/2.8 時圍出一個六邊形。</p>
+<p>標準還替這些數字定了誤差。<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">最大光圈量起來要落在真值的正負 5% 之內</a>；<a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">比 f/5.6 小的刻度容許 +12% 與 −11%</a>，f/5.6 以上的刻度容許 +19% 與 −16%，大約是三分之一格到半格。所以兩顆都標 f/8 的鏡頭，實際開口可以差半格。標在鏡身上的數字是規格，不是量測結果。</p>
+<h2>五、這個數字還能告訴你什麼</h2>
+<p>它順便告訴你景深。<a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">光圈愈小，景深愈大</a>，所以拍風景常用 f/8 到 f/11，拍人像用大光圈把背景推開。<a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">每一格把開口面積減半，進光量少一半，景深增加，但增加的幅度不是固定的一倍</a>；這也是景深沒辦法只靠一條公式背下來的原因。</p>
+<p>但光圈不是愈小愈好。<a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">縮光圈會減少像差的影響</a>，畫面會變得更利；可是縮到很小的時候，<a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">繞射開始介入</a>，細節反而糊掉。兩股力量在某個光圈值交叉，那裡通常是畫質最好的地方，而不是最小光圈。</p>
+<p>它不告訴你的是實際透光。<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">光穿過鏡片時，每一個面都會反射掉一點，玻璃本身也會吸收一點</a>；<a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">就算每面鍍膜把反射壓到 0.5% 以下，一顆有二十個面的鏡頭還是會損失將近一成</a>。同樣標 f/2 的兩顆鏡頭，實際到達感光元件的比例不會完全一樣。光圈值是幾何的尺，不是透光率的保證。</p>
+<h2>六、關掉自動，自己走一格</h2>
+<p>想自己驗一次，需要一台可以手動選光圈的相機。多數手機的光圈是固定的，專業模式通常只能動快門與 ISO；如果你的裝置不能選光圈，這個練習就換一台相機來做。把相機架好，快門與 ISO 固定不動，先拍 f/2，再拍 f/2.8，再拍 f/4。</p>
+<p>三張的亮度會一格比一格暗，f/4 那張的進光量只有 f/2 的四分之一。把三張並排，你會看到「一格」在畫面上到底是什麼：不是數字變大，是光真的少了一半，再少一半。</p>
+<p>然後把 f/4 那張的快門放慢兩格，讓亮度回到跟 f/2 一樣，再比背景。亮度補回來之後，差別只剩景深：f/2 的背景散得比較開，f/4 的背景還認得出輪廓。那串不整齊的數字做的事就是這個：它把「亮」與「糊」放進同一個刻度裡，讓你一次只動一格。下次轉光圈環，看到 1.4、2、2.8，可以想成 2、4、8，一組被開過平方的二的次方。</p>
+</div>
+<section class="sources">
+<details class="srcblk">
+<summary><span>查證資料來源</span><span class="src-count">4 項</span></summary>
+<p class="src-note">國際標準組織的光圈標記標準、兩份光學參考資料，以及蔡司的技術文章。</p>
+<ol>
+<li id="src-1">
+<p><a href="https://cdn.standards.iteh.ai/samples/50089/796cb13d68a648b386176d3fe20c1323/ISO-517-2008.pdf" rel="noopener noreferrer" target="_blank">ISO 517:2008《Photography — Apertures and related properties pertaining to photographic lenses》標準樣本（iTeh 公開樣本） ↗</a></p>
+<p>支持內容：標記序列 0.5 至 128；整格序列以 2 的 m/2 次方計算（m 為整數）；半格與三分之一格的倍率（四次根號二、六次根號二）與 Table 1 的精確值（1.414、2.828、11.31、22.63、45.25）；最大光圈可不必是標準值，之後接回標準序列；入口瞳孔的定義；量測容差（最大光圈 ±5%、小於 f/5.6 為 +12%／−11%、f/5.6 以上為 +19%／−16%）；標準只適用於對焦在無限遠的鏡頭。</p>
+</li>
+<li id="src-2">
+<p><a href="https://hyperphysics.gsu.edu/hbase/geoopt/stop.html" rel="noopener noreferrer" target="_blank">Stops, Pupils, and Apertures，HyperPhysics（Georgia State University） ↗</a></p>
+<p>支持內容：f 值為焦距除以孔徑；直徑加倍則進光量四倍；一格需把直徑乘上根號二（1.414）；鏡頭上常見的序列 f/2、2.8、4、5.6、8、11、16；光圈愈小景深愈大；快門與光圈的取捨。</p>
+</li>
+<li id="src-3">
+<p><a href="https://www.rp-photonics.com/f_number.html" rel="noopener noreferrer" target="_blank">F-number，RP Photonics Encyclopedia（Dr. Rüdiger Paschotta） ↗</a></p>
+<p>支持內容：f 值為焦距與入口瞳孔直徑之比；入口瞳孔是光圈擋板從物方看過去的像，前方有鏡片時可能與實際開口不同；每一格把開口面積減半，進光減半、景深增加（幅度並非固定兩倍）、像差影響減少；極小光圈時繞射介入；近距離對焦時工作光圈值變大。</p>
+</li>
+<li id="src-4">
+<p><a href="https://www.zeiss.com/content/dam/pno/downloads/photo-lenses/blog-lenspire/en_technical-articles/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/technical-article-about-the-irradiance-and-apertures-of-camera-lenses.pdf" rel="noopener noreferrer" target="_blank">About the irradiance and apertures of camera lenses（V. Blahnik，2014），ZEISS 技術文章 ↗</a></p>
+<p>支持內容：影像平面的照度隨光圈值平方變化，Fig. 17 的相對照度為 1、1/2、1/4；入口瞳孔是對著亮處看到的那個亮盤，直徑與刻在鏡身上的光圈值成反比，形狀隨葉片數變成多邊形；鏡片表面的反射與玻璃的吸收造成透光損失（每面反射低於 0.5% 時，二十面的鏡頭損失不到一成）；1927 年的 f/1.4 電影鏡頭。</p>
+</li>
+</ol>
+</details>
+<details class="srcblk">
+<summary>
+<span>延伸探討</span>
+<span class="src-count">
+</span>
+</summary>
+<div class="reflection">
+<div class="eyebrow">TAKE IT FURTHER</div>
+<h3>把故事帶回自己的思考</h3>
+<p>你的鏡頭上，最大光圈後面的第一格是標準值嗎？如果廠商把最大光圈做到 1.9，卻從 2.8 接回標準序列，這個選擇是替誰省事？如果要你設計一個新的刻度，你會讓它更好記，還是更好算？</p>
+<textarea id="reflectionNote" aria-label="閱讀筆記" placeholder="寫下你的想法、疑問，或之後想追查的線索……">
+</textarea>
+<div class="save-note">筆記會儲存在目前瀏覽器，不會上傳或同步到其他裝置。</div>
+</div>
+</details>
+</section>
+<section class="next-read">
+<div>
+<div class="meta">接著探索</div>
+<h4>隨機探索另一篇文章</h4>
+</div><a class="solid" data-surprise="" href="../../archive/">隨機讀一篇 ↗</a>
+</section>
+</article>
+</main>
+<footer>
+<div>遠方誌 · 一份讓好奇心有地方安放的閱讀刊物</div>
+<nav aria-label="網站導覽" class="foot-nav"><a href="../../">首頁</a><a href="../../archive/">文章索引</a><a href="../../about/">關於本刊</a><a href="../../privacy/">隱私權說明</a><a href="../../feed.xml">RSS 訂閱</a></nav>
+<div class="footnote-line">收藏與筆記只保存在目前瀏覽器，不會上傳或同步到其他裝置。</div>
+<div class="footnote-line">© 2026 遠方誌</div>
+</footer>
+<div aria-live="polite" class="toast" id="toast" role="status">
+</div>
+<script src="../../assets/site.js"></script>
+</body></html>
