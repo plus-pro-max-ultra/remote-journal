@@ -6932,7 +6932,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2027-01-01"
   },
   {
     "id": "076-hydrant-color-codes",
