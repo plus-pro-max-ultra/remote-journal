@@ -22,6 +22,13 @@ def main():
         assert '品質控管' not in page,story['id']
         assert 'https://journal-for-far.pages.dev/articles/'+story['id']+'/' in page,story['id']
         assert not re.search(r'</(?:p|h2|h3|figure|figcaption|li|ul|ol|div|section)><(?:p|h2|h3|figure|figcaption|li|ul|ol|div|section)\\b', page), 'one block per line: '+story['id']
+    # Reading time must be one value: the card and the article header are generated from the
+    # same field, so a mismatch means someone edited one side by hand.
+    for story in stories:
+        page=(ROOT/'articles'/story['id']/'index.html').read_text()
+        m=re.search(r'(\d+)\s*分鐘閱讀', page)
+        assert m, 'reading time missing: '+story['id']
+        assert int(m.group(1))==int(story['minutes']), (story['id'], story['minutes'], m.group(1))
     for filename in ['feed.xml','sitemap.xml']:
         assert '017-antibiotic-course' in (ROOT/filename).read_text()
         assert '018-seven-day-week' in (ROOT/filename).read_text()
