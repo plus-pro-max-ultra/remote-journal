@@ -6046,9 +6046,8 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": "2026-12-18"
-  }
-,
-{
+  },
+  {
     "id": "062-v-formation-birds",
     "num": "062",
     "date": "2026-12-19",
@@ -6056,59 +6055,59 @@ window.FARAWAY_STORIES = [
     "subtitle": "從翼尖留下的氣流，到短短幾秒就換位的隱䴉，隊形的證據比「大家輪流當領袖」更有意思。",
     "category": "自然與生命",
     "tags": [
-        "隱䴉",
-        "隊形飛行",
-        "空氣動力學",
-        "直接互惠"
+      "隱䴉",
+      "隊形飛行",
+      "空氣動力學",
+      "直接互惠"
     ],
     "minutes": 6,
     "related": [],
     "intro": "遠看是一個整齊的 V，近看卻是一連串微調：往後一點、往側邊一點，再改變拍翼的時間，幾秒後又換另一隻帶頭。說鳥排成 V 字能省力，大方向沒有錯；但「跟在後面」並不是一個固定的優惠位置。前鳥持續拍翅，身後留下的氣流也在變動，後鳥得把位置和動作一起配合。研究者因此不能只拍下一張漂亮隊形照。他們要量到每隻鳥在哪裡、翅膀何時拍動，還要分清楚：觀察到符合省力的行為，和直接量到省下多少能量，是不同層次的證據。",
     "body": "<p>遠看是一個整齊的 V，近看卻是一連串微調：往後一點、往側邊一點，再改變拍翼的時間，幾秒後又換另一隻帶頭。說鳥排成 V 字能省力，大方向沒有錯；但「跟在後面」並不是一個固定的優惠位置。前鳥持續拍翅，身後留下的氣流也在變動，後鳥得把位置和動作一起配合。研究者因此不能只拍下一張漂亮隊形照。他們要量到每隻鳥在哪裡、翅膀何時拍動，還要分清楚：觀察到符合省力的行為，和直接量到省下多少能量，是不同層次的證據。</p>\n<figure class=\"article-figure\" style=\"max-width:720px;margin:2rem auto\"><img alt=\"哥斯大黎加太平洋岸邊，一群鵜鶘排成 V 字隊形飛過\" height=\"640\" loading=\"lazy\" src=\"../../assets/img/062-pelican-formation.jpg\" style=\"display:block;width:100%;height:auto\" width=\"960\"/><figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">2015 年 2 月 10 日，哥斯大黎加太平洋岸，成群鵜鶘以 V 字隊形飛行。攝影：Paul Harrison，<a href=\"https://commons.wikimedia.org/wiki/File:Pelican_Formation_in_Flight.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">Wikimedia Commons</a>，<a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 4.0</a>。縮小，未裁切。</figcaption></figure>\n\n<h2>一、前鳥後面，不是每個地方都好飛</h2>\n<p>鳥翼產生升力時，也改變周圍氣流。在理論與研究的描述裡，前鳥側後方有可利用的上洗氣流，正後方則可能落在下洗區。後鳥若飛錯位置，並不是「有前鳥就自動省力」。V 字兩臂把後鳥安排在偏向一側的位置，正與這個空氣動力學預測相符<sup class=\"cite\"><a href=\"#src-1\">[1]</a></sup>。</p>\n<p>但真鳥會拍翼，留下的有利區域不是靜止的跑步機。前鳥每次上下拍動，都使後方流場隨時間改變。後鳥除了找對左右距離及前後距離，還可能需要讓自己的翼尖，在適當時刻通過前鳥留下的路徑。位置只是問題的一半，另一半是時機。</p>\n<h2>二、看見拍翼配合，才把隊形和機制接起來</h2>\n<p>Portugal 等人 2014 年發表於《Nature》的隱䴉（Geronticus eremita）研究，報告鳥在 V 字位置的相對位置，符合利用上洗氣流的理論預測，並呈現翼尖路徑的協調。當鳥飛在另一隻正後方時，拍翼關係又不相同，作者解釋這可能降低下洗氣流的不利影響<sup class=\"cite\"><a href=\"#src-1\">[1]</a> <a href=\"#src-2\">[2]</a></sup>。</p>\n<p>這裡的「同步」要小心：研究談的是空間上的相位與翼尖路徑，不是全隊像閱兵一樣同一秒一起抬翅。鳥之間有前後距離，氣流從前方傳到後方也要時間；把這段延遲漏掉，就失去了研究要辨認的配合。</p>\n<p>位置與拍翼關係把隊形連到氣流利用的機制；要進一步估計省下多少能量，還需要生理量測。</p>\n<h2>三、心跳、耗能和位置，量的是不同事情</h2>\n<p>2001 年《Nature》另一項研究在受訓白鵜鶘身上記錄心率，以此估計耗能，摘要報告隊形飛行確有節能優勢<sup class=\"cite\"><a href=\"#src-2\">[2]</a> <a href=\"#src-3\">[3]</a></sup>。這與隱䴉的定位及拍翼資料互補：前者更靠近生理負擔，後者則更靠近氣流利用的動作機制。</p>\n<p>心率用來估計耗能，其結果須連同物種、飛行條件與量測方式一起解讀。因此，「V 字隊形有省力機制」比「每一隻都能省固定百分之幾」有更扎實、也更有限定的支持。</p>\n<p>這個差異很實用。照片能告訴我們隊形存在，定位資料能檢查站位，拍翼資料能檢查配合，生理量測才能往能量代價前進。沒有哪一種單一畫面，可以一口氣證明整條因果鏈。</p>\n<h2>四、輪流帶頭，是長途接班還是幾秒一次？</h2>\n<p>2015 年 Voelkl 等人的《PNAS》研究，分析十四隻幼年隱䴉在人工引導遷徙中的一段約三十九公里飛行。鳥平均約三成二時間處於另一隻的尾流位置，但那不是一路保持整齊大 V：觀察到的隊形中，約六成是兩隻成對；一次跟飛的中位時間只有兩秒，最長四十一秒<sup class=\"cite\"><a href=\"#src-4\">[4]</a></sup>。</p>\n<p>作者發現，個體替別鳥領飛多久，和自己跟飛多久有相關；特定兩鳥之間的互相領飛時間也相關。這讓「只有前鳥付出，後鳥一直搭便車」的簡單圖像不夠用。隊伍可能由頻繁的小尺度換位，累積出彼此都有機會跟飛的結果<sup class=\"cite\"><a href=\"#src-4\">[4]</a> <a href=\"#src-5\">[5]</a></sup>。</p>\n<p>研究量到的位置、時間與關聯，讓研究者能進一步用模型比較換位的原因。要解釋這些行為，還須檢查疲倦、接近程度與其他可能。</p>\n<h2>五、研究者也問：會不會只是累了，或剛好靠得近？</h2>\n<p>原論文討論了領鳥疲倦後自然落後的可能，提出可檢查的預測：換位是否由前鳥減速開始、跟飛片段是否越飛越短、領飛時間是否和體力相關。這份資料沒有支持這些預測。作者也檢查親緣、同巢及地面社交關係，沒有把一切直接歸因於互相幫忙<sup class=\"cite\"><a href=\"#src-4\">[4]</a></sup>。</p>\n<p>對直接交換前後位置的模型比較更細：只按偏好選擇領鳥，預測的交換次數比觀察少；改用換位當下的空間距離來預測後，結果就更接近觀察值。這意味著誰剛好在旁邊，是換位的重要條件，不能把每次交換都解讀成精心挑選夥伴的回報<sup class=\"cite\"><a href=\"#src-4\">[4]</a> <a href=\"#src-6\">[6]</a></sup>。</p>\n<p>作者最後仍把結果視為支持直接互惠的證據，但明說單一觀察研究無法給出毫無疑義的證明，也未排除所有競爭解釋。這份保留也指出了下一步需要什麼：不同鳥群、不同飛行階段，以及更直接的生理量測<sup class=\"cite\"><a href=\"#src-4\">[4]</a> <a href=\"#src-6\">[6]</a></sup>。</p>\n<h2>六、不是所有群飛，都在解同一個問題</h2>\n<p>上述受訓大型鳥的隊形研究，處理的是這些飛行條件下的氣流利用與換位。椋鳥密集翻動的群舞，則有不同的群聚形狀與研究問題。導航、避免碰撞、維持群體，也可能同時影響相對位置。省力是一個有證據的機制，不是每種群聚形狀的萬用答案。</p>\n<p>下次看到 V 字，可以先看它是否真的維持同一個角度、誰在側後方，以及隊形多久改變一次。最值得注意的，往往不是像字母的輪廓，而是隊形裡持續變動的位置和時機。鳥群給我們的不是一條「團隊合作必成功」的寓言，而是一個怎樣把理論、行為與測量逐層接起來的例子。</p>",
     "sections": [
-        "一、前鳥後面，不是每個地方都好飛",
-        "二、看見拍翼配合，才把隊形和機制接起來",
-        "三、心跳、耗能和位置，量的是不同事情",
-        "四、輪流帶頭，是長途接班還是幾秒一次？",
-        "五、研究者也問：會不會只是累了，或剛好靠得近？",
-        "六、不是所有群飛，都在解同一個問題"
+      "一、前鳥後面，不是每個地方都好飛",
+      "二、看見拍翼配合，才把隊形和機制接起來",
+      "三、心跳、耗能和位置，量的是不同事情",
+      "四、輪流帶頭，是長途接班還是幾秒一次？",
+      "五、研究者也問：會不會只是累了，或剛好靠得近？",
+      "六、不是所有群飛，都在解同一個問題"
     ],
     "reflection": "想起一次你和別人輪流承擔比較累、比較不受注意的工作。你們是事先約好，還是在相處中慢慢換位？什麼讓你覺得彼此有在照顧對方，而不只是把付出算得一樣多？",
     "sources": [
-        {
-            "title": "Upwash exploitation and downwash avoidance by flap phasing in ibis formation flight（Nature，2014-01-15，Portugal 等）",
-            "url": "https://www.nature.com/articles/nature12939",
-            "note": "隱䴉在 V 字位置站在空氣動力學預測的最佳點；V 字位置拍翅同相以捕捉上洗流；正後方則反相以避開下洗流；結論：鳥能感知或預測同伴的尾流結構。"
-        },
-        {
-            "title": "Birds That Fly in a V Formation Use An Amazing Trick（National Geographic，2014-01-15，Ed Yong）",
-            "url": "https://www.nationalgeographic.com/science/article/birds-that-fly-in-a-v-formation-use-an-amazing-trick",
-            "note": "上洗流／下洗流的標準解釋；Weimerskirch 2001 鵜鶘心率研究（後位鳥心跳較慢、拍翅較少）；皇家獸醫學院微型記錄器與奧地利隱䴉野放計畫的測量方法。"
-        },
-        {
-            "title": "Energy saving in flight formation（Nature，2001，Weimerskirch 等）",
-            "url": "https://www.nature.com/articles/35099670",
-            "note": "白鵜鶘心率作耗能估計及隊形飛行優勢；不據此引用未讀全文中的百分比。"
-        },
-        {
-            "title": "Matching times of leading and following suggest cooperation through direct reciprocity during V-formation flight in ibis（PNAS，2015，Voelkl 等）",
-            "url": "https://www.pnas.org/doi/10.1073/pnas.1413589112",
-            "note": "十四隻幼年隱䴉、39 公里、跟飛時間、成對隊形、位置交換模型、替代解釋與觀察研究限制。"
-        },
-        {
-            "title": "Pairing and sharing in V formation flight（皇家獸醫學院，2015-02-03）",
-            "url": "https://www.rvc.ac.uk/research/research-centres-and-facilities/structure-and-motion/news/pairing-and-sharing-in-v-formation-flight",
-            "note": "後續研究觀察幼年隱䴉成對交換領飛與跟隨時間，支持互惠解釋；不外推所有鳥種。"
-        },
-        {
-            "title": "One good turn: birds swap energy-sapping lead role（University of Oxford，2015-02-03）",
-            "url": "https://phys.org/news/2015-02-good-birds-swap-energy-sapping-role.html",
-            "note": "領飛／跟飛配對與生理測量仍待進行；不與原論文視作兩個獨立試驗。"
-        }
+      {
+        "title": "Upwash exploitation and downwash avoidance by flap phasing in ibis formation flight（Nature，2014-01-15，Portugal 等）",
+        "url": "https://www.nature.com/articles/nature12939",
+        "note": "隱䴉在 V 字位置站在空氣動力學預測的最佳點；V 字位置拍翅同相以捕捉上洗流；正後方則反相以避開下洗流；結論：鳥能感知或預測同伴的尾流結構。"
+      },
+      {
+        "title": "Birds That Fly in a V Formation Use An Amazing Trick（National Geographic，2014-01-15，Ed Yong）",
+        "url": "https://www.nationalgeographic.com/science/article/birds-that-fly-in-a-v-formation-use-an-amazing-trick",
+        "note": "上洗流／下洗流的標準解釋；Weimerskirch 2001 鵜鶘心率研究（後位鳥心跳較慢、拍翅較少）；皇家獸醫學院微型記錄器與奧地利隱䴉野放計畫的測量方法。"
+      },
+      {
+        "title": "Energy saving in flight formation（Nature，2001，Weimerskirch 等）",
+        "url": "https://www.nature.com/articles/35099670",
+        "note": "白鵜鶘心率作耗能估計及隊形飛行優勢；不據此引用未讀全文中的百分比。"
+      },
+      {
+        "title": "Matching times of leading and following suggest cooperation through direct reciprocity during V-formation flight in ibis（PNAS，2015，Voelkl 等）",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.1413589112",
+        "note": "十四隻幼年隱䴉、39 公里、跟飛時間、成對隊形、位置交換模型、替代解釋與觀察研究限制。"
+      },
+      {
+        "title": "Pairing and sharing in V formation flight（皇家獸醫學院，2015-02-03）",
+        "url": "https://www.rvc.ac.uk/research/research-centres-and-facilities/structure-and-motion/news/pairing-and-sharing-in-v-formation-flight",
+        "note": "後續研究觀察幼年隱䴉成對交換領飛與跟隨時間，支持互惠解釋；不外推所有鳥種。"
+      },
+      {
+        "title": "One good turn: birds swap energy-sapping lead role（University of Oxford，2015-02-03）",
+        "url": "https://phys.org/news/2015-02-good-birds-swap-energy-sapping-role.html",
+        "note": "領飛／跟飛配對與生理測量仍待進行；不與原論文視作兩個獨立試驗。"
+      }
     ],
     "review_only": true,
     "official_date": "2026-12-19"
-},
+  },
   {
     "id": "063-braille-six-dots",
     "num": "063",
@@ -7044,7 +7043,7 @@ window.FARAWAY_STORIES = [
     "num": "078",
     "date": "2027-01-04",
     "title": "微波爐的門上滿是洞，微波為什麼不會漏出來？",
-    "subtitle": "門上那片金屬網，孔只有幾毫米，微波的波長卻有十二公分：差三個數量級，洞就等於不存在。真正需要照顧的是門邊那條縫，而它的設計比網子講究得多。",
+    "subtitle": "門上那片金屬網，孔只有幾毫米，微波的波長卻有十二公分：孔比波長小了幾十倍，波就穿不過去。真正需要照顧的是門邊那條縫，而它的設計比網子講究得多。",
     "category": "科學",
     "tags": [
       "微波爐",
@@ -7054,7 +7053,7 @@ window.FARAWAY_STORIES = [
     "minutes": 7,
     "related": [],
     "intro": "微波爐的門不是一塊玻璃，是一片打了洞的金屬。對著亮的地方看進去，你能看見裡面的轉盤，因為那片金屬上滿是孔；可是加熱的時候，微波卻沒有跟著從那些孔跑出來。同一個物件，對可見光像是窗戶，對微波像是一堵牆。",
-    "body": "<h2>一、門上那片網子，看得到裡面</h2>\n<p>微波爐的門不是一塊玻璃，是一片打了洞的金屬。對著亮的地方看進去，你能看見裡面的轉盤，因為那片金屬上滿是孔；可是加熱的時候，微波卻沒有跟著從那些孔跑出來。同一個物件，對可見光像是窗戶，對微波像是一堵牆。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/078-microwave-door.jpg\" width=\"960\" height=\"640\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"一台微波爐的正面，門上的窗是一片打了細孔的金屬網，隔著網子看得見裡面的食物\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">微波爐的門是一片刻滿細孔的金屬。你能看穿它，因為可見光的波長比孔小得多；十二公分長的微波穿不過去，因為孔比波長小得多。Harsha Goonewardana 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Daewoo_Microwave.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Daewoo Microwave</a>，<a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<p>先看微波有多大。<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">家用微波爐工作在 2,450 MHz，換算成波長大約十二公分</a>。十二公分比一張手掌張開還長，也就是說，微波不是什麼細小的粒子，而是一個相當大的波。</p>\n<p>波遇到金屬會被擋住。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">微波的三個特性裡，第一個就是被金屬反射</a>，這也是為什麼爐腔內壁、門板、甚至門框都是金屬：把波關在一個導電的盒子裡，讓它來回反射，最後被食物吸收。</p>\n<h2>二、洞小到看不見波，就等於沒有洞</h2>\n<p>關鍵不是「有沒有洞」，而是「洞比波長小多少」。<a href=\"https://van.physics.illinois.edu/ask/listing/12217\" rel=\"noopener noreferrer\" target=\"_blank\">一片薄薄的金屬網，只要孔是毫米級，就是有效的遮蔽</a>；十二公分的波遇到毫米級的孔，幾乎穿不過去。物理上的說法是「波導截止」：孔太小，波就沒有辦法在裡面成形、傳出去。</p>\n<p>同一片網對可見光卻是透明的。可見光的波長大約是 0.0005 毫米，比孔小了好幾個數量級，所以光可以穿過。<a href=\"https://van.physics.illinois.edu/ask/listing/12217\" rel=\"noopener noreferrer\" target=\"_blank\">微波爐的門有沒有那片玻璃，遮蔽效果並沒有差別</a>，玻璃只是防止湯汁噴濺。</p>\n<p>為什麼金屬能做到這件事？<a href=\"https://tmurphy.physics.ucsd.edu/phys8/lectures/14_microwave.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">金屬裡的電子可以自由移動，遇到電場就會立刻重新分布，把場抵銷掉</a>。網子只要孔夠小、金屬之間連得夠密，行為就接近一整片金屬；這也是電梯裡收不到訊號、汽車在雷雨中還能保護乘客的同一個道理。</p>\n<h2>三、門邊那條縫，比網子難處理</h2>\n<p>真正麻煩的地方不在那片網，而在門與爐身之間。門要能開，就必須留一道縫；<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">而一條細長的縫，正好是可以讓波漏出去的通道</a>。網子可以做到密不透波，門卻不可能做到完全貼合。</p>\n<p>所以門的邊緣不是靠膠條壓緊，而是做成一圈凹槽。<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">這圈凹槽的深度設計成四分之一波長，作用是把漏到縫裡的波反射回去、在槽裡互相抵銷</a>；工程上叫扼流槽，它不是擋住波，而是讓波在裡面走一圈之後自己消失。</p>\n<p>門一開，波就必須立刻停。<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">同一份設計裡，門的動作會帶動一個安全開關</a>，在門離開爐身之前就切斷微波；<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">法規另外要求兩套獨立的連鎖裝置，加上一套監控系統</a>，其中一套失效時仍然能停機。</p>\n<h2>四、法規管的是漏多少，不是不漏</h2>\n<p>標準寫得很具體。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">美國聯邦法規 21 CFR 1030.10 規定，在整台機器的使用壽命期間，距離爐面約五公分處測得的漏波不得超過每平方公分五毫瓦</a>。注意是「不得超過」，不是「零」。</p>\n<p>為什麼容許不是零？因為門會磨損、製造有公差、量測本身也有誤差。<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">這個上限遠低於已知會傷害人的量</a>，標準選的是一條有安全餘裕的線，而不是一條做不到的線。</p>\n<p>距離本身就是最好的衰減。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">在距離二十吋的地方，量到的值大約只有兩吋處的百分之一</a>；<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">這是平方反比定律的結果，距離拉遠，強度掉得很快</a>。站遠一點，比任何檢查都有效。</p>\n<p>這套制度從 1971 年開始。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">製造商必須自行認證產品符合標準，並在機身上標示</a>；也就是說，你在門邊看到的那張小標籤，是整台機器被納入管制體系的記號。</p>\n<h2>五、真正讓人受傷的通常不是漏波</h2>\n<p>統計上看，微波爐造成的傷害大多與微波無關。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">最常見的是熱容器、過熱的食物、爆開的液體造成的燙傷</a>；真正屬於輻射傷害的案例非常罕見，而且多半發生在密封處有明顯縫隙的情況下。</p>\n<p>換句話說，風險的判準是門的狀態。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">鉸鏈、卡榫、密封條受損，或門關不密、變形，就不該繼續使用</a>，要聯絡製造商處理。門是整台機器唯一會動的接縫，也是最需要被照顧的地方。</p>\n<p>另一個曾經的顧慮已經大致解決。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">早年擔心微波爐會干擾心律調節器，如今的心律調節器已設計成能遮蔽這類干擾</a>；有疑慮的人仍然可以問醫師，但這已經不是使用微波爐的主要風險。</p>\n<h2>六、自己怎麼看這台機器</h2>\n<p>檢查的順序很簡單：門關上時是否平貼、膠條上有沒有卡住的食物殘渣、鉸鏈有沒有鬆動。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">清潔爐腔、爐腔外緣與門時用清水與中性清潔劑就好，不要用鋼刷或研磨劑</a>，那些會把金屬表面磨出真正的細縫。</p>\n<p>有兩個常見的迷思可以放下。第一個是把關機的手機放進爐子裡、關上門再撥號，看它響不響：爐子沒開，裡面根本沒有微波可漏，手機收的是外面基地台的訊號，這個測試證明不了任何事。第二個是「門開著還在轉就是漏波」；<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">如果爐子在門打開時仍繼續運作，要立刻停止使用</a>，因為那代表連鎖已經失效。</p>\n<p>回頭看那片網子，它其實是一個用尺度做出來的開關：同樣是金屬，孔大到某個程度就變成窗，小到某個程度就變回牆。微波爐只是把這個尺度擺在你看得到的地方，讓你在加熱晚餐的時候，順便看見波長與孔徑之間的差距有多重要。</p>",
+    "body": "<h2>一、門上那片網子，看得到裡面</h2>\n<p>微波爐的門不是一塊玻璃，是一片打了洞的金屬。對著亮的地方看進去，你能看見裡面的轉盤，因為那片金屬上滿是孔；可是加熱的時候，微波卻沒有跟著從那些孔跑出來。同一個物件，對可見光像是窗戶，對微波像是一堵牆。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/078-microwave-door.jpg\" width=\"960\" height=\"640\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"一台微波爐的正面，門上的窗是一片打了細孔的金屬網，隔著網子看得見裡面的食物\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">微波爐的門是一片刻滿細孔的金屬。你能看穿它，因為可見光的波長比孔小得多；十二公分長的微波穿不過去，因為孔比波長小得多。Harsha Goonewardana 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Daewoo_Microwave.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Daewoo Microwave</a>，<a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<p>先看微波有多大。<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">家用微波爐工作在 2,450 MHz，換算成波長大約十二公分</a>。十二公分比一張手掌張開還長，也就是說，微波不是什麼細小的粒子，而是一個相當大的波。</p>\n<p>波遇到金屬會被擋住。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">微波的三個特性裡，第一個就是被金屬反射</a>，這也是為什麼爐腔內壁、門板、甚至門框都是金屬：把波關在一個導電的盒子裡，讓它來回反射，最後被食物吸收。</p>\n<h2>二、洞小到看不見波，就等於沒有洞</h2>\n<p>關鍵不是「有沒有洞」，而是「洞比波長小多少」。<a href=\"https://van.physics.illinois.edu/ask/listing/12217\" rel=\"noopener noreferrer\" target=\"_blank\">一片薄薄的金屬網，只要孔是毫米級，就是有效的遮蔽</a>；十二公分的波遇到毫米級的孔，幾乎穿不過去。物理上的說法是「波導截止」：孔太小，波就沒有辦法在裡面成形、傳出去。</p>\n<p>同一片網對可見光卻是透明的。可見光的波長大約是 0.0005 毫米，比孔小了好幾個數量級，所以光可以穿過。<a href=\"https://van.physics.illinois.edu/ask/listing/12217\" rel=\"noopener noreferrer\" target=\"_blank\">微波爐的門有沒有那片玻璃，遮蔽效果並沒有差別</a>，玻璃只是防止湯汁噴濺。</p>\n<p>為什麼金屬能做到這件事？<a href=\"https://tmurphy.physics.ucsd.edu/phys8/lectures/14_microwave.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">金屬裡的電子可以自由移動，遇到電場就會立刻重新分布，把場抵銷掉</a>。網子只要孔夠小、金屬之間連得夠密，行為就接近一整片金屬；這也是電梯裡收不到訊號、汽車在雷雨中還能保護乘客的同一個道理。</p>\n<h2>三、門邊那條縫，比網子難處理</h2>\n<p>真正麻煩的地方不在那片網，而在門與爐身之間。門要能開，就必須留一道縫；<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">而一條細長的縫，正好是可以讓波漏出去的通道</a>。網子可以做到密不透波，門卻不可能做到完全貼合。</p>\n<p>所以門的邊緣不是靠膠條壓緊，而是做成一圈凹槽。<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">這圈凹槽的深度設計成四分之一波長，作用是把漏到縫裡的波反射回去、在槽裡互相抵銷</a>；工程上叫扼流槽，它不是擋住波，而是讓波在裡面走一圈之後自己消失。</p>\n<p>門一開，波就必須立刻停。<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">同一份設計裡，門的動作會帶動一個安全開關</a>，在門離開爐身之前就切斷微波；<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">法規另外要求兩套獨立的連鎖裝置，加上一套監控系統</a>，其中一套失效時仍然能停機。</p>\n<h2>四、法規管的是漏多少，不是不漏</h2>\n<p>標準寫得很具體。<a href=\"https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1030/section-1030.10\" rel=\"noopener noreferrer\" target=\"_blank\">美國聯邦法規 21 CFR 1030.10 規定，距離爐面五公分以上的任何一點，漏波在售出前不得超過每平方公分一毫瓦，售出後不得超過每平方公分五毫瓦</a>。注意是「不得超過」，不是「零」。</p>\n<p>為什麼容許不是零？因為門會磨損、製造有公差、量測本身也有誤差。<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">這個上限遠低於已知會傷害人的量</a>，標準選的是一條有安全餘裕的線，而不是一條做不到的線。</p>\n<p>距離本身就是最好的衰減。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">在距離二十吋的地方，量到的值大約只有兩吋處的百分之一</a>；<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">這是平方反比定律的結果</a>。法規把量測點寫成「五公分以上」，也是同一個道理：同一個漏源，站得遠一點量到的數字就小一點。</p>\n<p>這套制度從 1971 年開始。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">製造商必須自行認證產品符合標準，並在機身上標示</a>；也就是說，你在門邊看到的那張小標籤，是整台機器被納入管制體系的記號。</p>\n<h2>五、真正讓人受傷的通常不是漏波</h2>\n<p>統計上看，微波爐造成的傷害大多與微波無關。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">最常見的是熱容器、過熱的食物、爆開的液體造成的燙傷</a>；真正屬於輻射傷害的案例非常罕見，而且多半發生在密封處有明顯縫隙的情況下。</p>\n<p>換句話說，風險的判準是門的狀態。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">鉸鏈、卡榫、密封條受損，或門關不密、變形，就不該繼續使用</a>，要聯絡製造商處理。門是整台機器唯一會動的接縫，也是最需要被照顧的地方。</p>\n<p>另一個曾經的顧慮已經大致解決。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">早年擔心微波爐會干擾心律調節器，如今的心律調節器已設計成能遮蔽這類干擾</a>；有疑慮的人仍然可以問醫師，但這已經不是使用微波爐的主要風險。</p>\n<h2>六、自己怎麼看這台機器</h2>\n<p>檢查的順序很簡單：門關上時是否平貼、膠條上有沒有卡住的食物殘渣、鉸鏈有沒有鬆動。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">清潔爐腔、爐腔外緣與門時用清水與中性清潔劑就好，不要用鋼刷或研磨劑</a>，那些會把金屬表面磨出真正的細縫。</p>\n<p>有兩個常見的迷思可以放下。第一個是把關機的手機放進爐子裡、關上門再撥號，看它響不響：爐子沒開，裡面根本沒有微波可漏，手機收的是外面基地台的訊號，這個測試證明不了任何事。第二個是「門開著還在轉就是漏波」；<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">如果爐子在門打開時仍繼續運作，要立刻停止使用</a>，因為那代表連鎖已經失效。</p>\n<p>回頭看那片網子，它其實是一個用尺度做出來的開關：同樣是金屬，孔大到某個程度就變成窗，小到某個程度就變回牆。微波爐只是把這個尺度擺在你看得到的地方，讓你在加熱晚餐的時候，順便看見波長與孔徑之間的差距有多重要。</p>",
     "sections": [
       "一、門上那片網子，看得到裡面",
       "二、洞小到看不見波，就等於沒有洞",
@@ -7066,9 +7065,14 @@ window.FARAWAY_STORIES = [
     "reflection": "你家微波爐的門關上時平不平、膠條上有沒有卡東西？如果一片金屬網就能擋住十二公分的波，那麼「遮蔽」這件事，你覺得靠的是材料，還是尺度？",
     "sources": [
       {
+        "title": "21 CFR 1030.10 — Performance standards for microwave ovens，美國電子法規彙編（eCFR）",
+        "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-J/part-1030/section-1030.10",
+        "note": "距爐面五公分以上任何一點的等效平面波功率密度：售出前不得超過每平方公分一毫瓦，售出後不得超過每平方公分五毫瓦；並要求至少兩套安全連鎖。"
+      },
+      {
         "title": "Microwave Ovens，美國食品藥物管理局（FDA）",
         "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation",
-        "note": "微波被金屬反射、可穿透玻璃紙張塑膠、被食物吸收；21 CFR 1030.10 規定終身漏波不得超過每平方公分五毫瓦（距爐面約兩吋）；二十吋處約為兩吋處的百分之一；兩套獨立連鎖加一套監控；1971 年起製造商須自行認證並標示；傷害多為燙傷而非輻射；門的鉸鏈、卡榫、密封條受損或門關不密時應停用；清潔方式與不可使用研磨劑；門開仍運轉時應立即停用；心律調節器的顧慮已大致解決。"
+        "note": "微波被金屬反射、可穿透玻璃紙張塑膠、被食物吸收；漏波上限的說明與兩吋、二十吋的量測距離；兩套獨立連鎖加一套監控；1971 年起製造商須自行認證並標示；傷害多為燙傷而非輻射；門的鉸鏈、卡榫、密封條受損或門關不密時應停用；清潔方式與不可使用研磨劑；門開仍運轉時應立即停用；心律調節器的顧慮已大致解決。"
       },
       {
         "title": "Microwave Ovens，HyperPhysics（Georgia State University）",
