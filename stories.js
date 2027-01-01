@@ -6919,5 +6919,75 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": false,
     "official_date": "2027-01-01"
+  },
+  {
+    "id": "076-hydrant-color-codes",
+    "num": "076",
+    "date": "2027-01-02",
+    "title": "為什麼消防栓的顏色不是隨便漆的？",
+    "subtitle": "桶身說這是誰的管網，帽蓋和出水口說這個栓子能出多少水：淺藍、綠、橙、紅對應四級流量，而且全部換算成 20 psi 殘壓下的數字。",
+    "category": "工程與基礎設施",
+    "tags": [
+      "消防栓",
+      "公共安全",
+      "流量分級"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "路邊的消防栓有時桶身是黃色、帽蓋是藍色，有時整支紅。多數人以為那是市容或地方習慣；其實顏色分成兩層：一層說這條管線屬於誰、送的是什麼水，另一層說這個栓子能出多少水。",
+    "body": "<p>路邊的消防栓有時桶身是黃色、帽蓋是藍色，有時整支紅。多數人以為那是市容或地方習慣；其實顏色分成兩層：<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">一層說這條管線屬於誰</a>、送的是什麼水，另一層說這個栓子能出多少水。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img alt=\"一支桶身漆成黃色、帽蓋漆成藍色的消防栓立在路邊，旁邊是草地與人行道\" height=\"636\" loading=\"lazy\" src=\"../../assets/img/076-hydrant.jpg\" style=\"display:block;width:100%;height:auto\" width=\"960\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">桶身黃色、帽蓋藍色的消防栓：兩個部位各自記錄不同的事。Kurt Bauschardt 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Blue_%26_Yellow_Hydrant_(5341094663).jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Blue &amp; Yellow Hydrant</a>，<a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY-SA 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<h2>一、桶身和帽蓋說的不是同一件事</h2>\n<p>先看桶身。依建議實務，公共管網的栓身用鉻黃色；私人系統的栓子漆成紅色，以便和公家管網區分；如果送的不是飲用水，則用紫色標示。<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">桶身回答的是</a>「這是誰的水」。不過整支紅本身不算證據：紅色可能代表私人系統，也可能只是地方選了單色塗裝，所有權與流量還是要回到當地的規定與紀錄。</p>\n<p>再看帽蓋和出水口。這兩個部位的顏色才是流量分級：<a href=\"https://blog.ansi.org/ansi/nfpa-291-2019-fire-hydrant-flow-testing-marking/\" rel=\"noopener noreferrer\" target=\"_blank\">淺藍代表每分鐘一千五百加侖以上</a>，綠色一千到一千四百九十九，橙色五百到九百九十九，紅色低於五百。同一支栓子上，兩個部位各自傳達不同訊息。</p>\n<p>顏色之所以長在金屬上，是因為使用它的時刻沒有查資料的餘裕。消防員在夜裡、在陌生轄區、在支援別的城市時，<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">看一眼就知道這支栓子值不值得接</a>，不必先連回資料庫。</p>\n<h2>二、所有數字都有一個共同條件</h2>\n<p><a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">分級表的數字都成立在殘壓二十 psi 之下</a>。殘壓是放水測試時出水口還留著的壓力，分級要回答的是「在管網還留著二十 psi 的條件下，這個地點能出多少水」。所以那個數字描述的是當地管網在那個條件下的供水能力，不是栓子本身的規格：同一支栓子接在不同的幹管上，級別就可能不一樣。</p>\n<p>這一步最容易做錯。有單位直接把實測流量拿去對顏色，<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">沒有換算回二十 psi 殘壓</a>；換算要用靜壓、出水口口徑與流量之間的關係推算，略過它，同一個系統裡就會出現漆錯級別的栓子。</p>\n<p>換句話說，顏色不是「這支栓子出水很快」的印象，<a href=\"https://utilitieskingston.com/web/html/HydrantRating\" rel=\"noopener noreferrer\" target=\"_blank\">而是一個被指定了條件的量測結果</a>。條件改了，顏色就該跟著改。</p>\n<h2>三、這是建議實務，不是全國法律</h2>\n<p>分級的來源是美國國家消防協會的建議實務 NFPA 291，內容是流量測試與栓的標記，<a href=\"https://www.nfpa.org/codes-and-standards/nfpa-291-standard-development/291\" rel=\"noopener noreferrer\" target=\"_blank\">現行版本是 2025 年版</a>。<a href=\"https://blog.ansi.org/ansi/nfpa-291-2019-fire-hydrant-flow-testing-marking/\" rel=\"noopener noreferrer\" target=\"_blank\">它的地位是推薦做法</a>，不是聯邦法規，也不是全國一致的強制要求：地方可以自訂顏色，也可以只要求同一個區域內保持一致。</p>\n<p>所以顏色在不同城市不一定通用。有的地方桶身用白色或銀色；也有自來水事業自創更高的等級，把每分鐘三千加侖以上另立一級，卻沿用同一種藍，只靠栓上的標記再分。跨區支援時，<a href=\"https://utilitieskingston.com/web/html/HydrantRating\" rel=\"noopener noreferrer\" target=\"_blank\">顏色是線索，不是保證</a>。</p>\n<p>同樣的建議也管私人栓子。廠區、校園、商場自己的管網若和市政管網相接，<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">靠紅色桶身區分</a>，救災的人才知道這支栓子的水源要向誰確認。</p>\n<h2>四、顏色會過期</h2>\n<p>管網改建、口徑變更、塗層褪色、被新漆蓋掉，都會讓顏色和實際流量脫節。建議實務因此同時要求定期測試：<a href=\"https://blog.ansi.org/ansi/nfpa-291-2019-fire-hydrant-flow-testing-marking/\" rel=\"noopener noreferrer\" target=\"_blank\">顏色是測試結果的記錄</a>，不是漆上去就完成的裝飾。</p>\n<p>這也解釋了為什麼同一個城市裡會看到不一致的顏色。不是每支栓子都在同一年測試，也不是每次測試之後都立刻重漆。<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">顏色反映的是上一次紀錄</a>，而不是今天的管網。</p>\n<p>因此看到顏色不一致時，比較合理的推論不是「這裡的人隨便」，而是「這個系統的維護紀錄可能不完整」。<a href=\"https://www.loslunasnm.gov/840/Fire-Hydrant-Color-Coding\" rel=\"noopener noreferrer\" target=\"_blank\">顏色是維護的副產品</a>。</p>\n<h2>五、換一個國家，這套語言就斷了</h2>\n<p>換一個國家，這套語言就斷了。英國的消防栓裝在地下，<a href=\"https://www.rbfrs.co.uk/your-safety/fire-hydrants/what-is-a-fire-hydrant/\" rel=\"noopener noreferrer\" target=\"_blank\">地面只留一塊漆成黃色的鐵蓋</a>，附近立一塊寫著 H 與兩個數字的黃色標示牌：上面的數字是幹管口徑，下面是到栓子的距離，顏色用在那塊牌上，不是拿來標流量。台灣的規定寫得更直接：<a href=\"https://law.moea.gov.tw/LawContent.aspx?id=FL026393\" rel=\"noopener noreferrer\" target=\"_blank\">地上式救火栓</a>露出地面的栓體漆紅色並標明「救火栓」，地下式的箱蓋漆黃色；設計放水量按單口每分鐘一立方公尺、雙口每分鐘兩立方公尺寫在標準裡，同樣不是靠顏色分級。</p>\n<p>這不是誰比較進步的問題。分級塗裝需要一套能定期測試、記錄與重漆的制度；沒有那套制度，顏色只會變成另一種誤導。採用與否，<a href=\"https://www.loslunasnm.gov/840/Fire-Hydrant-Color-Coding\" rel=\"noopener noreferrer\" target=\"_blank\">取決於維護能力，而不是美觀</a>。</p>\n<p>對居民來說，這套顏色幾乎沒有日常用途，卻在一個時刻變得重要：火災。消防員接上栓子之前，得先判斷這條管線能不能同時供應幾條水線；<a href=\"https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants\" rel=\"noopener noreferrer\" target=\"_blank\">顏色讓判斷從</a>「試了才知道」變成「先挑對的」。</p>\n<h2>六、把規格寫在物件上</h2>\n<p>這套做法有一個更大的名字：<a href=\"https://blog.ansi.org/ansi/nfpa-291-2019-fire-hydrant-flow-testing-marking/\" rel=\"noopener noreferrer\" target=\"_blank\">把規格寫在物件上，而不是寫在手冊裡</a>。電線的顏色、管線的標籤、按鈕的形狀，都靠同一種邏輯，讓人在壓力下不必翻表。</p>\n<p>但寫在物件上的規格有一個弱點：它會老。手冊可以改版，物件得有人重新漆、重新測。顏色之所以可信，不是因為顏色本身，而是因為<a href=\"https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_wp17303_paintingfirehydrants_f13807_v8.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">背後有人持續維護那個對應關係</a>。</p>\n<p>下次等紅燈時可以看一眼：桶身是什麼顏色，帽蓋又是什麼顏色。如果兩者不同，你看到的其實是一份被漆在金屬上的規格書，而它是否還準確，<a href=\"https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_wp17303_paintingfirehydrants_f13807_v8.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">取決於上一次有人來測試是什麼時候</a>。</p>",
+    "sections": [
+      "一、桶身和帽蓋說的不是同一件事",
+      "二、所有數字都有一個共同條件",
+      "三、這是建議實務，不是全國法律",
+      "四、顏色會過期",
+      "五、換一個國家，這套語言就斷了",
+      "六、把規格寫在物件上"
+    ],
+    "reflection": "下次經過街角的消防栓，你會先看哪一個部位？如果一個城市決定替所有栓子上色，你認為它應該先解決測試、記錄還是重漆的問題？",
+    "sources": [
+      {
+        "title": "Marking All Fire Hydrants，Municipal Technical Advisory Service（University of Tennessee）",
+        "url": "https://www.mtas.tennessee.edu/reference/marking-all-fire-hydrants",
+        "note": "NFPA 291 的用途；桶身顏色代表所有權與水源（公共鉻黃、私人紅、非飲用水紫）；帽蓋與出水口依流量分級（AA 1500 以上、A 1000–1499、B 500–999、C 低於 500 gpm，均在 20 psi 殘壓下）；未換算殘壓是最常見的錯誤。"
+      },
+      {
+        "title": "NFPA 291 標準發展頁，美國國家消防協會（NFPA）",
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-291-standard-development/291",
+        "note": "現行版本為 2025 年版（2024 年 12 月發布，取代 2022 年版）；本文件是建議實務，內容為流量測試與栓的標記，並非強制法規。"
+      },
+      {
+        "title": "NFPA 291-2019: Fire Hydrant Flow Testing and Marking，ANSI Blog",
+        "url": "https://blog.ansi.org/ansi/nfpa-291-2019-fire-hydrant-flow-testing-marking/",
+        "note": "2019 年版的標準全名與性質（建議實務）、四級流量與顏色對應（AA 淺藍）、桶身鉻黃與地方可採用其他顏色。"
+      },
+      {
+        "title": "Fire hydrant inspection and flow rating，Utilities Kingston",
+        "url": "https://utilitieskingston.com/web/html/HydrantRating",
+        "note": "分級表與顏色（AA+ 與 AA 同為藍色，AA+ 為每分鐘三千加侖以上的非標準級別）、公制對照、私人系統紅色、流量測試作業。"
+      },
+      {
+        "title": "Fire Hydrant Color-Coding，Village of Los Lunas, New Mexico",
+        "url": "https://www.loslunasnm.gov/840/Fire-Hydrant-Color-Coding",
+        "note": "地方採用 NFPA 配色時的說明：四級顏色、私人栓紅色、一致性比特定顏色更重要。"
+      },
+      {
+        "title": "The Proper Painting of Fire Hydrants，Mueller Co. 白皮書",
+        "url": "https://www.muellercompany.com/sites/muellercompany.com/files/uploads/media/mueller_wp17303_paintingfirehydrants_f13807_v8.pdf",
+        "note": "桶身、帽蓋與出水口各自傳達不同訊息；20 psi 殘壓下的流量分級；維護與重漆的實務。"
+      },
+      {
+        "title": "救火栓設置標準，經濟部（2003）",
+        "url": "https://law.moea.gov.tw/LawContent.aspx?id=FL026393",
+        "note": "地上式救火栓露出地面的栓體漆紅色並標明「救火栓」；地下式箱蓋漆黃色並標明字樣；設計放水量單口每分鐘一立方公尺、雙口每分鐘兩立方公尺。"
+      },
+      {
+        "title": "What is a Fire Hydrant?，Royal Berkshire Fire and Rescue Service",
+        "url": "https://www.rbfrs.co.uk/your-safety/fire-hydrants/what-is-a-fire-hydrant/",
+        "note": "英國的消防栓設於地下，地面為漆成黃色的鐵蓋並標示 FH；附近黃色標示牌寫 H 與兩個數字，分別代表幹管口徑與到栓子的距離。"
+      }
+    ],
+    "review_only": false,
+    "official_date": "2027-01-02"
   }
 ];
