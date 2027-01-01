@@ -7000,7 +7000,7 @@ window.FARAWAY_STORIES = [
       }
     ],
     "review_only": true,
-    "official_date": null
+    "official_date": "2027-01-02"
   },
   {
     "id": "077-f-number-series",
