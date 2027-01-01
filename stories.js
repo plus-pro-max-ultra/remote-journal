@@ -7038,5 +7038,60 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "078-microwave-door-mesh",
+    "num": "078",
+    "date": "2027-01-04",
+    "title": "微波爐的門上滿是洞，微波為什麼不會漏出來？",
+    "subtitle": "門上那片金屬網，孔只有幾毫米，微波的波長卻有十二公分：差三個數量級，洞就等於不存在。真正需要照顧的是門邊那條縫，而它的設計比網子講究得多。",
+    "category": "科學",
+    "tags": [
+      "微波爐",
+      "波長",
+      "電磁遮蔽"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "微波爐的門不是一塊玻璃，是一片打了洞的金屬。對著亮的地方看進去，你能看見裡面的轉盤，因為那片金屬上滿是孔；可是加熱的時候，微波卻沒有跟著從那些孔跑出來。同一個物件，對可見光像是窗戶，對微波像是一堵牆。",
+    "body": "<h2>一、門上那片網子，看得到裡面</h2>\n<p>微波爐的門不是一塊玻璃，是一片打了洞的金屬。對著亮的地方看進去，你能看見裡面的轉盤，因為那片金屬上滿是孔；可是加熱的時候，微波卻沒有跟著從那些孔跑出來。同一個物件，對可見光像是窗戶，對微波像是一堵牆。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/078-microwave-door.jpg\" width=\"960\" height=\"640\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"一台微波爐的正面，門上的窗是一片打了細孔的金屬網，隔著網子看得見裡面的食物\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">微波爐的門是一片刻滿細孔的金屬。你能看穿它，因為可見光的波長比孔小得多；十二公分長的微波穿不過去，因為孔比波長小得多。Harsha Goonewardana 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Daewoo_Microwave.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Daewoo Microwave</a>，<a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<p>先看微波有多大。<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">家用微波爐工作在 2,450 MHz，換算成波長大約十二公分</a>。十二公分比一張手掌張開還長，也就是說，微波不是什麼細小的粒子，而是一個相當大的波。</p>\n<p>波遇到金屬會被擋住。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">微波的三個特性裡，第一個就是被金屬反射</a>，這也是為什麼爐腔內壁、門板、甚至門框都是金屬：把波關在一個導電的盒子裡，讓它來回反射，最後被食物吸收。</p>\n<h2>二、洞小到看不見波，就等於沒有洞</h2>\n<p>關鍵不是「有沒有洞」，而是「洞比波長小多少」。<a href=\"https://van.physics.illinois.edu/ask/listing/12217\" rel=\"noopener noreferrer\" target=\"_blank\">一片薄薄的金屬網，只要孔是毫米級，就是有效的遮蔽</a>；十二公分的波遇到毫米級的孔，幾乎穿不過去。物理上的說法是「波導截止」：孔太小，波就沒有辦法在裡面成形、傳出去。</p>\n<p>同一片網對可見光卻是透明的。可見光的波長大約是 0.0005 毫米，比孔小了好幾個數量級，所以光可以穿過。<a href=\"https://van.physics.illinois.edu/ask/listing/12217\" rel=\"noopener noreferrer\" target=\"_blank\">微波爐的門有沒有那片玻璃，遮蔽效果並沒有差別</a>，玻璃只是防止湯汁噴濺。</p>\n<p>為什麼金屬能做到這件事？<a href=\"https://tmurphy.physics.ucsd.edu/phys8/lectures/14_microwave.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">金屬裡的電子可以自由移動，遇到電場就會立刻重新分布，把場抵銷掉</a>。網子只要孔夠小、金屬之間連得夠密，行為就接近一整片金屬；這也是電梯裡收不到訊號、汽車在雷雨中還能保護乘客的同一個道理。</p>\n<h2>三、門邊那條縫，比網子難處理</h2>\n<p>真正麻煩的地方不在那片網，而在門與爐身之間。門要能開，就必須留一道縫；<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">而一條細長的縫，正好是可以讓波漏出去的通道</a>。網子可以做到密不透波，門卻不可能做到完全貼合。</p>\n<p>所以門的邊緣不是靠膠條壓緊，而是做成一圈凹槽。<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">這圈凹槽的深度設計成四分之一波長，作用是把漏到縫裡的波反射回去、在槽裡互相抵銷</a>；工程上叫扼流槽，它不是擋住波，而是讓波在裡面走一圈之後自己消失。</p>\n<p>門一開，波就必須立刻停。<a href=\"https://patents.google.com/patent/US3956608A/en\" rel=\"noopener noreferrer\" target=\"_blank\">同一份設計裡，門的動作會帶動一個安全開關</a>，在門離開爐身之前就切斷微波；<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">法規另外要求兩套獨立的連鎖裝置，加上一套監控系統</a>，其中一套失效時仍然能停機。</p>\n<h2>四、法規管的是漏多少，不是不漏</h2>\n<p>標準寫得很具體。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">美國聯邦法規 21 CFR 1030.10 規定，在整台機器的使用壽命期間，距離爐面約五公分處測得的漏波不得超過每平方公分五毫瓦</a>。注意是「不得超過」，不是「零」。</p>\n<p>為什麼容許不是零？因為門會磨損、製造有公差、量測本身也有誤差。<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">這個上限遠低於已知會傷害人的量</a>，標準選的是一條有安全餘裕的線，而不是一條做不到的線。</p>\n<p>距離本身就是最好的衰減。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">在距離二十吋的地方，量到的值大約只有兩吋處的百分之一</a>；<a href=\"https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html\" rel=\"noopener noreferrer\" target=\"_blank\">這是平方反比定律的結果，距離拉遠，強度掉得很快</a>。站遠一點，比任何檢查都有效。</p>\n<p>這套制度從 1971 年開始。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">製造商必須自行認證產品符合標準，並在機身上標示</a>；也就是說，你在門邊看到的那張小標籤，是整台機器被納入管制體系的記號。</p>\n<h2>五、真正讓人受傷的通常不是漏波</h2>\n<p>統計上看，微波爐造成的傷害大多與微波無關。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">最常見的是熱容器、過熱的食物、爆開的液體造成的燙傷</a>；真正屬於輻射傷害的案例非常罕見，而且多半發生在密封處有明顯縫隙的情況下。</p>\n<p>換句話說，風險的判準是門的狀態。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">鉸鏈、卡榫、密封條受損，或門關不密、變形，就不該繼續使用</a>，要聯絡製造商處理。門是整台機器唯一會動的接縫，也是最需要被照顧的地方。</p>\n<p>另一個曾經的顧慮已經大致解決。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">早年擔心微波爐會干擾心律調節器，如今的心律調節器已設計成能遮蔽這類干擾</a>；有疑慮的人仍然可以問醫師，但這已經不是使用微波爐的主要風險。</p>\n<h2>六、自己怎麼看這台機器</h2>\n<p>檢查的順序很簡單：門關上時是否平貼、膠條上有沒有卡住的食物殘渣、鉸鏈有沒有鬆動。<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">清潔爐腔、爐腔外緣與門時用清水與中性清潔劑就好，不要用鋼刷或研磨劑</a>，那些會把金屬表面磨出真正的細縫。</p>\n<p>有兩個常見的迷思可以放下。第一個是把關機的手機放進爐子裡、關上門再撥號，看它響不響：爐子沒開，裡面根本沒有微波可漏，手機收的是外面基地台的訊號，這個測試證明不了任何事。第二個是「門開著還在轉就是漏波」；<a href=\"https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation\" rel=\"noopener noreferrer\" target=\"_blank\">如果爐子在門打開時仍繼續運作，要立刻停止使用</a>，因為那代表連鎖已經失效。</p>\n<p>回頭看那片網子，它其實是一個用尺度做出來的開關：同樣是金屬，孔大到某個程度就變成窗，小到某個程度就變回牆。微波爐只是把這個尺度擺在你看得到的地方，讓你在加熱晚餐的時候，順便看見波長與孔徑之間的差距有多重要。</p>",
+    "sections": [
+      "一、門上那片網子，看得到裡面",
+      "二、洞小到看不見波，就等於沒有洞",
+      "三、門邊那條縫，比網子難處理",
+      "四、法規管的是漏多少，不是不漏",
+      "五、真正讓人受傷的通常不是漏波",
+      "六、自己怎麼看這台機器"
+    ],
+    "reflection": "你家微波爐的門關上時平不平、膠條上有沒有卡東西？如果一片金屬網就能擋住十二公分的波，那麼「遮蔽」這件事，你覺得靠的是材料，還是尺度？",
+    "sources": [
+      {
+        "title": "Microwave Ovens，美國食品藥物管理局（FDA）",
+        "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation",
+        "note": "微波被金屬反射、可穿透玻璃紙張塑膠、被食物吸收；21 CFR 1030.10 規定終身漏波不得超過每平方公分五毫瓦（距爐面約兩吋）；二十吋處約為兩吋處的百分之一；兩套獨立連鎖加一套監控；1971 年起製造商須自行認證並標示；傷害多為燙傷而非輻射；門的鉸鏈、卡榫、密封條受損或門關不密時應停用；清潔方式與不可使用研磨劑；門開仍運轉時應立即停用；心律調節器的顧慮已大致解決。"
+      },
+      {
+        "title": "Microwave Ovens，HyperPhysics（Georgia State University）",
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html",
+        "note": "家用微波爐頻率 2,450 MHz；波長約十二公分；聯邦法規的五毫瓦上限與兩吋量測距離；平方反比使二十吋處約降為百分之一。"
+      },
+      {
+        "title": "Grandma’s Microwave Oven，Physics Van（University of Illinois）",
+        "url": "https://van.physics.illinois.edu/ask/listing/12217",
+        "note": "2.45 GHz 對應波長約 12.24 公分；薄金屬網上毫米級的孔即是有效遮蔽，術語為「波導截止」；門上有沒有玻璃對電磁遮蔽沒有差別，玻璃只防噴濺。"
+      },
+      {
+        "title": "Faraday Cages and Microwaves，UCSD Physics 8 講義",
+        "url": "https://tmurphy.physics.ucsd.edu/phys8/lectures/14_microwave.pdf",
+        "note": "金屬中的電子可自由移動、遇電場立即重新分布並抵銷場；金屬網在孔遠小於波長時行為接近連續導體；電梯、汽車、衛星天線網是同一個原理。"
+      },
+      {
+        "title": "US Patent 3956608A，Energy seal for a microwave oven（Google Patents）",
+        "url": "https://patents.google.com/patent/US3956608A/en",
+        "note": "門緣以四分之一波長扼流槽作為密封，讓漏出的波在槽內反射抵銷；並以門帶動安全開關，使密封在開關動作時仍有效。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
