@@ -7111,5 +7111,65 @@ window.FARAWAY_STORIES = [
     ],
     "review_only": true,
     "official_date": null
+  },
+  {
+    "id": "079-champagne-cork-shape",
+    "num": "079",
+    "date": "2027-01-05",
+    "title": "香檳的軟木塞，為什麼一拔出來就是蘑菇形？",
+    "subtitle": "塞子進瓶前是直筒，直徑 31 公釐，比瓶頸寬 13 公釐；插進瓶頸的那一段被壓了幾個月，露在外面的那一段沒有，拔出來就成了蘑菇。撐住這個形狀的，是五、六個大氣壓與一圈鐵絲。",
+    "category": "文化與藝術",
+    "tags": [
+      "香檳",
+      "軟木塞",
+      "壓力"
+    ],
+    "minutes": 7,
+    "related": [],
+    "intro": "開瓶之後放在桌上的香檳軟木塞，上寬下窄，像一顆被捏過的蘑菇。那個形狀不是削出來的，也不是模子壓的，而是它在瓶子裡待了幾個月留下來的紀錄。",
+    "body": "<h2>一、塞子比瓶口寬</h2>\n<p>開瓶之後放在桌上的香檳軟木塞，上寬下窄，像一顆被捏過的蘑菇。那個形狀不是削出來的，也不是模子壓的，而是它在瓶子裡待了幾個月留下來的紀錄。</p>\n<figure class=\"article-figure\" style=\"max-width:660px;margin:2rem auto\">\n<img src=\"../../assets/img/079-champagne-cork.jpg\" width=\"960\" height=\"635\" loading=\"lazy\" style=\"display:block;width:100%;height:auto\" alt=\"桌面上幾顆開過的香檳軟木塞，上段寬圓、下段細長，側面印著酒莊字樣\"/>\n<figcaption style=\"font-size:.85rem;line-height:1.75;color:var(--muted);margin-top:.65rem\">開過的香檳塞：上段寬圓、下段細長，中間那道界線就是瓶口的位置。K B 攝，<a href=\"https://commons.wikimedia.org/wiki/File:Champagne_corks.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">原照：Champagne corks</a>，<a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noopener noreferrer\" target=\"_blank\">CC BY 2.0</a>，使用 Wikimedia Commons 的縮小圖，未裁切。</figcaption>\n</figure>\n<p>先看尺寸。<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">香檳塞的直徑是 31 公釐，而瓶頸的內徑大約 18 公釐</a>：塞子比洞口寬了 13 公釐，<a href=\"https://www.laurent-perrier.com/en/guide-and-tips/explore-the-savoir-faire-of-champagne/winemaking/how-to-cork-champagne/\" rel=\"noopener noreferrer\" target=\"_blank\">得先被壓小約三成才進得去</a>。</p>\n<p>所以塞子不是「塞」進去的，是被機器壓進去的：<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">先壓到直徑約 17 公釐，再錘進瓶頸</a>，<a href=\"https://www.laurent-perrier.com/en/guide-and-tips/explore-the-savoir-faire-of-champagne/winemaking/how-to-cork-champagne/\" rel=\"noopener noreferrer\" target=\"_blank\">插入約三分之二，剩下的三分之一留在瓶外</a>。這兩個數字，就是後面所有事情的起點。</p>\n<h2>二、為什麼非軟木不可</h2>\n<p>要能被壓成那樣、再撐回來，材料得同時柔軟又有彈性。<a href=\"https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_3_6207_Pereira_Rationale_Cork_Prop_Review_Struct_Chem_7095.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">軟木是封閉細胞的泡棉：細胞排成蜂巢狀，每格高約 30 到 40 微米，固體只佔體積的一成左右</a>，其餘都是空氣。</p>\n<p>把它壓扁，力氣與變形的關係分成三段。<a href=\"https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_3_6207_Pereira_Rationale_Cork_Prop_Review_Struct_Chem_7095.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">變形在 5% 到 7% 以內時，是細胞壁在彎曲，幾乎完全可逆；再壓下去，細胞開始挫曲，形成一段很長、應力幾乎不變的平台；超過 70% 才進入密實階段</a>。</p>\n<p>香檳塞在瓶裡的壓縮率大約是 50%，正好落在這段平台裡。<a href=\"https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_3_6207_Pereira_Rationale_Cork_Prop_Review_Struct_Chem_7095.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">細胞被壓扁卻不會破裂，壓力移開後回彈得很快</a>；<a href=\"https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/champagne-corks\" rel=\"noopener noreferrer\" target=\"_blank\">回彈的那股力，就是它四面貼緊玻璃、擋住二氧化碳與氧氣的來源</a>。</p>\n<h2>三、瓶裡有多少壓力</h2>\n<p>瓶子另一頭，是氣體在推。<a href=\"https://www.sfb1064.med.uni-muenchen.de/holiday-calendar/december_13/liger_belair-et-al-2013.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">一瓶標準的 75 厘升香檳裡大約有 9 公克二氧化碳，瓶頸裡的氣體空間只有 25 毫升</a>；在酒窖溫度下，<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">塞子承受的壓力約每平方公分 5 到 6 公斤，接近汽車輪胎的三倍</a>。</p>\n<p>壓力不是固定的，它跟著溫度走。<a href=\"https://www.sfb1064.med.uni-muenchen.de/holiday-calendar/december_13/liger_belair-et-al-2013.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">4 °C 時約 4.5 bar，12 °C 約 5.7 bar，20 °C 已經接近 6.9 bar</a>。原因在溶解度：溫度愈高，二氧化碳愈不容易留在酒裡，多出來的氣體只能擠進瓶頸那一小塊空間。</p>\n<p>這就是那圈鐵絲存在的理由。露在瓶外的三分之一塞子，靠一片金屬蓋片與鐵絲籠壓住，<a href=\"https://www.laurent-perrier.com/en/guide-and-tips/explore-the-savoir-faire-of-champagne/winemaking/how-to-cork-champagne/\" rel=\"noopener noreferrer\" target=\"_blank\">沒有這圈鐵絲，五六個大氣壓會把塞子直接彈出去</a>。</p>\n<h2>四、蘑菇是怎麼長出來的</h2>\n<p>蘑菇的關鍵，是同一顆塞子有兩段不同的遭遇：<a href=\"https://www.laurent-perrier.com/en/guide-and-tips/explore-the-savoir-faire-of-champagne/winemaking/how-to-cork-champagne/\" rel=\"noopener noreferrer\" target=\"_blank\">插進瓶頸的那一段被玻璃壓住，露在外面那一段從頭到尾沒有被壓過</a>。</p>\n<p>開瓶時整顆塞子一起回彈，但被壓了幾個月的那一段留下了永久的變形。<a href=\"https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_3_6207_Pereira_Rationale_Cork_Prop_Review_Struct_Chem_7095.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">文獻量到，50% 壓縮之後的永久變形大約是 3% 到 9%</a>；數字不大，卻足以讓下段比上段細一圈。</p>\n<p>壓在上面的金屬蓋片也有份。<a href=\"https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/champagne-corks\" rel=\"noopener noreferrer\" target=\"_blank\">蓋片被壓在露出的那一段上，把突出瓶口的軟木塑成蘑菇的形狀</a>，同時<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">擋在軟木與鐵絲籠之間，免得鐵絲勒進塞子</a>。</p>\n<h2>五、鐵絲、蓋片與一條法規</h2>\n<p>整套扣件由三件組成：軟木塞本體、鐵絲籠、以及中間那片印著酒莊名字的金屬蓋片。<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">上扣的動作由氣動機器完成</a>，鐵絲要扣在瓶口的環上，才撐得住底下的壓力。</p>\n<p>塞子的規格寫得很細。<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">長度不超過 48 公釐、直徑 31 公釐、抗拉強度不超過 25 公斤力</a>；與酒接觸的那一端是一到三片天然軟木片，其餘才是軟木顆粒膠合而成的本體。</p>\n<p>法規只管到材質。<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">歐盟的規定寫的是「蘑菇形塞子，材質為軟木或其他允許接觸食物的材料」</a>；但實務上香檳幾乎全用天然軟木，<a href=\"https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/champagne-corks\" rel=\"noopener noreferrer\" target=\"_blank\">因為軟木塞有被 TCA 汙染的風險</a>，<a href=\"https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage\" rel=\"noopener noreferrer\" target=\"_blank\">每批都得送實驗室檢驗，經香檳委員會核可才能使用</a>。</p>\n<h2>六、一個形狀記住了什麼</h2>\n<p>回頭看那顆塞子：寬的那一段從來沒被壓過，窄的那一段被壓了幾個月，中間那道界線就是瓶口的位置。蘑菇形不是設計出來的裝飾，是一份被壓出來的紀錄。</p>\n<p>它也記錄了溫度。<a href=\"https://www.sfb1064.med.uni-muenchen.de/holiday-calendar/december_13/liger_belair-et-al-2013.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">同一瓶酒在 18 °C 與 4 °C 開，瓶內壓力差了將近一半，噴出的氣體與塞子飛出的速度也跟著不同</a>。</p>\n<p>所以冰鎮不只是為了口感。<a href=\"https://www.sfb1064.med.uni-muenchen.de/holiday-calendar/december_13/liger_belair-et-al-2013.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">把酒降到 4 °C，壓力從接近 7 bar 降到 4.5 bar 左右</a>，開瓶時推那顆塞子的力氣就少了一半；<a href=\"https://diam-cork.com/sites/default/files/2024-06/diam-cork-good-practices-sparkling-wine-closure-and-bottling-2.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">氣泡酒在 20 °C 下只要壓力超過 3.5 bar 就算數</a>，溫度本來就是這類酒的一部分。</p>\n<p>下次開瓶，先別急著把塞子丟掉。看它身上那圈被瓶口壓出來的凹痕、看上下兩段的粗細差，你會看到這瓶酒在過去幾個月裡，一直用多大的力氣抵著那顆塞子。</p>",
+    "sections": [
+      "一、塞子比瓶口寬",
+      "二、為什麼非軟木不可",
+      "三、瓶裡有多少壓力",
+      "四、蘑菇是怎麼長出來的",
+      "五、鐵絲、蓋片與一條法規",
+      "六、一個形狀記住了什麼"
+    ],
+    "reflection": "下次開香檳，先別急著把塞子丟掉：看它身上那圈被瓶口壓出來的凹痕，凹痕以下就是瓶頸的深度。你還想到哪些日常物件，也是用形狀記住了自己受過的力？",
+    "sources": [
+      {
+        "title": "Corking and muselage，Comité Champagne（香檳委員會）",
+        "url": "https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage",
+        "note": "香檳塞承受每平方公分 5 到 6 公斤的壓力，接近汽車輪胎的三倍；塞徑 31 公釐、比瓶頸寬 13 公釐；壓到約 17 公釐後插入瓶頸；塞長上限 48 公釐、抗拉上限 25 公斤力；與酒接觸的一端是一到三片天然軟木片，其餘為軟木顆粒膠合；鐵絲籠由氣動機器套上；歐盟規定氣泡酒須用蘑菇形塞；TCA 汙染與每批送驗、經委員會核可的制度。"
+      },
+      {
+        "title": "How to Put a Champagne Cork On?，Laurent-Perrier",
+        "url": "https://www.laurent-perrier.com/en/guide-and-tips/explore-the-savoir-faire-of-champagne/winemaking/how-to-cork-champagne/",
+        "note": "塞子被壓縮約三成，直徑 31 公釐對瓶頸 18 公釐；插入約三分之二，上段留在瓶外；隨時間形成蘑菇形，因為瓶頸內保持壓縮、瓶外回彈；整套扣件為塞子、鐵絲籠與金屬蓋片，可承受 5 到 6 bar。"
+      },
+      {
+        "title": "An Overview of Champagne Corks，GuildSomm（Tom Stevenson）",
+        "url": "https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/champagne-corks",
+        "note": "軟木被四面壓縮後靠自身彈性貼緊瓶頸形成密封；香檳另有來自下方的壓力，約六個大氣壓；三分之一的塞子留在瓶外，金屬蓋片把突出段塑成蘑菇形並保護軟木不被鐵絲籠勒傷；軟木塞汙染（TCA）與各式技術塞的差異。"
+      },
+      {
+        "title": "Champagne cork popping revisited through high-speed infrared imaging: the role of temperature，Liger-Belair 等，Journal of Food Engineering 116（2013）",
+        "url": "https://www.sfb1064.med.uni-muenchen.de/holiday-calendar/december_13/liger_belair-et-al-2013.pdf",
+        "note": "標準瓶中約 9 公克二氧化碳、瓶頸氣體空間 25 毫升；瓶內壓力隨溫度上升：4 °C 約 4.5 bar、12 °C 約 5.7 bar、20 °C 約 6.9 bar；開瓶時氣體與塞子的動能隨溫度改變；塞子由軟木顆粒上段與兩片天然軟木片組成。"
+      },
+      {
+        "title": "The Rationale behind Cork Properties: A Review of Structure and Chemistry，Pereira，BioResources 10(3)（2015）",
+        "url": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_3_6207_Pereira_Rationale_Cork_Prop_Review_Struct_Chem_7095.pdf",
+        "note": "軟木是封閉細胞泡棉，固體約佔體積一成，細胞高 30 到 40 微米、壁厚 1 到 1.5 微米；壓縮曲線三段：5% 到 7% 內為彈性、之後是細胞挫曲的平台、超過 70% 才密實；香檳瓶內的壓縮率約 50%；壓縮不使細胞破裂，壓力移除後回彈迅速，50% 壓縮後的永久變形約 3% 到 9%。"
+      },
+      {
+        "title": "Good practices: sparkling wine closure and bottling，Diam Bouchage（引 Cetie Guide No. 3）",
+        "url": "https://diam-cork.com/sites/default/files/2024-06/diam-cork-good-practices-sparkling-wine-closure-and-bottling-2.pdf",
+        "note": "氣泡酒指 20 °C 下二氧化碳壓力超過 3.5 bar 的酒；傳統塞為軟木顆粒本體加天然軟木片，天然片須朝向酒液；鐵絲籠扣在瓶口環上固定塞子；裝瓶前的壓縮與夾具校正。"
+      }
+    ],
+    "review_only": true,
+    "official_date": null
   }
 ];
